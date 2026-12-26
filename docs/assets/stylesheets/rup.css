@@ -213,3 +213,30 @@
     margin-left: auto;
   }
 }
+
+/* The tag in the navigation tree and in the docs menu. */
+
+.md-sidebar--primary .md-nav__link:has(> .rup-pro-tag--nav) > .md-ellipsis {
+  flex-grow: 1;
+}
+
+.md-sidebar--primary .rup-pro-tag--nav,
+.site-menu .rup-pro-tag--nav {
+  align-self: center;
+  flex: none;
+  margin-left: 0;
+}
+
+.site-menu li a:has(> .rup-pro-tag--nav) {
+  align-items: center;
+  display: flex;
+  gap: 0.4rem;
+  justify-content: space-between;
+}
+
+/* The section is named after the edition, which the tag would only repeat. */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary .site-nav__section > .md-nav__container .rup-pro-tag--nav {
+    display: none;
+  }
+}
