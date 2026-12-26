@@ -23,9 +23,6 @@ theme:
     - content.tabs.link
     - navigation.footer
     - navigation.indexes
-    - navigation.sections
-    - navigation.tabs
-    - navigation.tabs.sticky
     - navigation.top
     - navigation.tracking
     - search.highlight
@@ -194,6 +191,14 @@ extra:
       - { text: versioning, url: releases/versioning/ }
     project:
       - { text: get_pro, url: pro/get-pro/ }
+  section_icons:
+    getting-started: material/rocket-launch-outline
+    guides: material/compass-outline
+    reference: material/book-open-variant-outline
+    diagrams: material/vector-polyline
+    architecture: material/sitemap-outline
+    pro: material/star-four-points-outline
+    releases: material/tag-outline
   version:
     provider: mike
     default: latest
