@@ -12,13 +12,14 @@ skill gratuita e indica cuál:
 
 ```console
 RUP version
-rup-flow Pro 1.2.0 (built on rup-flow free 1.0.1)
+rup-flow Pro 1.3.0 (built on rup-flow free 1.0.2)
 ```
 
 ## Compatibilidad { #compatibility }
 
 | Pro | Contiene la gratuita | Línea de documentación |
 | --- | --- | --- |
+| 1.3.0 | 1.0.2 | 1.0 |
 | 1.2.0 | 1.0.1 | 1.0 |
 | 1.1.0 | 1.0.1 | 1.0 |
 | 1.0.1 | 1.0.1 | 1.0 |
@@ -30,6 +31,15 @@ documenta en la línea de la versión gratuita que contiene. Las páginas y fila
 después de Pro 1.0.
 
 ## Registro de cambios de Pro { #pro-changelog }
+
+### 1.3.0
+
+Construida sobre rup-flow free 1.0.2.
+
+- [`template`](../reference/cli.md#template) muestra o escribe una plantilla cada vez, de un paquete de framework, una guía de ORM, una biblioteca de dominio o una carpeta del esqueleto, y lista las disponibles.
+- Un paquete más pequeño: 125 ficheros en lugar de 336. Las plantillas de cada paquete, guía, biblioteca y carpeta del esqueleto se distribuyen juntas en un `TEMPLATES.md`.
+- Las plantillas que comparten Express y Fastify, y FastAPI y Django, se distribuyen una sola vez, en los paquetes de Express y FastAPI.
+- Se elimina el alias de paquete `nestjs-prisma`: indica `nestjs` como framework y `prisma` como persistencia.
 
 ### 1.2.0
 

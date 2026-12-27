@@ -31,7 +31,7 @@ agente, igual que la edición gratuita ([Instalar rup-flow](../getting-started/i
 === "Claude Code"
 
     ```console
-    unzip rup-flow-pro-1.2.0.zip -d ~/.claude/skills
+    unzip rup-flow-pro-1.3.0.zip -d ~/.claude/skills
     ```
 
     Copia los ficheros de `rup-flow-pro/agents` a `~/.claude/agents` para activar los
@@ -44,7 +44,7 @@ agente, igual que la edición gratuita ([Instalar rup-flow](../getting-started/i
 === "Codex, Gemini CLI y otros"
 
     ```console
-    unzip rup-flow-pro-1.2.0.zip -d ~/.agents/skills
+    unzip rup-flow-pro-1.3.0.zip -d ~/.agents/skills
     ```
 
 === "Agentes con fichero de instrucciones"

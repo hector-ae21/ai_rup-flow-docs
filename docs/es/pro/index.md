@@ -92,8 +92,8 @@ revisan de forma independiente.
 
 ## Cómo se versiona Pro { #how-pro-is-versioned }
 
-Pro tiene su propia versión, hoy `1.2.0`, y siempre indica la versión gratuita que
-contiene: `rup.mjs version` imprime `rup-flow Pro 1.2.0 (built on rup-flow free 1.0.1)`.
+Pro tiene su propia versión, hoy `1.3.0`, y siempre indica la versión gratuita que
+contiene: `rup.mjs version` imprime `rup-flow Pro 1.3.0 (built on rup-flow free 1.0.2)`.
 Las páginas y filas de este sitio marcadas con <span class="rup-pro-tag">Pro</span> indican
 desde qué versión de Pro se aplican. Consulta [Versiones de Pro y compatibilidad](versions.md).
 

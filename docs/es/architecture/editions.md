@@ -11,11 +11,12 @@ Hay una sola CLI. La edición que ejecutas depende de un fichero.
 
 <div class="site-diagram" role="region" aria-label="Diagrama UML desplazable de cómo se ensambla el paquete Pro a partir de la skill gratuita y la capa Pro" tabindex="0" markdown>
 
-![La rama main contiene la skill gratuita, la CLI y el catálogo, y se convierte en el paquete gratuito; la rama pro añade una capa con la extensión, plantillas, referencias, paquetes, bibliotecas y subagentes, que se superpone a una copia de la skill gratuita para formar el paquete Pro](../../assets/diagrams/light/editions-overlay.svg#only-light)
-![La rama main contiene la skill gratuita, la CLI y el catálogo, y se convierte en el paquete gratuito; la rama pro añade una capa con la extensión, plantillas, referencias, paquetes, bibliotecas y subagentes, que se superpone a una copia de la skill gratuita para formar el paquete Pro](../../assets/diagrams/dark/editions-overlay.svg#only-dark)
+![El repositorio gratuito contiene la skill gratuita, la CLI y el catálogo, y se convierte en el paquete gratuito; el repositorio Pro añade una capa con la extensión, plantillas, referencias, paquetes, bibliotecas y subagentes, que se superpone a una copia de la skill gratuita para formar el paquete Pro](../../assets/diagrams/light/editions-overlay.svg#only-light)
+![El repositorio gratuito contiene la skill gratuita, la CLI y el catálogo, y se convierte en el paquete gratuito; el repositorio Pro añade una capa con la extensión, plantillas, referencias, paquetes, bibliotecas y subagentes, que se superpone a una copia de la skill gratuita para formar el paquete Pro](../../assets/diagrams/dark/editions-overlay.svg#only-dark)
 
 </div>
 
+La skill gratuita está en el repositorio público, y el repositorio Pro la incorpora como submódulo.
 El paquete gratuito es la skill gratuita, comprimida en ZIP. El paquete Pro es una copia de
 la skill gratuita con la capa Pro superpuesta y la carpeta renombrada a `rup-flow-pro`. Los
 ficheros de la capa sustituyen a los que tienen la misma ruta, que es como Pro cambia una

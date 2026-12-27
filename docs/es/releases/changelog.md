@@ -9,6 +9,18 @@ Cambios de la skill gratuita. El formato sigue [Keep a Changelog](https://keepac
 
 ## Sin publicar { #unreleased }
 
+## 1.0.2
+
+### Añadido
+
+- Un plugin y un marketplace de Claude Code, para que `/plugin install rup-flow@rup-flow` instale la skill.
+- `template` es un comando de rup-flow Pro: la edición gratuita se detiene con la dirección de Pro.
+
+### Corregido
+
+- La documentación se ha trasladado a <https://hector-ae21.github.io/ai_rup-flow-docs/>: los enlaces de la skill, los mensajes y los documentos generados apuntan allí.
+- Las preguntas sobre privacidad van a las incidencias del [repositorio de la skill](https://github.com/hector-ae21/ai_rup-flow).
+
 ## 1.0.1
 
 ### Corregido { #fixed }

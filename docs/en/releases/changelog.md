@@ -9,6 +9,18 @@ Changes of the free skill. The format follows [Keep a Changelog](https://keepach
 
 ## Unreleased
 
+## 1.0.2
+
+### Added
+
+- A Claude Code plugin and marketplace, so that `/plugin install rup-flow@rup-flow` installs the skill.
+- `template` is a rup-flow Pro command: the free edition stops with the Pro address.
+
+### Fixed
+
+- The documentation moved to <https://hector-ae21.github.io/ai_rup-flow-docs/>: the links in the skill, the messages and the generated documents point there.
+- Questions about privacy go to the issues of the [skill repository](https://github.com/hector-ae21/ai_rup-flow).
+
 ## 1.0.1
 
 ### Fixed

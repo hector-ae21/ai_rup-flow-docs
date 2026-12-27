@@ -1,9 +1,11 @@
 @startuml branch-model
 !include _theme.iuml
 
-rectangle "Private repository" as Repo {
+rectangle "Public repository" as FreeRepo {
   rectangle "main\nfree edition" as Main
-  rectangle "pro\nmain plus the pro/ folder" as Pro
+}
+rectangle "Private repository" as ProRepo {
+  rectangle "main\nPro overlay, with\nthe free edition in free/" as Pro
 }
 
 rectangle "Tag vX.Y.Z" as FreeTag
@@ -12,7 +14,7 @@ rectangle "rup-flow-free-X.Y.Z.zip" as FreeZip
 rectangle "rup-flow-pro-X.Y.Z.zip" as ProZip
 rectangle "Documentation site\npublic repository" as Docs
 
-Main --> Pro : merge main into pro
+Main --> Pro : submodule at a release tag
 Main --> FreeTag
 Pro --> ProTag
 FreeTag --> FreeZip : release workflow

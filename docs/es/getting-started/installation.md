@@ -18,6 +18,29 @@ node --version
 La skill necesita Node.js 18 o posterior. Docker solo hace falta para dibujar diagramas (consulta
 [Dibujar y revisar diagramas](../guides/render-and-check.md)).
 
+## Instala la edición gratuita desde GitHub { #install-from-github }
+
+La skill gratuita es pública en [ai_rup-flow](https://github.com/hector-ae21/ai_rup-flow), así
+que se puede instalar sin descargar ningún fichero. rup-flow Pro se instala desde su paquete.
+
+=== "Plugin de Claude Code"
+
+    ```text
+    /plugin marketplace add hector-ae21/ai_rup-flow
+    /plugin install rup-flow@rup-flow
+    ```
+
+    Después la skill está disponible como `/rup-flow:rup-flow`, y Claude también la carga
+    cuando tu petición encaja con ella.
+
+=== "npx skills"
+
+    ```console
+    npx skills add hector-ae21/ai_rup-flow
+    ```
+
+    Instala la skill para cualquier agente que lea Agent Skills.
+
 ## Consigue el paquete { #get-the-package }
 
 | Edición | Fichero | De dónde sale |
@@ -35,7 +58,7 @@ Descomprime de forma que la carpeta quede dentro de la carpeta de skills de tu a
 === "Claude Code"
 
     ```console
-    unzip rup-flow-free-1.0.1.zip -d ~/.claude/skills
+    unzip rup-flow-free-1.0.2.zip -d ~/.claude/skills
     ```
 
     Usa `.claude/skills` dentro de un proyecto para instalarla solo en ese proyecto. Después
@@ -50,7 +73,7 @@ Descomprime de forma que la carpeta quede dentro de la carpeta de skills de tu a
 === "Codex, Gemini CLI y otros"
 
     ```console
-    unzip rup-flow-free-1.0.1.zip -d ~/.agents/skills
+    unzip rup-flow-free-1.0.2.zip -d ~/.agents/skills
     ```
 
     Los clientes que leen `.agents/skills` la detectan. Di «Usa rup-flow para ...».
@@ -60,13 +83,13 @@ Descomprime de forma que la carpeta quede dentro de la carpeta de skills de tu a
     Cada cliente indica en su documentación cuál es su carpeta de skills. Descomprime ahí:
 
     ```console
-    unzip rup-flow-free-1.0.1.zip -d <skills folder of your client>
+    unzip rup-flow-free-1.0.2.zip -d <skills folder of your client>
     ```
 
 En Windows, usa el explorador de archivos o `Expand-Archive`:
 
 ```console
-Expand-Archive rup-flow-free-1.0.1.zip -DestinationPath $HOME\.claude\skills
+Expand-Archive rup-flow-free-1.0.2.zip -DestinationPath $HOME\.claude\skills
 ```
 
 ## Agentes que leen un fichero de instrucciones { #agents-that-read-an-instruction-file }
@@ -88,12 +111,13 @@ node <skills folder>/rup-flow/scripts/rup.mjs version
 node <skills folder>/rup-flow/scripts/rup.mjs editions
 ```
 
-`version` muestra `rup-flow free 1.0.1` o `rup-flow Pro 1.2.0 (built on rup-flow
-free 1.0.1)`. `editions` enumera lo que incluye la instalación; la primera línea dice
+`version` muestra `rup-flow free 1.0.2` o `rup-flow Pro 1.3.0 (built on rup-flow
+free 1.0.2)`. `editions` enumera lo que incluye la instalación; la primera línea dice
 `free` o `Pro`.
 
 ## Actualizar { #update }
 
-Descomprime el paquete nuevo sobre la carpeta antigua o sustituye la carpeta. Tu
+Descomprime el paquete nuevo sobre la carpeta antigua o sustituye la carpeta. Una instalación
+como plugin o con `npx skills` se actualiza con la herramienta que la instaló. Tu
 documentación y `rup.config.json` están en tu proyecto y no se tocan. Consulta
 [Actualizar rup-flow](../releases/updating.md).

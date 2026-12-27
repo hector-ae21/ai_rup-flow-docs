@@ -5,27 +5,28 @@ description: Cómo se gestionan las ramas, las versiones y los lanzamientos de r
 
 # Entrega y ramas
 
-## Un repositorio, dos ramas { #one-repository-two-branches }
+## Dos repositorios { #two-repositories }
 
-El código fuente vive en un único repositorio privado con dos ramas de larga duración. Lo que
-se publica son los paquetes construidos a partir de ellas; el código fuente, no.
+Cada edición tiene su propio repositorio. La skill gratuita es pública; rup-flow Pro es
+privado e incorpora el repositorio gratuito como submódulo. Lo que Pro publica es el paquete
+construido a partir de él, no el código fuente.
 
 <div class="site-diagram" role="region" aria-label="Diagrama UML desplazable del modelo de ramas y versiones" tabindex="0" markdown>
 
-![La rama main contiene la edición gratuita y se fusiona en la rama pro; las etiquetas de Git de cada rama disparan workflows de publicación que construyen los paquetes versionados gratuito y Pro; el sitio público de documentación describe ambos](../../assets/diagrams/light/branch-model.svg#only-light)
-![La rama main contiene la edición gratuita y se fusiona en la rama pro; las etiquetas de Git de cada rama disparan workflows de publicación que construyen los paquetes versionados gratuito y Pro; el sitio público de documentación describe ambos](../../assets/diagrams/dark/branch-model.svg#only-dark)
+![El repositorio público gratuito publica el paquete gratuito y el repositorio privado Pro lo incorpora como submódulo y publica el paquete Pro; el sitio público de documentación describe ambos](../../assets/diagrams/light/branch-model.svg#only-light)
+![El repositorio público gratuito publica el paquete gratuito y el repositorio privado Pro lo incorpora como submódulo y publica el paquete Pro; el sitio público de documentación describe ambos](../../assets/diagrams/dark/branch-model.svg#only-dark)
 
 </div>
 
-| Rama | Contiene | Etiqueta de Git | Paquete |
+| Repositorio | Contiene | Etiqueta de Git | Paquete |
 | --- | --- | --- | --- |
-| `main` | La edición gratuita | `vMAJOR.MINOR.PATCH` | `rup-flow-free-<version>.zip` |
-| `pro` | `main` más la carpeta `pro/`: capa, construcción, tests, licencia | `pro-vMAJOR.MINOR.PATCH` | `rup-flow-pro-<version>.zip` |
+| [ai_rup-flow](https://github.com/hector-ae21/ai_rup-flow), público | La edición gratuita | `vMAJOR.MINOR.PATCH` | `rup-flow-free-<version>.zip` |
+| Pro, privado | La capa, la construcción, los tests y la licencia de Pro, con la edición gratuita en `free/` | `pro-vMAJOR.MINOR.PATCH` | `rup-flow-pro-<version>.zip` |
 
-`main` está completa y nunca contiene nada de Pro. Cuando un cambio llega a `main`, se fusiona
-en `pro`, así que la construcción de Pro siempre contiene una versión gratuita conocida, y el
-paquete Pro la indica. Ambas ramas solo admiten cambios mediante pull requests con
-`CI complete`.
+El repositorio gratuito está completo por sí solo y no contiene nada de Pro. El submódulo de
+Pro apunta a una etiqueta de publicación de la edición gratuita, así que la construcción de
+Pro siempre contiene una versión gratuita conocida, y el paquete Pro la indica. La rama
+`main` de cada repositorio solo admite cambios mediante pull requests con `CI complete`.
 
 ## Del cambio al paquete { #from-change-to-package }
 
@@ -43,8 +44,12 @@ paquete Pro la indica. Ambas ramas solo admiten cambios mediante pull requests c
 | Render | `init`, `new use-case`, `render` y `check` contra un servidor PlantUML real |
 | Pro tests | La skill Pro construida: todos los comandos, el explorador, el proyecto de ejemplo y el paquete |
 
+Validate, Test y Render se ejecutan en el repositorio gratuito, y Pro tests en el repositorio
+Pro.
+
 El workflow de publicación comprueba que la etiqueta de Git coincide con la versión de los
-ficheros, ejecuta los tests, construye el paquete y lo adjunta a la release de GitHub con la
+ficheros (en Pro, también que el submódulo esté en una etiqueta de publicación de la edición
+gratuita), ejecuta los tests, construye el paquete y lo adjunta a la release de GitHub con la
 sección del registro de cambios como notas. Una versión publicada nunca se sobrescribe.
 
 ## Identidad de la versión { #version-identity }

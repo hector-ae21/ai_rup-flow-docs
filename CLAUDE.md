@@ -16,7 +16,7 @@ The rules below are the owner's and take precedence over any default of the agen
 
 ## Workspace
 
-- Both repositories live in the working directory `D:\GitHub\github\personal`: the documentation in `ai_rup-flow-docs/`, the skill in `ai_rup-flow/`. Work only there.
+- The repositories live side by side: the documentation in `ai_rup-flow-docs/`, the free edition in `ai_rup-flow/` and Pro in `ai_rup-flow-pro/` (private). Work only there.
 
 ## Toolchain: Docker only
 
@@ -66,9 +66,9 @@ How the command is put together:
 
 - Never commit or push to `v0.x` or `gh-pages` directly (a push to `v0.x` publishes the site).
 - Documentation of a skill release goes on one branch with the same name as the skill's release branch (`release/pro-<version>`, created from `v0.x`). It gets one pull request, opened when the release is complete, linked to the skill's pull request.
-- Claude creates the pull request with `gh pr create`; the owner reviews and merges. Claude never merges, approves, closes or enables auto-merge.
+- Claude creates and merges the pull request with `gh`, in the name of the owner, only when every check has passed.
 
 ## Scope
 
 - Every change to the free or Pro edition of the skill is documented here in the same release. Update `editions.json` in the skill first, then the comparison page here.
-- The Moodle expert of Pro (`experts/moodle`, the `moodle-plugin` pack, the `moodle-dml` guide and the `moodle-expert` subagent) is **never** documented here (owner decision).
+- Document only the parts of Pro that its catalogue (`pro/overlay/editions.json`) lists. What the private repository marks as undocumented is never described or named here.

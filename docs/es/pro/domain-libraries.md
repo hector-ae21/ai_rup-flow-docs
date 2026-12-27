@@ -50,6 +50,9 @@ biblioteca cuyos actores inicien sesión.
 | Aspectos no funcionales | Desde 1.1: los puntos de normativa, privacidad, concurrencia y seguridad del dominio, como PCI DSS para los pagos, datos de salud, licencias de dinero electrónico o menores en la educación, todos pendientes de confirmar |
 | Preguntas que hacer | Lo que pregunta el agente antes de usar la biblioteca |
 
+Desde Pro 1.3 los tres diagramas van en el `TEMPLATES.md` de la biblioteca;
+[`template`](../reference/cli.md#template) muestra uno o lo escribe en tu proyecto.
+
 La construcción de Pro comprueba que cada biblioteca sea coherente con sus diagramas, y que
 todos los diagramas se rendericen.
 

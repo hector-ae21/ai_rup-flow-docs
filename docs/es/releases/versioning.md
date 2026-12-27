@@ -17,14 +17,14 @@ Cuatro números responden a cuatro preguntas distintas:
 
 ```console
 RUP version
-rup-flow free 1.0.1
+rup-flow free 1.0.2
 
 RUP version
-rup-flow Pro 1.2.0 (built on rup-flow free 1.0.1)
+rup-flow Pro 1.3.0 (built on rup-flow free 1.0.2)
 ```
 
-El mismo número está en el nombre del paquete, `rup-flow-free-1.0.1.zip` o
-`rup-flow-pro-1.2.0.zip`, y en `metadata.version` de `SKILL.md`.
+El mismo número está en el nombre del paquete, `rup-flow-free-1.0.2.zip` o
+`rup-flow-pro-1.3.0.zip`, y en `metadata.version` de `SKILL.md`.
 
 ## Cómo se corresponden las ediciones { #how-the-editions-map }
 
@@ -44,7 +44,7 @@ nueva del sitio.
 
 ```text
 Edition line:      1.0.x
-Validated version: 1.0.1
+Validated version: 1.0.2
 Version selector:  1.0
 Canonical path:    /ai_rup-flow-docs/1.0/
 ```
