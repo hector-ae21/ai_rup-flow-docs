@@ -44,7 +44,7 @@ Compatible patches update the same line instead of creating a new copy of the si
 Edition line:      1.0.x
 Validated version: 1.0.1
 Version selector:  1.0
-Canonical path:    /rup-flow-docs/1.0/
+Canonical path:    /ai_rup-flow-docs/1.0/
 ```
 
 ## Aliases

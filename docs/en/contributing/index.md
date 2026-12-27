@@ -7,7 +7,7 @@ description: How to improve the rup-flow documentation and report problems in th
 
 ## The documentation
 
-This site lives in [rup-flow-docs](https://github.com/hector-ae21/rup-flow-docs), the only
+This site lives in [ai_rup-flow-docs](https://github.com/hector-ae21/ai_rup-flow-docs), the only
 public repository of the project. Work on a branch, run `npm run verify` and open a pull
 request.
 

@@ -55,7 +55,7 @@ metadata and the output of `RUP version`. Pro also names the free version it con
 ## This documentation
 
 The site is built with MkDocs Material and published with Mike, from the public
-`rup-flow-docs` repository. The version selector uses the free edition's `MAJOR.MINOR`, and
+`ai_rup-flow-docs` repository. The version selector uses the free edition's `MAJOR.MINOR`, and
 Pro is documented on the line of the free version it contains. Each approved publication gets
 an immutable tag and a GitHub release.
 

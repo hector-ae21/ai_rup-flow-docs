@@ -1,13 +1,13 @@
 # rup-flow documentation
 
-[![Documentation CI](https://img.shields.io/github/actions/workflow/status/hector-ae21/rup-flow-docs/pull-request.yml?branch=v0.x&logo=github&label=documentation%20CI)](https://github.com/hector-ae21/rup-flow-docs/actions/workflows/pull-request.yml)
+[![Documentation CI](https://img.shields.io/github/actions/workflow/status/hector-ae21/ai_rup-flow-docs/pull-request.yml?branch=v0.x&logo=github&label=documentation%20CI)](https://github.com/hector-ae21/ai_rup-flow-docs/actions/workflows/pull-request.yml)
 
 Versioned documentation for rup-flow,
 the skill that turns requirements into RUP documentation with any AI coding
 agent. It documents the free edition and rup-flow Pro, and marks every page, row and step
 that belongs to Pro.
 
-Read it at <https://hector-ae21.github.io/rup-flow-docs/>. The site is versioned
+Read it at <https://hector-ae21.github.io/ai_rup-flow-docs/>. The site is versioned
 by the free edition's `MAJOR.MINOR`; each approved publication also gets an
 immutable `vMAJOR.MINOR.PATCH` tag and a GitHub release.
 

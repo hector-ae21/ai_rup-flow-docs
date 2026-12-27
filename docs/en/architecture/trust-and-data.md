@@ -53,5 +53,5 @@ inserts diagrams and documents as nodes, never as raw HTML. It can be shared as 
 ## Reporting a vulnerability
 
 Report vulnerabilities privately to the maintainer; do not open a public issue. The
-[security policy](https://github.com/hector-ae21/rup-flow-docs/blob/v0.x/SECURITY.md)
+[security policy](https://github.com/hector-ae21/ai_rup-flow-docs/blob/v0.x/SECURITY.md)
 explains where.

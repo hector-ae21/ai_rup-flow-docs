@@ -6,7 +6,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { inParallel } from './site.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const publishedBase = new URL('https://hector-ae21.github.io/rup-flow-docs/');
+const publishedBase = new URL('https://hector-ae21.github.io/ai_rup-flow-docs/');
 
 /** Hosts whose links cannot be checked by a request, each with the only status accepted and why. */
 const NOT_CHECKABLE = new Map([
@@ -48,7 +48,7 @@ export async function findBrokenLinks(site, request = fetch) {
         value = `/${absolute.href.slice(publishedBase.href.length)}`;
       }
       const url = new URL(value, `https://docs.invalid/${file}`);
-      let path = decodeURIComponent(url.pathname).replace(/^\/rup-flow-docs\//u, '').replace(/^\//u, '');
+      let path = decodeURIComponent(url.pathname).replace(/^\/ai_rup-flow-docs\//u, '').replace(/^\//u, '');
       if (!path || path.endsWith('/')) path += 'index.html';
       if (!extname(path)) path += '/index.html';
       const target = pages.get(path);

@@ -4,7 +4,7 @@ import { chromium } from 'playwright';
 import { inParallel, serveSite, sitePages } from './site.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const repository = 'https://github.com/hector-ae21/rup-flow-docs';
+const repository = 'https://github.com/hector-ae21/ai_rup-flow-docs';
 const MINIMUM_TARGET = 40;
 const VERSION = '1.0';
 const LANGUAGES = ['en', 'es'];

@@ -7,7 +7,7 @@ test('reports missing pages, anchors and external links', async (context) => {
   const site = fixture(context, {
     'index.html':
       '<a href="a/#here"></a><a href="a/#gone"></a><a href="b/"></a>' +
-      '<a href="https://hector-ae21.github.io/rup-flow-docs/a/"></a>' +
+      '<a href="https://hector-ae21.github.io/ai_rup-flow-docs/a/"></a>' +
       '<a href="https://ok.invalid/"></a><a href="https://gone.invalid/"></a>',
     'a/index.html': '<h1 id="here"></h1>',
   });

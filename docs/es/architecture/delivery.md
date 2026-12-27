@@ -56,7 +56,7 @@ que contiene. Consulta [Versionado y URL](../releases/versioning.md).
 ## Esta documentación { #this-documentation }
 
 El sitio se construye con MkDocs Material y se publica con Mike, desde el repositorio público
-`rup-flow-docs`. El selector de versiones usa el `MAJOR.MINOR` de la edición gratuita, y Pro
+`ai_rup-flow-docs`. El selector de versiones usa el `MAJOR.MINOR` de la edición gratuita, y Pro
 se documenta en la línea de la versión gratuita que contiene. Cada publicación aprobada
 recibe una etiqueta de Git inmutable y una release de GitHub.
 

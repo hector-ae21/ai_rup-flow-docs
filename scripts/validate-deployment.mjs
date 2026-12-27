@@ -3,7 +3,7 @@ import { lstat, readFile, readdir } from 'node:fs/promises';
 import { dirname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-const documentationRoot = new URL('https://hector-ae21.github.io/rup-flow-docs/');
+const documentationRoot = new URL('https://hector-ae21.github.io/ai_rup-flow-docs/');
 
 /**
  * Validates the exact remote tree prepared for GitHub Pages.

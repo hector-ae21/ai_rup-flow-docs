@@ -5,7 +5,7 @@ import { auditLayout } from '../scripts/validate-ux.mjs';
 import { fixture } from './support/fixture.mjs';
 
 const page = (body) => `<!doctype html><html lang="en"><head><meta name="viewport" content="width=device-width"><title>x</title></head><body>${body}</body></html>`;
-const footer = '<footer class="md-footer"><a href="https://github.com/hector-ae21/rup-flow-docs">Docs</a></footer>';
+const footer = '<footer class="md-footer"><a href="https://github.com/hector-ae21/ai_rup-flow-docs">Docs</a></footer>';
 
 test('accepts an accessible page that fits a phone', async (context) => {
   const site = fixture(context, { 'index.html': page(`<main><h1>x</h1></main>${footer}`) });

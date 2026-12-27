@@ -19,7 +19,7 @@ test('accepts an older immutable tree without moving current aliases', async (co
 test('rejects a superseded line whose exit stays inside that line', async (context) => {
   const fixture = await createFixture(context, {
     aliases: [],
-    exitHref: 'https://hector-ae21.github.io/rup-flow-docs/0.3',
+    exitHref: 'https://hector-ae21.github.io/ai_rup-flow-docs/0.3',
   });
   await supersede(fixture);
   await assert.rejects(() => validateDeployment(fixture), /sends readers to/u);
@@ -79,7 +79,7 @@ async function createFixture(
   context,
   {
     aliases = ['0.3.0', '0.3.1', '0.3.2', 'latest', 'stable'],
-    exitHref = 'https://hector-ae21.github.io/rup-flow-docs/',
+    exitHref = 'https://hector-ae21.github.io/ai_rup-flow-docs/',
   } = {},
 ) {
   const root = await mkdtemp(resolve(tmpdir(), 'rup-flow-docs-release-'));

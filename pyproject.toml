@@ -1,5 +1,5 @@
 [project]
-name = "rup-flow-docs"
+name = "ai_rup-flow-docs"
 version = "0.1.0"
 description = "Professional, versioned documentation for rup-flow"
 requires-python = ">=3.13,<3.14"
