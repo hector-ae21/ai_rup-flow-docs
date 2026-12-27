@@ -37,8 +37,12 @@ optional because the defaults below apply.
 | `project` | folder name | <span class="rup-free-tag">Free</span> | Name used in titles |
 | `outDir` | `docs/rup` | <span class="rup-free-tag">Free</span> | Root of the documentation, relative to the project root |
 | `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Language of the documents. File names, IDs, front-matter keys and PlantUML identifiers stay in English |
-| `codeRoot` | `.` | <span class="rup-pro-tag">Pro</span> | Where the code lives; read by `scan` and by code generation |
+| `codeRoot` | `.`; `init` writes `src` when it exists | <span class="rup-pro-tag">Pro</span> | Where the code lives; read by `scan` and by code generation |
 | `includeTooling` | `false` | <span class="rup-pro-tag">Pro</span> | Also scan the `tools/`, `scripts/` and benchmark folders for entry points. Since Pro 1.4 |
+| `interface` | `screens` | <span class="rup-pro-tag">Pro</span> | How the system is reached: `screens`, `api`, `commands`, comma separated. A card overrides it. Since Pro 1.6 |
+| `language.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Technical words that belong to the domain, so `check` does not advise on them. Since Pro 1.6 |
+| `privacy.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Values that `check` accepts in the documentation. Since Pro 1.6 |
+| `writtenBy` | set by the CLI | <span class="rup-pro-tag">Pro</span> | Edition and version that last wrote the documentation; `init` and `index` set it. Since Pro 1.6 |
 | `paths.*` | numbered folders | <span class="rup-free-tag">Free</span> | Folder name of each discipline under `outDir` |
 | `useCaseDir` | `use-cases` | <span class="rup-free-tag">Free</span> | Subfolder that holds one folder per use case |
 | `plantuml.url` | `http://127.0.0.1:8085` | <span class="rup-free-tag">Free</span> | Address of the PlantUML server |
@@ -55,6 +59,8 @@ optional because the defaults below apply.
 | `theme.roundCorner` | `6` | <span class="rup-pro-tag">Pro</span> | Corner radius of boxes |
 | `mermaid.image` | pinned image | <span class="rup-pro-tag">Pro</span> | Container image that draws Mermaid |
 | `mermaid.timeoutMs` | `180000` | <span class="rup-pro-tag">Pro</span> | Time allowed for a Mermaid batch |
+
+The project is the nearest directory with `rup.config.json`, from the current one upwards.
 
 ## Precedence
 

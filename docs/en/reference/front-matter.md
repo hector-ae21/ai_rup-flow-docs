@@ -35,9 +35,10 @@ extends:
 | `status` | `draft`, `reviewed`, `approved` | Review state; never promoted by the agent |
 | `origin` | `requirements`; <span class="rup-pro-tag">Pro</span> also `code` and `diagram` | Where the content came from |
 | `sourceOfTruth` | `model`; <span class="rup-pro-tag">Pro</span> also `code` | `model`: the model leads and code, if any, must follow it. `code`: the model describes the code |
-| `requirement` | `RF-001` | Requirement the use case serves |
+| `requirement` | `RF-001` | Requirement the use case serves; empty until one is given |
 | `includes`, `extends` | use-case names | Relations drawn in use-case diagrams |
 | `entryPoints` | entry points, comma separated | <span class="rup-pro-tag">Pro</span> Entry points of the code that the use case covers. Since Pro 1.4 |
+| `interface` | `screens`, `api`, `commands` | <span class="rup-pro-tag">Pro</span> How the use case is reached; overrides the configuration. Since Pro 1.6 |
 
 The use-case index and `check` read `id`, `title`, `actor`, `package`, `status`,
 `requirement`, `includes` and `extends`.

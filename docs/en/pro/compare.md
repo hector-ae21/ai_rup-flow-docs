@@ -31,6 +31,7 @@ The free edition is a working sample of the workflow: it gives you the first dis
 | Components and interfaces | — | Included | [Read](diagrams-design.md) |
 | Deployment | — | Included | [Read](diagrams-design.md) |
 | Drawing review of the rendered diagrams | — | Included | [Read](drawing-review.md) |
+| Status panel: how far each use case has come | — | Included | [Read](status.md) |
 
 </div>
 
@@ -89,6 +90,7 @@ The free edition is a working sample of the workflow: it gives you the first dis
 | PNG previews | — | Included | [Read](mermaid.md) |
 | Print or write one bundled template at a time | — | Included | [Read](../reference/cli.md#template) |
 | Entry-point coverage command | — | Included | [Read](use-case-discovery.md#entry-point-coverage) |
+| Flows and fields traced to tests, totals, language and personal data | — | Included | [Read](flow-tracing.md) |
 | Interactive explorer (search, relations, PNG and SVG export) | — | Included | [Read](explorer.md) |
 | Framework packs for code generation (10 frameworks in 7 languages) | — | Included | [Read](packs.md) |
 | ORM and data-access guides (13) | — | Included | [Read](packs.md) |

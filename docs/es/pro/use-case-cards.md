@@ -21,6 +21,35 @@ requisito hasta el test.
 `RUP new use-case <name>` crea las cuatro, asigna el siguiente identificador, añade la fila
 a la tabla de trazabilidad y actualiza el índice.
 
+## Muchos casos de uso a la vez { #many-use-cases-at-once }
+
+Desde Pro 1.6.
+
+```console
+RUP new use-cases --from docs/rup/01-requirements/operations.csv
+```
+
+`operations.csv` sirve tal cual: cada caso de uso de su columna `use_case` recibe sus fichas, y la
+entidad pasa a ser el paquete. Una tabla propia necesita una columna `use_case` o `name` y puede
+añadir `title`, `actor`, `package`, `goal`, `requirement`, `includes`, `extends` e `interface`, con
+varios nombres en una celda separados por `;`.
+
+```csv
+name,title,actor,package
+createOrder,Create order,Customer,Ordering
+shipOrder,Ship order,Warehouse,Fulfilment
+```
+
+Un caso de uso que ya tiene ficha se deja como está.
+
+## Interfaz { #interface }
+
+Desde Pro 1.6, `interface` indica cómo se accede al sistema: `screens` (por defecto), `api` o
+`commands`, varios separados por comas. Se fija en la
+[configuración](../configuration/index.md), y una ficha, o `--interface` al crearla, lo
+sustituye. Sin `screens` no hay wireframes, y la frontera de un actor humano es la API o el
+comando, como `OrderingApi` o `CreateOrderCommand`.
+
 ## Una tabla de navegación { #one-navigation-table }
 
 Todas las fichas de un caso de uso empiezan con la misma tabla, para que pases de una
@@ -63,5 +92,5 @@ como es habitual en los diagramas de casos de uso.
 - El flujo principal alcanza el objetivo y cada paso tiene una respuesta del sistema.
 - Hay caminos de fallo y alternativos para cada entrada y precondición.
 - Las entidades, los atributos y las reglas referenciados existen en el modelo de dominio.
-- Los wireframes cubren los campos del flujo.
+- Con pantallas, los wireframes cubren los campos del flujo.
 - La fila existe en la tabla de trazabilidad.

@@ -62,8 +62,35 @@ node scripts/rup.mjs check --root .
 | `does not exist` <span class="rup-pro-tag">Pro</span> | Una referencia a un caso de uso, una regla o un requisito no lleva a nada; es un error | Defínelo o corrige la referencia |
 | `the use-case index comes from an earlier version` <span class="rup-pro-tag">Pro</span> | El índice lo escribió una versión anterior de Pro | Ejecuta `index` |
 | `advice` <span class="rup-pro-tag">Pro</span> | Un diagrama dibujado cuesta de leer; nunca hace fallar la comprobación | Consulta [Revisión del dibujo](../pro/drawing-review.md) |
+| `flow`, `branch`, `field` <span class="rup-pro-tag">Pro</span> | Un flujo alternativo o un campo de un wireframe se pierde por el camino | Consulta [Ramas y campos](../pro/flow-tracing.md) |
+| `the status panel is out of date` <span class="rup-pro-tag">Pro</span> | La documentación ha cambiado desde que `status` escribió el panel | Ejecuta `status` |
 
 `check --strict` convierte las advertencias en un código de salida de error, algo adecuado para CI.
+
+## Lo que dicen los documentos { #what-the-documents-say }
+
+<span class="rup-pro-tag">Pro</span> Desde Pro 1.6, `check` lee además el texto.
+
+- **Totales.** Un total escrito a mano que no coincide con el contenido, como "5 use cases" cuando
+  hay cuatro, es una advertencia. Escribe `<!-- count:use-cases -->4<!-- /count -->` y `index` lo
+  mantiene; `actors`, `requirements`, `rules` y `entities` funcionan igual.
+- **Datos personales y secretos.** Las direcciones de correo, los hosts privados, las direcciones
+  IP, las carpetas personales y los tokens o claves de la documentación son advertencias, con el
+  valor enmascarado. Las direcciones reservadas para ejemplos se admiten. Pon en `privacy.ignore`
+  los valores que puedan quedarse.
+- **Lenguaje.** Requisitos y análisis dicen qué, no cómo. Los protocolos, almacenes de datos,
+  frameworks y nombres de fichero que aparezcan en ellos son un consejo; pon en `language.ignore`
+  las palabras que pertenezcan a tu dominio.
+- **Versión.** `init` e `index` registran la edición y la versión en `writtenBy`. La documentación
+  escrita por una versión anterior recibe el consejo de ejecutar `index`.
+- **Diagramas.** Un estado de contexto con más de dos transiciones de vuelta a sí mismo, y una
+  colaboración que dibuja abajo al actor que empieza, reciben un consejo.
+
+Las advertencias hacen fallar el comando con `--strict`; los consejos, nunca.
+
+```json title="rup.config.json"
+{ "language": { "ignore": ["SQL"] }, "privacy": { "ignore": ["support@shop.io"] } }
+```
 
 ## Lo que `check` no hace { #what-check-does-not-do }
 

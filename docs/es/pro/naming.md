@@ -24,6 +24,7 @@ conserva el mismo nombre de carpeta en todas las disciplinas.
 | Estado del ciclo de vida de una entidad | PascalCase | `InReview` |
 | Estado de especificación | Quién tiene el turno o qué se muestra | `CustomerTurn`, `OrderSummary` |
 | Colaboración: frontera de un actor humano | `<UseCase>View` | `CreateOrderView` |
+| Colaboración: frontera de un actor humano, sin pantallas | La API `<Name>Api` o el comando `<UseCase>Command` que usa | `OrdersApi`, `IssueKeysCommand` |
 | Colaboración: frontera hacia una API, un sistema o el reloj | El nombre de ese sistema | `PaymentGateway` |
 | Colaboración: control | `<Entity>Controller`, en singular, compartido por los casos de uso de la entidad; `<UseCase>Controller` para un caso de uso de varias entidades o que inicia el sistema o el tiempo | `OrderController` |
 | Colaboración: mensaje | Una operación en camelCase, con el verbo delante, sus parámetros y el tipo devuelto; una pregunta de sí o no se lee como tal. Lo que hace una persona puede ir en prosa | `validateLines(lines) : boolean`, `isInStock(product)` |

@@ -9,6 +9,26 @@ Cambios de la skill gratuita. El formato sigue [Keep a Changelog](https://keepac
 
 ## Sin publicar { #unreleased }
 
+## 1.3.0
+
+### Añadido
+
+- Un punto de extensión `written` para los módulos de extensión, que se llama después de que `init` o el índice escriban la documentación.
+- Para los módulos de extensión, un punto `useCaseFiles` sobre las plantillas de `new use-case`, comandos de la forma `new <kind>` y `newUseCase` en el contexto de un comando.
+
+### Cambiado
+
+- El proyecto es el directorio más cercano con `rup.config.json`, desde el actual hacia arriba. `new`, `index`, `render`, `check` y los comandos de una extensión fallan cuando no hay ninguno.
+- `init` fija `codeRoot` en `src` cuando esa carpeta existe y no se indica `--code-root`.
+- El consejo sobre Pro solo lo imprime `init`.
+- Un caso de uso nuevo no tiene requisito salvo que se indique `--requirement`, y `check` informa del que esté vacío en la trazabilidad.
+- Las tablas de las plantillas se distribuyen sin filas de ejemplo.
+
+### Corregido
+
+- La plantilla de especificación mantiene el inicio y la decisión en una columna, leída de arriba abajo.
+- El diagrama de clases del ejemplo de la tienda usa `CreateOrderView` y `OrderController`.
+
 ## 1.2.0
 
 ### Añadido

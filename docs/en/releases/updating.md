@@ -20,6 +20,12 @@ folder, so updating it never rewrites your documents.
 
 On Claude on the web, upload the new ZIP in **Customize → Skills**.
 
+!!! warning "`check --strict` may fail after the upgrade"
+
+    <span class="rup-pro-tag">Pro</span> Pro 1.6 adds warnings on alternative flows, wireframe fields,
+    totals and personal data. A project that passed `check --strict` may now fail until they are
+    solved. `index` also records the version that wrote the documentation.
+
 ## Agents that read an instruction file
 
 Run `instructions` again for each target. It replaces only the delimited block, so the

@@ -9,10 +9,10 @@ since: "1.0"
 
 ## Especificación de caso de uso { #use-case-specification }
 
-<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Diagrama de estados de createOrder() en Pro: la cesta, el turno del cliente, una decisión sobre las existencias y otra sobre la dirección, el camino principal hasta el pedido confirmado, dos caminos de fallo y uno de cancelación, cada uno con su estilo de línea y su color" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Diagrama de estados de createOrder() en Pro: la cesta, el turno del cliente, una decisión sobre las existencias y otra sobre la dirección, el camino principal hasta el pedido confirmado, dos caminos de fallo y uno de cancelación, cada uno con su estilo de línea y su color y el identificador de su flujo alternativo, de A1 a A3" tabindex="0" markdown>
 
-![Diagrama de estados de createOrder() en Pro: la cesta, el turno del cliente, una decisión sobre las existencias y otra sobre la dirección, el camino principal hasta el pedido confirmado, dos caminos de fallo y uno de cancelación, cada uno con su estilo de línea y su color](../../assets/gallery/light/specification.svg#only-light){ loading=lazy }
-![Diagrama de estados de createOrder() en Pro: la cesta, el turno del cliente, una decisión sobre las existencias y otra sobre la dirección, el camino principal hasta el pedido confirmado, dos caminos de fallo y uno de cancelación, cada uno con su estilo de línea y su color](../../assets/gallery/dark/specification.svg#only-dark){ loading=lazy }
+![Diagrama de estados de createOrder() en Pro: la cesta, el turno del cliente, una decisión sobre las existencias y otra sobre la dirección, el camino principal hasta el pedido confirmado, dos caminos de fallo y uno de cancelación, cada uno con su estilo de línea y su color y el identificador de su flujo alternativo, de A1 a A3](../../assets/gallery/light/specification.svg#only-light){ loading=lazy }
+![Diagrama de estados de createOrder() en Pro: la cesta, el turno del cliente, una decisión sobre las existencias y otra sobre la dirección, el camino principal hasta el pedido confirmado, dos caminos de fallo y uno de cancelación, cada uno con su estilo de línea y su color y el identificador de su flujo alternativo, de A1 a A3](../../assets/gallery/dark/specification.svg#only-dark){ loading=lazy }
 
 </div>
 
@@ -31,6 +31,12 @@ Pro dibuja la especificación con los caminos coloreados por el tema: `-[bold]->
 - Las relaciones `include` y `extend` salen del front matter de las fichas. `include` es solo para el comportamiento que se ejecuta siempre; el comportamiento opcional o condicional es `extend`, declarado por la ficha que extiende.
 - Un actor solo se enlaza con los casos de uso que ningún otro caso de uso de ese actor incluye.
 - `RUP index` lo vuelve a generar a partir de las fichas: no lo edites nunca a mano.
+
+## Conjuntos grandes { #large-sets }
+
+Desde Pro 1.6, por encima de 12 casos de uso en más de un paquete, la vista general dibuja solo los
+actores y los paquetes, cada uno con su número de casos de uso, y cada paquete tiene su propio
+diagrama, `use-cases-package_<name>`. El índice enumera esas vistas bajo "By package".
 
 ## Un diagrama por actor { #one-diagram-per-actor }
 

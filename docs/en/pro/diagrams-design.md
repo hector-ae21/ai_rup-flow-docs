@@ -42,10 +42,10 @@ Packages by layer or feature, as recorded in a decision, with the operations eac
 
 ## Design sequence
 
-<div class="site-diagram" role="region" aria-label="Scrollable diagram: Sequence of createOrder(): an incomplete address answers 422; otherwise a transaction starts, each line is locked in a loop, exceeding the stock answers 409 and enough stock saves the order and answers 201" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Scrollable diagram: Sequence of createOrder(): an incomplete address answers 422; otherwise a transaction starts, each line is locked in a loop, exceeding the stock answers 409 and enough stock saves the order and answers 201; the branches carry the ids A1 and A2 and a note says that A3 sends nothing" tabindex="0" markdown>
 
-![Sequence of createOrder(): an incomplete address answers 422; otherwise a transaction starts, each line is locked in a loop, exceeding the stock answers 409 and enough stock saves the order and answers 201](../../assets/gallery/light/sequence.svg#only-light){ loading=lazy }
-![Sequence of createOrder(): an incomplete address answers 422; otherwise a transaction starts, each line is locked in a loop, exceeding the stock answers 409 and enough stock saves the order and answers 201](../../assets/gallery/dark/sequence.svg#only-dark){ loading=lazy }
+![Sequence of createOrder(): an incomplete address answers 422; otherwise a transaction starts, each line is locked in a loop, exceeding the stock answers 409 and enough stock saves the order and answers 201; the branches carry the ids A1 and A2 and a note says that A3 sends nothing](../../assets/gallery/light/sequence.svg#only-light){ loading=lazy }
+![Sequence of createOrder(): an incomplete address answers 422; otherwise a transaction starts, each line is locked in a loop, exceeding the stock answers 409 and enough stock saves the order and answers 201; the branches carry the ids A1 and A2 and a note says that A3 sends nothing](../../assets/gallery/dark/sequence.svg#only-dark){ loading=lazy }
 
 </div>
 

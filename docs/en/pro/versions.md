@@ -12,13 +12,14 @@ skill and states which one:
 
 ```console
 RUP version
-rup-flow Pro 1.5.0 (built on rup-flow free 1.2.0)
+rup-flow Pro 1.6.0 (built on rup-flow free 1.3.0)
 ```
 
 ## Compatibility
 
 | Pro | Contains free | Documentation line |
 | --- | --- | --- |
+| 1.6.0 | 1.3.0 | 1.3 |
 | 1.5.0 | 1.2.0 | 1.2 |
 | 1.4.0 | 1.1.0 | 1.1 |
 | 1.3.0 | 1.0.2 | 1.0 |
@@ -33,6 +34,22 @@ on the line of the free version it contains. Pages and rows marked
 after Pro 1.0.
 
 ## Pro changelog
+
+### 1.6.0
+
+Built on rup-flow free 1.3.0. A project that runs `check --strict` may fail on the new warnings.
+
+- [Alternative flows are followed](flow-tracing.md) by their id from the card to the specification, the analysis, the design sequence and a test. Wireframe inputs that reach neither the specification nor the domain model are reported.
+- [`status`](status.md): a panel with the stage of every use case on the context diagram of each actor and a table; `check` says when it is out of date. Theme color list `stages`.
+- [`new use-cases --from <csv>`](use-case-cards.md#many-use-cases-at-once) creates many use cases at once.
+- [`interface`](use-case-cards.md#interface) says how the system is reached. Without screens there are no wireframes.
+- Above 12 use cases in several packages, the [overview](diagrams-requirements.md#large-sets) shows actors and packages and each package has its own diagram.
+- `check` compares hand-written totals with the content, finds [personal data and secrets](../guides/render-and-check.md#what-the-documents-say), and advises on words of design or code, on documentation written by an older version, on crowded context states and on collaborations that draw the starting actor at the bottom.
+- The project is the nearest directory with `rup.config.json`; `init` takes `src` as `codeRoot` when it exists.
+- A new use case has no requirement unless `--requirement` is given.
+- The tables of the templates are shipped without example rows.
+- The drawing review no longer advises on generated diagrams unless the cards can solve it.
+- Fixed: `scan` finds Prisma and ORM models, services named by file, and the contracts and tests beside the code root, and gives each job of a dispatch table its own line. Options such as `--id` in a label are no longer struck through. Status diagrams are titled "Status". The specification template reads from top to bottom.
 
 ### 1.5.0
 

@@ -42,6 +42,11 @@ impide dibujar un diagrama.
 En las secuencias no se mira la proporción. El texto solo se mide en la salida de PlantUML,
 y los wireframes no se revisan.
 
+Desde Pro 1.6, un diagrama que generan `index` o `status` solo recibe consejo cuando las fichas
+pueden resolverlo: un paquete demasiado grande para su vista, que se divide con `package`, o una
+vista general cuyos casos de uso comparten un único paquete. Una vista general sin relaciones que
+dice lo que deja fuera no se cuenta por sus elementos.
+
 ## Vistas { #views }
 
 Dibuja un diagrama general y una vista por paquete, actor o parte, como

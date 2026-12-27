@@ -31,6 +31,7 @@ La edición gratuita es una muestra funcional del flujo de trabajo: te da las pr
 | Componentes e interfaces | — | Incluido | [Leer](diagrams-design.md) |
 | Despliegue | — | Incluido | [Leer](diagrams-design.md) |
 | Revisión del dibujo de los diagramas generados | — | Incluido | [Leer](drawing-review.md) |
+| Panel de estado: hasta dónde ha llegado cada caso de uso | — | Incluido | [Leer](status.md) |
 
 </div>
 
@@ -89,6 +90,7 @@ La edición gratuita es una muestra funcional del flujo de trabajo: te da las pr
 | Vistas PNG | — | Incluido | [Leer](mermaid.md) |
 | Mostrar o escribir una plantilla empaquetada cada vez | — | Incluido | [Leer](../reference/cli.md#template) |
 | Comando de cobertura de puntos de entrada | — | Incluido | [Leer](use-case-discovery.md#entry-point-coverage) |
+| Flujos y campos seguidos hasta las pruebas, totales, lenguaje y datos personales | — | Incluido | [Leer](flow-tracing.md) |
 | Explorador interactivo (búsqueda, relaciones, exportación a PNG y SVG) | — | Incluido | [Leer](explorer.md) |
 | Paquetes de framework para generar código (10 frameworks en 7 lenguajes) | — | Incluido | [Leer](packs.md) |
 | Guías de ORM y acceso a datos (13) | — | Incluido | [Leer](packs.md) |

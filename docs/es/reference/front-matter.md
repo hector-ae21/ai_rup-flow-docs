@@ -35,9 +35,10 @@ extends:
 | `status` | `draft`, `reviewed`, `approved` | Estado de revisión; el agente nunca lo asciende |
 | `origin` | `requirements`; <span class="rup-pro-tag">Pro</span> además `code` y `diagram` | De dónde procede el contenido |
 | `sourceOfTruth` | `model`; <span class="rup-pro-tag">Pro</span> además `code` | `model`: manda el modelo y el código, si lo hay, debe seguirlo. `code`: el modelo describe el código |
-| `requirement` | `RF-001` | Requisito al que sirve el caso de uso |
+| `requirement` | `RF-001` | Requisito al que sirve el caso de uso; vacío hasta que se indique |
 | `includes`, `extends` | nombres de casos de uso | Relaciones que se dibujan en los diagramas de casos de uso |
 | `entryPoints` | puntos de entrada, separados por comas | <span class="rup-pro-tag">Pro</span> Puntos de entrada del código que cubre el caso de uso. Desde Pro 1.4 |
+| `interface` | `screens`, `api`, `commands` | <span class="rup-pro-tag">Pro</span> Cómo se accede al caso de uso; sustituye a la configuración. Desde Pro 1.6 |
 
 El índice de casos de uso y `check` leen `id`, `title`, `actor`, `package`, `status`,
 `requirement`, `includes` y `extends`.
