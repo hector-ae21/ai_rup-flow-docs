@@ -36,6 +36,8 @@ code `1`.
 | `themes` | <span class="rup-pro-tag">Pro</span> | List the palettes, `--json` for machines. |
 | `scan` | <span class="rup-pro-tag">Pro</span> | Inventory of the code base, the input of code to RUP. |
 | `template <path>` | <span class="rup-pro-tag">Pro</span> | Print or write one template, or list them. Since Pro 1.3. |
+| `context <Actor>` | <span class="rup-pro-tag">Pro</span> | Scaffold the context diagram of an actor. Since Pro 1.4. |
+| `coverage` | <span class="rup-pro-tag">Pro</span> | Entry points covered by a use case, excluded and uncovered. Since Pro 1.4. |
 
 Without a command the CLI prints its usage.
 
@@ -61,6 +63,7 @@ Without a command the CLI prints its usage.
 | `--diagram-language plantuml\|mermaid` | Language of the diagram sources. |
 | `--outputs svg,png,html` | What `render` produces: SVG, PNG previews, the explorer. |
 | `--preview-png` | Add PNG previews to the outputs. |
+| `--include-tooling` | Also scan the `tools/`, `scripts/` and benchmark folders, in `scan`, `coverage` and `check`. Since Pro 1.4. |
 
 ## `init`
 
@@ -112,6 +115,9 @@ diagram fails.
 `--strict` makes warnings fail the command. Without it, only errors do. What it
 reports is listed in [Render and check diagrams](../guides/render-and-check.md).
 
+<span class="rup-pro-tag">Pro</span> A kind of finding with more than ten cases is printed once, with its count and
+some examples; `--all` lists every one. Since Pro 1.4.
+
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
 Writes `explorer.html` in the documentation directory: one file, no server, no
@@ -127,7 +133,33 @@ RUP scan --code-root src --write
 Prints, or with `--write` saves as `04-implementation/code-inventory.json`, the
 extensions, manifests and the candidate entities, entry points, services,
 persistence, tests and contracts of the code. `--limit <n>` caps each sample (60 by
-default). The agent reads it to start [code to RUP](../pro/code-to-rup.md).
+default). Since Pro 1.4 it also lists the
+[entry points](../pro/use-case-discovery.md#entry-point-coverage). The agent reads it to start [code to RUP](../pro/code-to-rup.md).
+
+## `context` <span class="rup-pro-tag">Pro</span> { #context }
+
+Since Pro 1.4.
+
+```console
+RUP context Customer
+```
+
+Creates `01-requirements/context-customer.puml`, never overwriting it, and refreshes the
+index. See [Use-case discovery](../pro/use-case-discovery.md#context-diagrams).
+
+## `coverage` <span class="rup-pro-tag">Pro</span> { #coverage }
+
+Since Pro 1.4.
+
+```console
+RUP coverage
+RUP coverage --write
+RUP coverage --json
+```
+
+Compares the entry points of the code with the use cases. `--write` adds a row to
+`05-quality/entry-points.csv` for each uncovered one. See
+[Entry-point coverage](../pro/use-case-discovery.md#entry-point-coverage).
 
 ## `template` <span class="rup-pro-tag">Pro</span> { #template }
 
@@ -165,8 +197,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` prints `rup-flow free 1.0.2`, or for Pro `rup-flow Pro 1.3.0 (built on
-rup-flow free 1.0.2)`. With `--json` it prints the edition and versions as JSON.
+`version` prints `rup-flow free 1.1.0`, or for Pro `rup-flow Pro 1.4.0 (built on
+rup-flow free 1.1.0)`. With `--json` it prints the edition and versions as JSON.
 `editions` prints the catalogue as a checklist of what the installation includes.
 
 ## `server`

@@ -39,7 +39,10 @@ is generated; do not retype it.
 The requirements README holds, between `rup-flow:use-cases` markers, a generated table
 with the identifier, use case, actors, package, requirement, links to the three
 realization cards and the status. Below it are the use-case diagrams: one general
-diagram, and one per actor when there are several. `RUP index` regenerates all of it
+diagram, and one per actor when there are several. Since Pro 1.4 it also links each actor
+to its [context diagram](use-case-discovery.md#context-diagrams), states how many use
+cases and actors it holds, and a card claims its [entry points](use-case-discovery.md#entry-point-coverage)
+with the `entryPoints` key. `RUP index` regenerates all of it
 after a card's front matter changes, and `check` warns when it is stale.
 
 ## Front matter that drives the diagrams

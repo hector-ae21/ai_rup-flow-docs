@@ -26,10 +26,10 @@ The free edition draws entities and relations. Pro draws the same model **ranked
 
 ## Entity lifecycles
 
-<div class="site-diagram" role="region" aria-label="Scrollable diagram: The lifecycle of an entity: Draft, Active and Archived" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Scrollable diagram: The lifecycle of an order: Draft, Placed, Shipped, Delivered and Cancelled" tabindex="0" markdown>
 
-![The lifecycle of an entity: Draft, Active and Archived](../../assets/gallery/light/entity-states.svg#only-light){ loading=lazy }
-![The lifecycle of an entity: Draft, Active and Archived](../../assets/gallery/dark/entity-states.svg#only-dark){ loading=lazy }
+![The lifecycle of an order: Draft, Placed, Shipped, Delivered and Cancelled](../../assets/gallery/light/entity-states.svg#only-light){ loading=lazy }
+![The lifecycle of an order: Draft, Placed, Shipped, Delivered and Cancelled](../../assets/gallery/dark/entity-states.svg#only-dark){ loading=lazy }
 
 </div>
 

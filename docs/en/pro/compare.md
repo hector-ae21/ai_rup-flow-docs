@@ -22,6 +22,7 @@ The free edition is a working sample of the workflow: it gives you the first dis
 | Entity lifecycle (state diagram) | — | Included | [Read](diagrams-domain.md) |
 | Use-case diagram with packages, include and extend | — | Included | [Read](diagrams-requirements.md) |
 | One use-case diagram per actor | — | Included | [Read](diagrams-requirements.md) |
+| One context diagram per actor (situations and use cases) | — | Included | [Read](use-case-discovery.md#context-diagrams) |
 | Wireframes for every screen of a use case | — | Included | [Read](diagrams-requirements.md) |
 | Analysis collaboration per use case | — | Included | [Read](diagrams-design.md) |
 | Design classes | — | Included | [Read](diagrams-design.md) |
@@ -51,6 +52,7 @@ The free edition is a working sample of the workflow: it gives you the first dis
 | Design README and project configuration | — | Included | [Read](documentation-set.md) |
 | Code map | — | Included | [Read](documentation-set.md) |
 | Project profile | — | Included | [Read](documentation-set.md) |
+| Operations table per entity | — | Included | [Read](use-case-discovery.md#operations-table) |
 | Traceability table | — | Included | [Read](documentation-set.md) |
 | Audit report and decision records | — | Included | [Read](sync-and-audit.md) |
 
@@ -85,6 +87,7 @@ The free edition is a working sample of the workflow: it gives you the first dis
 | Mermaid as a second diagram language | — | Included | [Read](mermaid.md) |
 | PNG previews | — | Included | [Read](mermaid.md) |
 | Print or write one bundled template at a time | — | Included | [Read](../reference/cli.md#template) |
+| Entry-point coverage command | — | Included | [Read](use-case-discovery.md#entry-point-coverage) |
 | Interactive explorer (search, relations, PNG and SVG export) | — | Included | [Read](explorer.md) |
 | Framework packs for code generation (10 frameworks in 7 languages) | — | Included | [Read](packs.md) |
 | ORM and data-access guides (13) | — | Included | [Read](packs.md) |

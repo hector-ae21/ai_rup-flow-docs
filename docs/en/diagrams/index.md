@@ -1,11 +1,11 @@
 ---
 title: Diagram catalogue
-description: The fourteen diagrams rup-flow draws, three free and eleven in Pro, each in a light and a dark look.
+description: The fifteen diagrams rup-flow draws, three free and twelve in Pro, each in a light and a dark look.
 ---
 
 # Diagram catalogue
 
-rup-flow draws fourteen kinds of diagram from one example project, an online shop. Three are free and cover the first disciplines; the other eleven are part of rup-flow Pro. Every image follows the theme of this page. The catalogue is the one the CLI prints with `RUP editions`.
+rup-flow draws fifteen kinds of diagram from one example project, an online shop. Three are free and cover the first disciplines; the other twelve are part of rup-flow Pro. Every image follows the theme of this page. The catalogue is the one the CLI prints with `RUP editions`.
 
 ## Free
 
@@ -59,6 +59,12 @@ Pro draws these from the same models and links them from the use-case cards. The
 ![Use-case diagram per actor (light)](../../assets/gallery/light/use-cases-customer.svg#only-light){ loading=lazy }
 ![Use-case diagram per actor (dark)](../../assets/gallery/dark/use-cases-customer.svg#only-dark){ loading=lazy }
 <figcaption><a href="../pro/diagrams-requirements/">Use-case diagram per actor</a> <span class="rup-pro-tag">Pro</span></figcaption>
+</figure>
+
+<figure markdown>
+![Context diagram of an actor (light)](../../assets/gallery/light/context-customer.svg#only-light){ loading=lazy }
+![Context diagram of an actor (dark)](../../assets/gallery/dark/context-customer.svg#only-dark){ loading=lazy }
+<figcaption><a href="../pro/use-case-discovery/">Context diagram of an actor</a> <span class="rup-pro-tag">Pro</span></figcaption>
 </figure>
 
 <figure markdown>

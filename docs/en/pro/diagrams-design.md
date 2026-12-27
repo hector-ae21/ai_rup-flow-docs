@@ -9,10 +9,10 @@ since: "1.0"
 
 ## Analysis collaboration
 
-<div class="site-diagram" role="region" aria-label="Scrollable diagram: Collaboration of the createOrder use case between the actor, a boundary, a control and two entities" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Scrollable diagram: Collaboration of the createOrder() use case between the actor, a boundary, a control and two entities" tabindex="0" markdown>
 
-![Collaboration of the createOrder use case between the actor, a boundary, a control and two entities](../../assets/gallery/light/collaboration.svg#only-light){ loading=lazy }
-![Collaboration of the createOrder use case between the actor, a boundary, a control and two entities](../../assets/gallery/dark/collaboration.svg#only-dark){ loading=lazy }
+![Collaboration of the createOrder() use case between the actor, a boundary, a control and two entities](../../assets/gallery/light/collaboration.svg#only-light){ loading=lazy }
+![Collaboration of the createOrder() use case between the actor, a boundary, a control and two entities](../../assets/gallery/dark/collaboration.svg#only-dark){ loading=lazy }
 
 </div>
 
@@ -31,10 +31,10 @@ Packages by layer or feature, as recorded in a decision, with the operations eac
 
 ## Design sequence
 
-<div class="site-diagram" role="region" aria-label="Scrollable diagram: Sequence of createOrder with the failure path for insufficient stock and the transaction boundary" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Scrollable diagram: Sequence of createOrder() with the failure path for insufficient stock and the transaction boundary" tabindex="0" markdown>
 
-![Sequence of createOrder with the failure path for insufficient stock and the transaction boundary](../../assets/gallery/light/sequence.svg#only-light){ loading=lazy }
-![Sequence of createOrder with the failure path for insufficient stock and the transaction boundary](../../assets/gallery/dark/sequence.svg#only-dark){ loading=lazy }
+![Sequence of createOrder() with the failure path for insufficient stock and the transaction boundary](../../assets/gallery/light/sequence.svg#only-light){ loading=lazy }
+![Sequence of createOrder() with the failure path for insufficient stock and the transaction boundary](../../assets/gallery/dark/sequence.svg#only-dark){ loading=lazy }
 
 </div>
 

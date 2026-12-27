@@ -10,8 +10,8 @@ The first software structure derived from the use cases: what the user touches
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML class diagram of the analysis classes" tabindex="0" markdown>
 
-![Analysis classes of the online shop: a checkout screen, a controller and entities](../../assets/gallery/light/analysis-classes.svg#only-light)
-![Analysis classes of the online shop: a checkout screen, a controller and entities](../../assets/gallery/dark/analysis-classes.svg#only-dark)
+![Analysis classes of the online shop: the create-order view, a controller and entities](../../assets/gallery/light/analysis-classes.svg#only-light)
+![Analysis classes of the online shop: the create-order view, a controller and entities](../../assets/gallery/dark/analysis-classes.svg#only-dark)
 
 </div>
 
@@ -24,17 +24,17 @@ hide empty members
 skinparam linetype polyline
 top to bottom direction
 
-class CheckoutScreen <<boundary>>
-class CreateOrderController <<control>>
+class CreateOrderView <<boundary>>
+class OrderController <<control>>
 class Order <<entity>>
 class OrderLine <<entity>>
 class Product <<entity>>
 class Customer <<entity>>
 
-CheckoutScreen --> CreateOrderController
-CreateOrderController --> Order
-CreateOrderController --> Product
-CreateOrderController --> Customer
+CreateOrderView --> OrderController
+OrderController --> Order
+OrderController --> Product
+OrderController --> Customer
 Order *-- OrderLine
 OrderLine --> Product
 
@@ -52,7 +52,7 @@ OrderLine --> Product
 ## Conventions
 
 - Arrows point down, from boundary to control to entity.
-- One control class per use case.
+- A control class coordinates the use cases of one entity, or one use case of several.
 - Entity names are the ones in the domain model.
 
 !!! pro "In Pro"

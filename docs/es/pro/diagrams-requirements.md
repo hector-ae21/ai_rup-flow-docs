@@ -34,10 +34,10 @@ Cuando hay varios actores, Pro dibuja además un diagrama por actor solo con los
 
 ## Wireframes { #wireframes }
 
-<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Wireframe de la pantalla de pago del caso de uso createOrder" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Wireframe del caso de uso createOrder(): líneas de la cesta, dirección de envío y botón Place order" tabindex="0" markdown>
 
-![Wireframe de la pantalla de pago del caso de uso createOrder](../../assets/gallery/light/wireframes.svg#only-light){ loading=lazy }
-![Wireframe de la pantalla de pago del caso de uso createOrder](../../assets/gallery/dark/wireframes.svg#only-dark){ loading=lazy }
+![Wireframe del caso de uso createOrder(): líneas de la cesta, dirección de envío y botón Place order](../../assets/gallery/light/wireframes.svg#only-light){ loading=lazy }
+![Wireframe del caso de uso createOrder(): líneas de la cesta, dirección de envío y botón Place order](../../assets/gallery/dark/wireframes.svg#only-dark){ loading=lazy }
 
 </div>
 

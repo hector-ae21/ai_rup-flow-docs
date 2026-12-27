@@ -46,6 +46,8 @@ marcadas.
 │   ├── README.md                      use-case index and diagrams
 │   ├── use-case-overview.puml/.svg    general use-case diagram                   (Pro)
 │   ├── use-cases-<actor>.puml/.svg    one per actor when there are several      (Pro)
+│   ├── context-<actor>.puml/.svg      situations of an actor and its use cases   (Pro)
+│   ├── operations.csv                 operations per entity                      (Pro)
 │   ├── actors.md
 │   ├── requirements.md
 │   └── use-cases/<name>/
@@ -72,6 +74,7 @@ marcadas.
     ├── project-profile.md             objective, constraints, stack            (Pro)
     ├── traceability.csv               requirement to code and test              (Pro)
     ├── open-questions.md
+    ├── entry-points.csv               entry points without a card claim          (Pro)
     ├── audit.md                       findings with evidence                    (Pro)
     └── decisions/DEC-001-*.md         decision records                          (Pro)
 ```

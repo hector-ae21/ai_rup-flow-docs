@@ -39,7 +39,11 @@ tabla se genera sola; no la reescribas.
 El README de requisitos contiene, entre marcadores `rup-flow:use-cases`, una tabla
 generada con el identificador, el caso de uso, los actores, el paquete, el requisito, los
 enlaces a las tres fichas de realización y el estado. Debajo están los diagramas de casos
-de uso: uno general y, cuando hay varios actores, uno por actor. `RUP index` lo regenera
+de uso: uno general y, cuando hay varios actores, uno por actor. Desde Pro 1.4 enlaza
+además cada actor con su [diagrama de contexto](use-case-discovery.md#context-diagrams),
+indica cuántos casos de uso y actores contiene, y una ficha reclama sus
+[puntos de entrada](use-case-discovery.md#entry-point-coverage) con la clave
+`entryPoints`. `RUP index` lo regenera
 todo cuando cambia el front matter de una ficha, y `check` avisa cuando está
 desactualizado.
 

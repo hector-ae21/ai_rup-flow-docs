@@ -26,10 +26,10 @@ La edición gratuita dibuja entidades y relaciones. Pro dibuja el mismo modelo *
 
 ## Ciclos de vida de las entidades { #entity-lifecycles }
 
-<div class="site-diagram" role="region" aria-label="Diagrama desplazable: El ciclo de vida de una entidad: Draft, Active y Archived" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Diagrama desplazable: El ciclo de vida de un pedido: Draft, Placed, Shipped, Delivered y Cancelled" tabindex="0" markdown>
 
-![El ciclo de vida de una entidad: Draft, Active y Archived](../../assets/gallery/light/entity-states.svg#only-light){ loading=lazy }
-![El ciclo de vida de una entidad: Draft, Active y Archived](../../assets/gallery/dark/entity-states.svg#only-dark){ loading=lazy }
+![El ciclo de vida de un pedido: Draft, Placed, Shipped, Delivered y Cancelled](../../assets/gallery/light/entity-states.svg#only-light){ loading=lazy }
+![El ciclo de vida de un pedido: Draft, Placed, Shipped, Delivered y Cancelled](../../assets/gallery/dark/entity-states.svg#only-dark){ loading=lazy }
 
 </div>
 

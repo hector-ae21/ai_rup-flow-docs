@@ -9,6 +9,12 @@ Changes of the free skill. The format follows [Keep a Changelog](https://keepach
 
 ## Unreleased
 
+## 1.1.0
+
+### Added
+
+- Extension hooks: a module in `scripts/pro/index.mjs` can register commands with their usage line, checks, a transformer of the use-case index, files for `init` and template variables. Without one the command line behaves as before.
+
 ## 1.0.2
 
 ### Added

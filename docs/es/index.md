@@ -9,7 +9,7 @@ hide:
 
 <div class="site-hero__copy" markdown>
 
-<p class="site-eyebrow">Skill de documentación RUP · rup-flow 1.0</p>
+<p class="site-eyebrow">Skill de documentación RUP · rup-flow 1.1</p>
 
 # Documenta tu sistema y constrúyelo <span>a partir de los mismos modelos</span> { #document-your-system-and-build-it-from-the-same-models }
 
@@ -60,7 +60,7 @@ README.md
 
 <div markdown>**MIT**<span markdown>Licencia de la edición gratuita</span></div>
 <div markdown>**Node.js 18+**<span markdown>Docker solo para dibujar diagramas</span></div>
-<div markdown>**14 diagramas**<span markdown>3 en Free y 11 en Pro, [míralos](diagrams/index.md)</span></div>
+<div markdown>**15 diagramas**<span markdown>3 en Free y 12 en Pro, [míralos](diagrams/index.md)</span></div>
 <div markdown>**Cualquier agente**<span markdown>Con terminal: [Claude, Codex, Gemini, Cursor y más](getting-started/compatible-agents.md)</span></div>
 
 </div>
@@ -131,7 +131,7 @@ preguntas abiertas, dibujados con PlantUML. Licencia MIT.
 
 ### Pro <span class="rup-pro-tag">Pro</span> { #pro-pro data-toc-label="Pro" }
 
-El modelo de dominio por niveles, catorce tipos de diagrama, diseño,
+El modelo de dominio por niveles, quince tipos de diagrama, diseño,
 implementación y trazabilidad, código en ambos sentidos, temas, Mermaid, el
 explorador interactivo, paquetes de framework, bibliotecas de dominio y
 subagentes.
@@ -249,7 +249,7 @@ Estructura, comportamiento, ediciones, confianza y entrega, con diagramas.
 
 ### Versiones { #releases }
 
-Free `1.0` y Pro `1.2`: qué ha cambiado y cómo se corresponden las versiones.
+Free `1.1` y Pro `1.4`: qué ha cambiado y cómo se corresponden las versiones.
 
 [Abre las versiones](releases/index.md)
 
@@ -259,8 +259,8 @@ Free `1.0` y Pro `1.2`: qué ha cambiado y cómo se corresponden las versiones.
 
 <div class="site-callout" markdown>
 
-**Documentación actual:** este sitio describe rup-flow `1.0` (gratuita) y rup-flow
-Pro `1.3.0`. Usa el selector de versiones cuando trabajes con otra línea de versiones, para
+**Documentación actual:** este sitio describe rup-flow `1.1` (gratuita) y rup-flow
+Pro `1.4.0`. Usa el selector de versiones cuando trabajes con otra línea de versiones, para
 que los comandos y la configuración coincidan con la skill que has instalado.
 [Cómo se corresponden las versiones](releases/versioning.md)
 

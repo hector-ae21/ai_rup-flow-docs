@@ -7,7 +7,7 @@ description: Scaffold use-case cards, keep the index generated, and keep cards a
 
 ## Add one
 
-Ask the agent: "Add the use case cancelOrder for the Customer", or run:
+Ask the agent: "Add the use case cancelOrder() for the Customer", or run:
 
 ```console
 node scripts/rup.mjs new use-case cancelOrder --title "Cancel order" --actor Customer --package Ordering --goal "Cancel an order that has not shipped" --root .
