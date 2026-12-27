@@ -1,11 +1,11 @@
 ---
 title: Catálogo de diagramas
-description: Los catorce diagramas que dibuja rup-flow, tres gratuitos y once en Pro, cada uno en versión clara y oscura.
+description: Los quince diagramas que dibuja rup-flow, tres gratuitos y doce en Pro, cada uno en versión clara y oscura.
 ---
 
 # Catálogo de diagramas
 
-rup-flow dibuja catorce tipos de diagrama a partir de un proyecto de ejemplo, una tienda online. Tres son gratuitos y cubren las primeras disciplinas; los otros once forman parte de rup-flow Pro. Todas las imágenes siguen el tema de esta página. El catálogo es el que muestra la CLI con `RUP editions`.
+rup-flow dibuja quince tipos de diagrama a partir de un proyecto de ejemplo, una tienda online. Tres son gratuitos y cubren las primeras disciplinas; los otros doce forman parte de rup-flow Pro. Todas las imágenes siguen el tema de esta página. El catálogo es el que muestra la CLI con `RUP editions`.
 
 ## Free { #free }
 
@@ -59,6 +59,12 @@ Pro los dibuja a partir de los mismos modelos y los enlaza desde las fichas de c
 ![Diagrama de casos de uso por actor (claro)](../../assets/gallery/light/use-cases-customer.svg#only-light){ loading=lazy }
 ![Diagrama de casos de uso por actor (oscuro)](../../assets/gallery/dark/use-cases-customer.svg#only-dark){ loading=lazy }
 <figcaption><a href="../pro/diagrams-requirements/">Diagrama de casos de uso por actor</a> <span class="rup-pro-tag">Pro</span></figcaption>
+</figure>
+
+<figure markdown>
+![Diagrama de contexto de un actor (claro)](../../assets/gallery/light/context-customer.svg#only-light){ loading=lazy }
+![Diagrama de contexto de un actor (oscuro)](../../assets/gallery/dark/context-customer.svg#only-dark){ loading=lazy }
+<figcaption><a href="../pro/use-case-discovery/">Diagrama de contexto de un actor</a> <span class="rup-pro-tag">Pro</span></figcaption>
 </figure>
 
 <figure markdown>

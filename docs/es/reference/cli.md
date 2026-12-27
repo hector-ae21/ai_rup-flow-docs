@@ -36,6 +36,8 @@ terminan con el código `1`.
 | `themes` | <span class="rup-pro-tag">Pro</span> | Lista las paletas; con `--json`, para máquinas. |
 | `scan` | <span class="rup-pro-tag">Pro</span> | Inventario de la base de código, la entrada de De código a RUP. |
 | `template <path>` | <span class="rup-pro-tag">Pro</span> | Muestra o escribe una plantilla, o las lista. Desde Pro 1.3. |
+| `context <Actor>` | <span class="rup-pro-tag">Pro</span> | Genera el diagrama de contexto de un actor. Desde Pro 1.4. |
+| `coverage` | <span class="rup-pro-tag">Pro</span> | Puntos de entrada cubiertos por un caso de uso, excluidos y sin cubrir. Desde Pro 1.4. |
 
 Sin un comando, la CLI muestra su modo de uso.
 
@@ -61,6 +63,7 @@ Sin un comando, la CLI muestra su modo de uso.
 | `--diagram-language plantuml\|mermaid` | Lenguaje de las fuentes de los diagramas. |
 | `--outputs svg,png,html` | Lo que produce `render`: SVG, vistas PNG, el explorador. |
 | `--preview-png` | Añade vistas PNG a las salidas. |
+| `--include-tooling` | Analiza también las carpetas `tools/`, `scripts/` y de benchmarks, en `scan`, `coverage` y `check`. Desde Pro 1.4. |
 
 ## `init`
 
@@ -113,6 +116,9 @@ cuando falla algún diagrama.
 lo provocan los errores. Lo que informa se enumera en
 [Dibujar y revisar diagramas](../guides/render-and-check.md).
 
+<span class="rup-pro-tag">Pro</span> Un tipo de hallazgo con más de diez casos se imprime una vez, con su número y
+algunos ejemplos; `--all` los enumera todos. Desde Pro 1.4.
+
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
 Escribe `explorer.html` en el directorio de la documentación: un solo fichero, sin
@@ -128,7 +134,33 @@ RUP scan --code-root src --write
 Muestra, o con `--write` guarda como `04-implementation/code-inventory.json`, las
 extensiones, los manifiestos y las entidades, puntos de entrada, servicios, persistencia,
 tests y contratos candidatos del código. `--limit <n>` limita cada muestra (60 por
-defecto). El agente lo lee para empezar [De código a RUP](../pro/code-to-rup.md).
+defecto). Desde Pro 1.4 enumera además los
+[puntos de entrada](../pro/use-case-discovery.md#entry-point-coverage). El agente lo lee para empezar [De código a RUP](../pro/code-to-rup.md).
+
+## `context` <span class="rup-pro-tag">Pro</span> { #context }
+
+Desde Pro 1.4.
+
+```console
+RUP context Customer
+```
+
+Crea `01-requirements/context-customer.puml`, sin sobrescribirlo nunca, y actualiza el
+índice. Consulta [Descubrimiento de casos de uso](../pro/use-case-discovery.md#context-diagrams).
+
+## `coverage` <span class="rup-pro-tag">Pro</span> { #coverage }
+
+Desde Pro 1.4.
+
+```console
+RUP coverage
+RUP coverage --write
+RUP coverage --json
+```
+
+Compara los puntos de entrada del código con los casos de uso. `--write` añade una fila a
+`05-quality/entry-points.csv` por cada uno sin cubrir. Consulta
+[Cobertura de puntos de entrada](../pro/use-case-discovery.md#entry-point-coverage).
 
 ## `template` <span class="rup-pro-tag">Pro</span> { #template }
 
@@ -167,8 +199,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` muestra `rup-flow free 1.0.2` o, en Pro, `rup-flow Pro 1.3.0 (built on
-rup-flow free 1.0.2)`. Con `--json`, muestra la edición y las versiones en formato JSON.
+`version` muestra `rup-flow free 1.1.0` o, en Pro, `rup-flow Pro 1.4.0 (built on
+rup-flow free 1.1.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
 `editions` muestra el catálogo como una lista de comprobación de lo que incluye la
 instalación.
 

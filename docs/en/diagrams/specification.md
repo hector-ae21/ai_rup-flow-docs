@@ -10,10 +10,10 @@ of the conversation between the actor and the system. The card describes the
 same paths in words; if they diverge, the specification wins and the card is
 corrected.
 
-<div class="site-diagram" role="region" aria-label="Scrollable UML statechart of the createOrder use case" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Scrollable UML statechart of the createOrder() use case" tabindex="0" markdown>
 
-![Statechart of the createOrder use case: Basket, Checkout, Validating and Placed](../../assets/gallery/light/specification.svg#only-light)
-![Statechart of the createOrder use case: Basket, Checkout, Validating and Placed](../../assets/gallery/dark/specification.svg#only-dark)
+![Statechart of the createOrder() use case: Basket, Checkout, Validating and Placed](../../assets/gallery/light/specification.svg#only-light)
+![Statechart of the createOrder() use case: Basket, Checkout, Validating and Placed](../../assets/gallery/dark/specification.svg#only-dark)
 
 </div>
 

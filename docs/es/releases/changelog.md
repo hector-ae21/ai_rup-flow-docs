@@ -9,6 +9,12 @@ Cambios de la skill gratuita. El formato sigue [Keep a Changelog](https://keepac
 
 ## Sin publicar { #unreleased }
 
+## 1.1.0
+
+### Añadido
+
+- Puntos de extensión: un módulo en `scripts/pro/index.mjs` puede registrar comandos con su línea de uso, comprobaciones, un transformador del índice de casos de uso, ficheros para `init` y variables de plantilla. Sin ese módulo, la línea de comandos se comporta como antes.
+
 ## 1.0.2
 
 ### Añadido

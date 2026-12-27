@@ -38,6 +38,7 @@ opcionales porque se aplican los valores por defecto que se indican más abajo.
 | `outDir` | `docs/rup` | <span class="rup-free-tag">Free</span> | Raíz de la documentación, relativa a la raíz del proyecto |
 | `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Idioma de los documentos. Los nombres de fichero, los ID, las claves del front matter y los identificadores de PlantUML se quedan en inglés |
 | `codeRoot` | `.` | <span class="rup-pro-tag">Pro</span> | Dónde está el código; lo leen `scan` y la generación de código |
+| `includeTooling` | `false` | <span class="rup-pro-tag">Pro</span> | Busca puntos de entrada también en las carpetas `tools/`, `scripts/` y de benchmarks. Desde Pro 1.4 |
 | `paths.*` | carpetas numeradas | <span class="rup-free-tag">Free</span> | Nombre de la carpeta de cada disciplina dentro de `outDir` |
 | `useCaseDir` | `use-cases` | <span class="rup-free-tag">Free</span> | Subcarpeta que contiene una carpeta por caso de uso |
 | `plantuml.url` | `http://127.0.0.1:8085` | <span class="rup-free-tag">Free</span> | Dirección del servidor PlantUML |

@@ -51,6 +51,16 @@ node scripts/rup.mjs check --root .
 | `not in traceability.csv` <span class="rup-pro-tag">Pro</span> | A use case has no traceability row | Add the row |
 | `empty "code"`, `empty "test"` <span class="rup-pro-tag">Pro</span> | A traceability row has a gap | Fill in the cell |
 | `traceability.csv not found` <span class="rup-pro-tag">Pro</span> | The traceability table is missing | Run `init` |
+| `transition ... has no use case` <span class="rup-pro-tag">Pro</span> | A context transition names no use case | Name it, or add the missing use case |
+| `in no context diagram` <span class="rup-pro-tag">Pro</span> | No actor reaches the use case | Add its transition |
+| `neither use case nor reason` <span class="rup-pro-tag">Pro</span> | A row of the operations table is unanswered | Name the use case, the reason or the open question |
+| `no use case covers it` <span class="rup-pro-tag">Pro</span> | An entry point of the code is unclaimed | Add `entryPoints` to a card or a row to `entry-points.csv` |
+| `not found in the code` <span class="rup-pro-tag">Pro</span> | A claimed entry point does not exist | Correct the name or remove the claim |
+| `is not camelCase, verb first` <span class="rup-pro-tag">Pro</span> | A collaboration message to a control, entity or repository is not an operation | Write it as `verbObject(parameters)` |
+| `is not PascalCase` <span class="rup-pro-tag">Pro</span> | A life-cycle state, or an entity, is not in PascalCase | Rename it |
+| `should be named ...View`, `no control named ...Controller` <span class="rup-pro-tag">Pro</span> | A collaboration does not follow the [naming scheme](../pro/naming.md) | Rename in a separate step |
+| `does not exist` <span class="rup-pro-tag">Pro</span> | A reference to a use case, rule or requirement leads nowhere; an error | Define it or correct the reference |
+| `the use-case index comes from an earlier version` <span class="rup-pro-tag">Pro</span> | The index was written by an earlier Pro | Run `index` |
 
 `check --strict` turns warnings into a failing exit code, which suits CI.
 

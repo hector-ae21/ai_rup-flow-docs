@@ -12,13 +12,14 @@ skill and states which one:
 
 ```console
 RUP version
-rup-flow Pro 1.3.0 (built on rup-flow free 1.0.2)
+rup-flow Pro 1.4.0 (built on rup-flow free 1.1.0)
 ```
 
 ## Compatibility
 
 | Pro | Contains free | Documentation line |
 | --- | --- | --- |
+| 1.4.0 | 1.1.0 | 1.1 |
 | 1.3.0 | 1.0.2 | 1.0 |
 | 1.2.0 | 1.0.1 | 1.0 |
 | 1.1.0 | 1.0.1 | 1.0 |
@@ -31,6 +32,19 @@ on the line of the free version it contains. Pages and rows marked
 after Pro 1.0.
 
 ## Pro changelog
+
+### 1.4.0
+
+Built on rup-flow free 1.1.0.
+
+- [Use-case discovery](use-case-discovery.md) before any card: actors, one context diagram per actor, entity lifecycles, an operations table, events and integrations, and the contrast with the code.
+- New commands [`context` and `coverage`](../reference/cli.md#context). `init` creates `operations.csv`.
+- `scan` lists the entry points of the code. The `tools/`, `scripts/` and benchmark folders are left out unless `--include-tooling` or `"includeTooling": true` asks for them.
+- `check` reports discovery gaps, names outside the [naming scheme](naming.md) and references to things that do not exist. `check --all` lists every finding.
+- Create, edit, delete and the other operations on an entity are separate use cases by default.
+- The use-case index links each actor to its context diagram and states how many use cases and actors it holds. On a project made with an earlier version, run `RUP index` once.
+- New analysis and design skeletons name the boundary `<UseCase>View` and the control `<Entity>Controller`; `<UseCase>Controller` stays valid for a use case of several entities or one the system or time starts.
+- The [naming scheme](naming.md) covers collaboration messages, entity life-cycle states, context states of lists and items, `assign` / `unassign` and use cases written `createOrder()` in prose.
 
 ### 1.3.0
 

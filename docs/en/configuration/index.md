@@ -38,6 +38,7 @@ optional because the defaults below apply.
 | `outDir` | `docs/rup` | <span class="rup-free-tag">Free</span> | Root of the documentation, relative to the project root |
 | `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Language of the documents. File names, IDs, front-matter keys and PlantUML identifiers stay in English |
 | `codeRoot` | `.` | <span class="rup-pro-tag">Pro</span> | Where the code lives; read by `scan` and by code generation |
+| `includeTooling` | `false` | <span class="rup-pro-tag">Pro</span> | Also scan the `tools/`, `scripts/` and benchmark folders for entry points. Since Pro 1.4 |
 | `paths.*` | numbered folders | <span class="rup-free-tag">Free</span> | Folder name of each discipline under `outDir` |
 | `useCaseDir` | `use-cases` | <span class="rup-free-tag">Free</span> | Subfolder that holds one folder per use case |
 | `plantuml.url` | `http://127.0.0.1:8085` | <span class="rup-free-tag">Free</span> | Address of the PlantUML server |

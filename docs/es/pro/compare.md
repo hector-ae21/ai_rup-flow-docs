@@ -22,6 +22,7 @@ La edición gratuita es una muestra funcional del flujo de trabajo: te da las pr
 | Ciclo de vida de las entidades (diagrama de estados) | — | Incluido | [Leer](diagrams-domain.md) |
 | Diagrama de casos de uso con paquetes, include y extend | — | Incluido | [Leer](diagrams-requirements.md) |
 | Un diagrama de casos de uso por actor | — | Incluido | [Leer](diagrams-requirements.md) |
+| Un diagrama de contexto por actor (situaciones y casos de uso) | — | Incluido | [Leer](use-case-discovery.md#context-diagrams) |
 | Wireframes de cada pantalla de un caso de uso | — | Incluido | [Leer](diagrams-requirements.md) |
 | Colaboración de análisis por caso de uso | — | Incluido | [Leer](diagrams-design.md) |
 | Clases de diseño | — | Incluido | [Leer](diagrams-design.md) |
@@ -51,6 +52,7 @@ La edición gratuita es una muestra funcional del flujo de trabajo: te da las pr
 | README de diseño y configuración del proyecto | — | Incluido | [Leer](documentation-set.md) |
 | Mapa de código | — | Incluido | [Leer](documentation-set.md) |
 | Perfil del proyecto | — | Incluido | [Leer](documentation-set.md) |
+| Tabla de operaciones por entidad | — | Incluido | [Leer](use-case-discovery.md#operations-table) |
 | Tabla de trazabilidad | — | Incluido | [Leer](documentation-set.md) |
 | Informe de auditoría y registros de decisiones | — | Incluido | [Leer](sync-and-audit.md) |
 
@@ -85,6 +87,7 @@ La edición gratuita es una muestra funcional del flujo de trabajo: te da las pr
 | Mermaid como segundo lenguaje de diagramas | — | Incluido | [Leer](mermaid.md) |
 | Vistas PNG | — | Incluido | [Leer](mermaid.md) |
 | Mostrar o escribir una plantilla empaquetada cada vez | — | Incluido | [Leer](../reference/cli.md#template) |
+| Comando de cobertura de puntos de entrada | — | Incluido | [Leer](use-case-discovery.md#entry-point-coverage) |
 | Explorador interactivo (búsqueda, relaciones, exportación a PNG y SVG) | — | Incluido | [Leer](explorer.md) |
 | Paquetes de framework para generar código (10 frameworks en 7 lenguajes) | — | Incluido | [Leer](packs.md) |
 | Guías de ORM y acceso a datos (13) | — | Incluido | [Leer](packs.md) |

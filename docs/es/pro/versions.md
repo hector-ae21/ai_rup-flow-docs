@@ -12,13 +12,14 @@ skill gratuita e indica cuál:
 
 ```console
 RUP version
-rup-flow Pro 1.3.0 (built on rup-flow free 1.0.2)
+rup-flow Pro 1.4.0 (built on rup-flow free 1.1.0)
 ```
 
 ## Compatibilidad { #compatibility }
 
 | Pro | Contiene la gratuita | Línea de documentación |
 | --- | --- | --- |
+| 1.4.0 | 1.1.0 | 1.1 |
 | 1.3.0 | 1.0.2 | 1.0 |
 | 1.2.0 | 1.0.1 | 1.0 |
 | 1.1.0 | 1.0.1 | 1.0 |
@@ -31,6 +32,19 @@ documenta en la línea de la versión gratuita que contiene. Las páginas y fila
 después de Pro 1.0.
 
 ## Registro de cambios de Pro { #pro-changelog }
+
+### 1.4.0
+
+Construida sobre rup-flow free 1.1.0.
+
+- [Descubrimiento de casos de uso](use-case-discovery.md) antes de cualquier ficha: actores, un diagrama de contexto por actor, ciclos de vida de las entidades, una tabla de operaciones, eventos e integraciones y el contraste con el código.
+- Comandos nuevos [`context` y `coverage`](../reference/cli.md#context). `init` crea `operations.csv`.
+- `scan` enumera los puntos de entrada del código. Las carpetas `tools/`, `scripts/` y de benchmarks quedan fuera salvo que se pidan con `--include-tooling` o `"includeTooling": true`.
+- `check` informa de los huecos del descubrimiento, los nombres fuera del [esquema de nombres](naming.md) y las referencias a cosas que no existen. `check --all` enumera todos los hallazgos.
+- Crear, editar, borrar y las demás operaciones sobre una entidad son casos de uso separados por defecto.
+- El índice de casos de uso enlaza cada actor con su diagrama de contexto e indica cuántos casos de uso y actores contiene. En un proyecto hecho con una versión anterior, ejecuta `RUP index` una vez.
+- Los esqueletos nuevos de análisis y diseño llaman `<UseCase>View` a la frontera y `<Entity>Controller` al control; `<UseCase>Controller` sigue valiendo para un caso de uso de varias entidades o que inicia el sistema o el tiempo.
+- El [esquema de nombres](naming.md) cubre los mensajes de colaboración, los estados del ciclo de vida de las entidades, los estados de contexto de listas y elementos, `assign` / `unassign` y los casos de uso escritos `createOrder()` en prosa.
 
 ### 1.3.0
 

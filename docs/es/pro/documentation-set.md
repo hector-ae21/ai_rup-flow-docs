@@ -45,6 +45,9 @@ Consulta [Diagramas del modelo de dominio](diagrams-domain.md).
 
 ## 01 Requisitos { #01-requirements }
 
+- Desde Pro 1.4, los casos de uso se buscan con el
+  [descubrimiento de casos de uso](use-case-discovery.md): un diagrama de contexto por
+  actor y una tabla de operaciones por entidad.
 - El diagrama de casos de uso agrupa los casos de uso en paquetes dentro del límite del
   sistema, con los actores fuera; `include` y `extend` salen del front matter de las
   fichas. Cuando hay varios actores, se dibuja además un diagrama por actor.

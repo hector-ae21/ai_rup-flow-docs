@@ -21,6 +21,7 @@ Use rup-flow-pro to reverse engineer src/ into docs/rup, in English.
 1. **Inventario.** `RUP scan --code-root <dir> --write` enumera los manifiestos, los puntos de
    entrada, las entidades, los servicios, la persistencia, los contratos y los tests, para que
    el agente parta de hechos.
+   La lista es una heurística que el agente completa leyendo.
 2. **Stack y arquitectura.** Se identifican a partir de los manifiestos y de la disposición de
    las carpetas y se registran en el documento de configuración del proyecto.
 3. **Modelo de dominio.** Primero la persistencia (esquema, migraciones, modelos del ORM) y
@@ -30,7 +31,9 @@ Use rup-flow-pro to reverse engineer src/ into docs/rup, in English.
    los puntos de entrada y lo marca como *assumed*, y después asigna los niveles.
 5. **Casos de uso.** Derivados de los puntos de entrada: cada ruta, manejador de comando,
    tarea, consumidor de mensajes o comando de la CLI que consigue un objetivo del usuario. Los
-   endpoints técnicos que sirven a un mismo objetivo se convierten en un solo caso de uso.
+   endpoints técnicos que sirven a un mismo objetivo se convierten en un solo caso de uso. Desde Pro 1.4 este
+   paso sigue el [descubrimiento de casos de uso](use-case-discovery.md), y `coverage`
+   muestra los puntos de entrada que ningún caso de uso reclama.
 6. **Especificación.** El agente sigue el camino en el código de cada caso de uso: validación,
    bifurcaciones, errores, efectos secundarios. El diagrama de estados solo muestra el
    comportamiento encontrado en el código. Una rama que no se puede entender es una pregunta

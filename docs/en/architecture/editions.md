@@ -41,7 +41,10 @@ The extension is a module that the CLI calls at defined points:
 | Templates | Only the free templates exist; `init` and `new use-case` skip the rest and count them | The remaining templates are present and are written |
 | Rendering | Default PlantUML look | Palettes, Mermaid, PNG previews |
 | Use-case index | A table | A table and the use-case diagrams |
-| Commands | The free commands | Plus `themes`, `explore` and `scan` |
+| Commands | The free commands | Plus `themes`, `explore`, `scan`, `template`, `context` and `coverage`, listed in the usage text |
+| Checks | Structure, links and diagrams | Plus the checks the extension registers |
+| `init` | The free files | Plus the files the extension adds |
+| Template variables | The free variables | Plus the variables the extension adds |
 | Configuration | A Mermaid language or a non-`svg` output is rejected | Accepted |
 | Instructions | Lists the free commands | Lists all commands |
 | Version | Reports the free version | Reports the Pro version and the free version it contains |

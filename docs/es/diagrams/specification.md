@@ -9,10 +9,10 @@ La especificación es la fuente de verdad del comportamiento de un caso de uso: 
 de estados de la conversación entre el actor y el sistema. La ficha describe los mismos
 caminos con palabras; si divergen, gana la especificación y se corrige la ficha.
 
-<div class="site-diagram" role="region" aria-label="Diagrama de estados UML desplazable del caso de uso createOrder" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Diagrama de estados UML desplazable del caso de uso createOrder()" tabindex="0" markdown>
 
-![Diagrama de estados del caso de uso createOrder: Basket, Checkout, Validating y Placed](../../assets/gallery/light/specification.svg#only-light)
-![Diagrama de estados del caso de uso createOrder: Basket, Checkout, Validating y Placed](../../assets/gallery/dark/specification.svg#only-dark)
+![Diagrama de estados del caso de uso createOrder(): Basket, Checkout, Validating y Placed](../../assets/gallery/light/specification.svg#only-light)
+![Diagrama de estados del caso de uso createOrder(): Basket, Checkout, Validating y Placed](../../assets/gallery/dark/specification.svg#only-dark)
 
 </div>
 

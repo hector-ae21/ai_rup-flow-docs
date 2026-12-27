@@ -20,6 +20,7 @@ Use rup-flow-pro to reverse engineer src/ into docs/rup, in English.
 
 1. **Inventory.** `RUP scan --code-root <dir> --write` lists the manifests, entry points,
    entities, services, persistence, contracts and tests, so the agent starts from facts.
+   The list is a heuristic that the agent completes by reading.
 2. **Stack and architecture.** Identified from manifests and folder layout and recorded in
    the project configuration document.
 3. **Domain model.** Persistence first (schema, migrations, ORM models), then entity
@@ -29,7 +30,9 @@ Use rup-flow-pro to reverse engineer src/ into docs/rup, in English.
    the entry points and marks it *assumed*, then assigns the levels.
 5. **Use cases.** Derived from the entry points: each route, command handler, job, message
    consumer or CLI command that achieves a user goal. Technical endpoints that serve one
-   goal become one use case.
+   goal become one use case. Since Pro 1.4 this step follows
+   [use-case discovery](use-case-discovery.md), and `coverage` shows the entry points that
+   no use case claims.
 6. **Specification.** The agent follows the code path of each use case: validation,
    branching, errors, side effects. The statechart shows only behaviour found in code. A
    branch that cannot be understood is an open question, not a guess.

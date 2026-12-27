@@ -34,10 +34,10 @@ When there are several actors, Pro also draws a diagram per actor with only the 
 
 ## Wireframes
 
-<div class="site-diagram" role="region" aria-label="Scrollable diagram: Wireframe of the checkout screen of the createOrder use case" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Scrollable diagram: Wireframe of the createOrder() use case: basket lines, shipping address and the Place order button" tabindex="0" markdown>
 
-![Wireframe of the checkout screen of the createOrder use case](../../assets/gallery/light/wireframes.svg#only-light){ loading=lazy }
-![Wireframe of the checkout screen of the createOrder use case](../../assets/gallery/dark/wireframes.svg#only-dark){ loading=lazy }
+![Wireframe of the createOrder() use case: basket lines, shipping address and the Place order button](../../assets/gallery/light/wireframes.svg#only-light){ loading=lazy }
+![Wireframe of the createOrder() use case: basket lines, shipping address and the Place order button](../../assets/gallery/dark/wireframes.svg#only-dark){ loading=lazy }
 
 </div>
 

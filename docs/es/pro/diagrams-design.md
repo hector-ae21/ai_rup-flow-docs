@@ -9,10 +9,10 @@ since: "1.0"
 
 ## Colaboración de análisis { #analysis-collaboration }
 
-<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Colaboración del caso de uso createOrder entre el actor, una frontera, un control y dos entidades" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Colaboración del caso de uso createOrder() entre el actor, una frontera, un control y dos entidades" tabindex="0" markdown>
 
-![Colaboración del caso de uso createOrder entre el actor, una frontera, un control y dos entidades](../../assets/gallery/light/collaboration.svg#only-light){ loading=lazy }
-![Colaboración del caso de uso createOrder entre el actor, una frontera, un control y dos entidades](../../assets/gallery/dark/collaboration.svg#only-dark){ loading=lazy }
+![Colaboración del caso de uso createOrder() entre el actor, una frontera, un control y dos entidades](../../assets/gallery/light/collaboration.svg#only-light){ loading=lazy }
+![Colaboración del caso de uso createOrder() entre el actor, una frontera, un control y dos entidades](../../assets/gallery/dark/collaboration.svg#only-dark){ loading=lazy }
 
 </div>
 
@@ -31,10 +31,10 @@ Paquetes por capa o por funcionalidad, según se haya registrado en una decisió
 
 ## Secuencia de diseño { #design-sequence }
 
-<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Secuencia de createOrder con el camino de fallo por falta de existencias y el límite de transacción" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Secuencia de createOrder() con el camino de fallo por falta de existencias y el límite de transacción" tabindex="0" markdown>
 
-![Secuencia de createOrder con el camino de fallo por falta de existencias y el límite de transacción](../../assets/gallery/light/sequence.svg#only-light){ loading=lazy }
-![Secuencia de createOrder con el camino de fallo por falta de existencias y el límite de transacción](../../assets/gallery/dark/sequence.svg#only-dark){ loading=lazy }
+![Secuencia de createOrder() con el camino de fallo por falta de existencias y el límite de transacción](../../assets/gallery/light/sequence.svg#only-light){ loading=lazy }
+![Secuencia de createOrder() con el camino de fallo por falta de existencias y el límite de transacción](../../assets/gallery/dark/sequence.svg#only-dark){ loading=lazy }
 
 </div>
 

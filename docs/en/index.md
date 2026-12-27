@@ -9,7 +9,7 @@ hide:
 
 <div class="site-hero__copy" markdown>
 
-<p class="site-eyebrow">RUP documentation skill · rup-flow 1.0</p>
+<p class="site-eyebrow">RUP documentation skill · rup-flow 1.1</p>
 
 # Document your system and build it <span>from the same models</span>
 
@@ -60,7 +60,7 @@ README.md
 
 <div markdown>**MIT**<span markdown>License of the free edition</span></div>
 <div markdown>**Node.js 18+**<span markdown>Docker only to draw diagrams</span></div>
-<div markdown>**14 diagrams**<span markdown>3 free and 11 in Pro, [see them](diagrams/index.md)</span></div>
+<div markdown>**15 diagrams**<span markdown>3 free and 12 in Pro, [see them](diagrams/index.md)</span></div>
 <div markdown>**Any agent**<span markdown>With a shell: [Claude, Codex, Gemini, Cursor and more](getting-started/compatible-agents.md)</span></div>
 
 </div>
@@ -131,7 +131,7 @@ PlantUML. MIT licensed.
 
 ### Pro <span class="rup-pro-tag">Pro</span> { data-toc-label="Pro" }
 
-The ranked domain model, fourteen diagram types, design, implementation and
+The ranked domain model, fifteen diagram types, design, implementation and
 traceability, code in both directions, themes, Mermaid, the interactive
 explorer, stack packs, domain libraries and subagents.
 
@@ -248,7 +248,7 @@ Structure, behaviour, editions, trust and delivery, with diagrams.
 
 ### Releases
 
-Free `1.0` and Pro `1.2`: what changed and how versions map.
+Free `1.1` and Pro `1.4`: what changed and how versions map.
 
 [Open the releases](releases/index.md)
 
@@ -258,8 +258,8 @@ Free `1.0` and Pro `1.2`: what changed and how versions map.
 
 <div class="site-callout" markdown>
 
-**Current documentation:** this site describes rup-flow `1.0` (free) and rup-flow
-Pro `1.3.0`. Use the version selector when you operate another release line so
+**Current documentation:** this site describes rup-flow `1.1` (free) and rup-flow
+Pro `1.4.0`. Use the version selector when you operate another release line so
 commands and configuration match the skill you installed.
 [How versions map](releases/versioning.md)
 

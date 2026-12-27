@@ -45,6 +45,8 @@ See [Domain model diagrams](diagrams-domain.md).
 
 ## 01 Requirements
 
+- Since Pro 1.4, use cases are found with [use-case discovery](use-case-discovery.md): one
+  context diagram per actor and an operations table per entity.
 - The use-case diagram groups use cases in packages inside the system boundary, with
   actors outside it; `include` and `extend` come from the cards' front matter. A
   separate diagram is drawn per actor when there are several.

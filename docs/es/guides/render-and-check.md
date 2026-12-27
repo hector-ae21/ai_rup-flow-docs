@@ -51,6 +51,16 @@ node scripts/rup.mjs check --root .
 | `not in traceability.csv` <span class="rup-pro-tag">Pro</span> | Un caso de uso no tiene fila de trazabilidad | Añade la fila |
 | `empty "code"`, `empty "test"` <span class="rup-pro-tag">Pro</span> | Una fila de trazabilidad tiene un hueco | Rellena la celda |
 | `traceability.csv not found` <span class="rup-pro-tag">Pro</span> | Falta la tabla de trazabilidad | Ejecuta `init` |
+| `transition ... has no use case` <span class="rup-pro-tag">Pro</span> | Una transición de contexto no nombra un caso de uso | Nómbralo o añade el caso de uso que falta |
+| `in no context diagram` <span class="rup-pro-tag">Pro</span> | Ningún actor llega al caso de uso | Añade su transición |
+| `neither use case nor reason` <span class="rup-pro-tag">Pro</span> | Una fila de la tabla de operaciones está sin responder | Indica el caso de uso, el motivo o la pregunta abierta |
+| `no use case covers it` <span class="rup-pro-tag">Pro</span> | Un punto de entrada del código no lo reclama nadie | Añade `entryPoints` a una ficha o una fila a `entry-points.csv` |
+| `not found in the code` <span class="rup-pro-tag">Pro</span> | Un punto de entrada reclamado no existe | Corrige el nombre o quita la referencia |
+| `is not camelCase, verb first` <span class="rup-pro-tag">Pro</span> | Un mensaje de colaboración a un control, una entidad o un repositorio no es una operación | Escríbelo como `verbObject(parameters)` |
+| `is not PascalCase` <span class="rup-pro-tag">Pro</span> | Un estado de ciclo de vida, o una entidad, no está en PascalCase | Renómbralo |
+| `should be named ...View`, `no control named ...Controller` <span class="rup-pro-tag">Pro</span> | Una colaboración no sigue el [esquema de nombres](../pro/naming.md) | Renombra en un paso aparte |
+| `does not exist` <span class="rup-pro-tag">Pro</span> | Una referencia a un caso de uso, una regla o un requisito no lleva a nada; es un error | Defínelo o corrige la referencia |
+| `the use-case index comes from an earlier version` <span class="rup-pro-tag">Pro</span> | El índice lo escribió una versión anterior de Pro | Ejecuta `index` |
 
 `check --strict` convierte las advertencias en un código de salida de error, algo adecuado para CI.
 

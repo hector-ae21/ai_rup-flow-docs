@@ -101,6 +101,8 @@ plugins:
             "Documentation": "Documentación"
             "The complete documentation set": "El conjunto de documentación completo"
             "Use-case cards": "Fichas de casos de uso"
+            "Use-case discovery": "Descubrimiento de casos de uso"
+            "Names": "Nombres"
             "Domain model diagrams": "Diagramas del modelo de dominio"
             "Requirements diagrams": "Diagramas de requisitos"
             "Analysis and design diagrams": "Diagramas de análisis y diseño"
@@ -243,7 +245,9 @@ nav:
       - Free and Pro compared: pro/compare.md
       - Documentation:
           - The complete documentation set: pro/documentation-set.md
+          - Use-case discovery: pro/use-case-discovery.md
           - Use-case cards: pro/use-case-cards.md
+          - Names: pro/naming.md
           - Domain model diagrams: pro/diagrams-domain.md
           - Requirements diagrams: pro/diagrams-requirements.md
           - Analysis and design diagrams: pro/diagrams-design.md

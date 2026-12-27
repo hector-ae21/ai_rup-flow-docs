@@ -7,7 +7,7 @@ description: Genera fichas de casos de uso, mantén el índice generado y conser
 
 ## Añade uno { #add-one }
 
-Pídele al agente: «Añade el caso de uso cancelOrder para el Customer», o ejecuta:
+Pídele al agente: «Añade el caso de uso cancelOrder() para el Customer», o ejecuta:
 
 ```console
 node scripts/rup.mjs new use-case cancelOrder --title "Cancel order" --actor Customer --package Ordering --goal "Cancel an order that has not shipped" --root .

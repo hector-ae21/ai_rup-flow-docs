@@ -15,6 +15,14 @@
       "language": "es,en,en-GB",
       "words": [
         "Arráncalo",
+        "Escríbelo",
+        "Renómbralo",
+        "Defínelo",
+        "heurística",
+        "Nómbralo",
+        "sobrescribirlo",
+        "tipadas",
+        "unrelate",
         "Autogeneración",
         "bloqueantes",
         "claude",
@@ -211,6 +219,7 @@
     "pageerror",
     "requestfailed",
     "extrahead",
-    "katex"
+    "katex",
+    "unrelate"
   ]
 }
