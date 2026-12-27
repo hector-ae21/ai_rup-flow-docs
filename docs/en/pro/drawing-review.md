@@ -42,6 +42,11 @@ diagram from being drawn.
 Sequences are not checked for proportion. Text is measured only in PlantUML output, and
 wireframes are not reviewed.
 
+Since Pro 1.6, a diagram that `index` or `status` generates gets advice only when the cards can
+solve it: a package too large for its view, to be split with `package`, or an overview whose use
+cases all share one package. An overview without relations that says what it leaves out is not
+counted by its elements.
+
 ## Views
 
 Draw a general diagram and one view per package, actor or part, such as

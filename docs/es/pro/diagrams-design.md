@@ -42,10 +42,10 @@ Paquetes por capa o por funcionalidad, según se haya registrado en una decisió
 
 ## Secuencia de diseño { #design-sequence }
 
-<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Secuencia de createOrder(): una dirección incompleta responde 422; si no, empieza una transacción, cada línea se bloquea en un bucle, superar las existencias responde 409 y con existencias suficientes se guarda el pedido y se responde 201" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Secuencia de createOrder(): una dirección incompleta responde 422; si no, empieza una transacción, cada línea se bloquea en un bucle, superar las existencias responde 409 y con existencias suficientes se guarda el pedido y se responde 201; las ramas llevan los identificadores A1 y A2 y una nota dice que A3 no envía nada" tabindex="0" markdown>
 
-![Secuencia de createOrder(): una dirección incompleta responde 422; si no, empieza una transacción, cada línea se bloquea en un bucle, superar las existencias responde 409 y con existencias suficientes se guarda el pedido y se responde 201](../../assets/gallery/light/sequence.svg#only-light){ loading=lazy }
-![Secuencia de createOrder(): una dirección incompleta responde 422; si no, empieza una transacción, cada línea se bloquea en un bucle, superar las existencias responde 409 y con existencias suficientes se guarda el pedido y se responde 201](../../assets/gallery/dark/sequence.svg#only-dark){ loading=lazy }
+![Secuencia de createOrder(): una dirección incompleta responde 422; si no, empieza una transacción, cada línea se bloquea en un bucle, superar las existencias responde 409 y con existencias suficientes se guarda el pedido y se responde 201; las ramas llevan los identificadores A1 y A2 y una nota dice que A3 no envía nada](../../assets/gallery/light/sequence.svg#only-light){ loading=lazy }
+![Secuencia de createOrder(): una dirección incompleta responde 422; si no, empieza una transacción, cada línea se bloquea en un bucle, superar las existencias responde 409 y con existencias suficientes se guarda el pedido y se responde 201; las ramas llevan los identificadores A1 y A2 y una nota dice que A3 no envía nada](../../assets/gallery/dark/sequence.svg#only-dark){ loading=lazy }
 
 </div>
 

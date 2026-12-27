@@ -100,6 +100,7 @@ Override single colors on top of a preset, in the configuration or with a flag:
 | `cancel` | Cancel paths (`-[dotted]->`) |
 | `layers` | The View, Control, Model and External systems boxes, in that order. Three or four colors; a list of three leaves the preset color for external systems |
 | `levels` | Exactly four colors, one per domain-model level |
+| `stages` | Exactly five colors, one per stage of the [status panel](status.md): specified, analyzed, designed, implemented, tested. Since Pro 1.6 |
 
 ```json
 { "theme": { "preset": "ocean", "colors": { "accent": "#0A7A5A" } } }
@@ -109,7 +110,7 @@ Override single colors on top of a preset, in the configuration or with a flag:
 RUP render --theme ocean --color-accent "#0A7A5A"
 ```
 
-Colors must be `#RRGGBB`; a wrong value or a wrong number of `levels` stops the render
+Colors must be `#RRGGBB`; a wrong value or a wrong number of colors in a list stops the render
 with a message.
 
 ## Fonts and shape

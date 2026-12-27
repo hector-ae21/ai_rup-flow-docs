@@ -101,6 +101,8 @@ plugins:
             "Documentation": "Documentación"
             "The complete documentation set": "El conjunto de documentación completo"
             "Use-case cards": "Fichas de casos de uso"
+            "Branches and fields": "Ramas y campos"
+            "Status panel": "Panel de estado"
             "Use-case discovery": "Descubrimiento de casos de uso"
             "Names": "Nombres"
             "Domain model diagrams": "Diagramas del modelo de dominio"
@@ -248,6 +250,8 @@ nav:
           - The complete documentation set: pro/documentation-set.md
           - Use-case discovery: pro/use-case-discovery.md
           - Use-case cards: pro/use-case-cards.md
+          - Branches and fields: pro/flow-tracing.md
+          - Status panel: pro/status.md
           - Names: pro/naming.md
           - Domain model diagrams: pro/diagrams-domain.md
           - Requirements diagrams: pro/diagrams-requirements.md

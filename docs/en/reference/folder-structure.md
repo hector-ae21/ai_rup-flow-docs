@@ -44,6 +44,7 @@ Pro writes the same tree and fills in the rest. New or fuller entries are marked
 ├── 01-requirements/
 │   ├── README.md                      use-case index and diagrams
 │   ├── use-case-overview.puml/.svg    general use-case diagram                   (Pro)
+│   ├── use-cases-package_<name>.puml  per package, above 12 use cases    (Pro)
 │   ├── use-cases-<actor>.puml/.svg    one per actor when there are several      (Pro)
 │   ├── context-<actor>.puml/.svg      situations of an actor and its use cases   (Pro)
 │   ├── operations.csv                 operations per entity                      (Pro)
@@ -73,6 +74,7 @@ Pro writes the same tree and fills in the rest. New or fuller entries are marked
     ├── project-profile.md             objective, constraints, stack            (Pro)
     ├── traceability.csv               requirement to code and test              (Pro)
     ├── open-questions.md
+    ├── status/                        status panel, from "status"              (Pro)
     ├── entry-points.csv               entry points without a card claim          (Pro)
     ├── audit.md                       findings with evidence                    (Pro)
     └── decisions/DEC-001-*.md         decision records                          (Pro)

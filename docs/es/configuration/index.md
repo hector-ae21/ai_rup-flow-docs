@@ -37,8 +37,12 @@ opcionales porque se aplican los valores por defecto que se indican más abajo.
 | `project` | nombre de la carpeta | <span class="rup-free-tag">Free</span> | Nombre usado en los títulos |
 | `outDir` | `docs/rup` | <span class="rup-free-tag">Free</span> | Raíz de la documentación, relativa a la raíz del proyecto |
 | `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Idioma de los documentos. Los nombres de fichero, los ID, las claves del front matter y los identificadores de PlantUML se quedan en inglés |
-| `codeRoot` | `.` | <span class="rup-pro-tag">Pro</span> | Dónde está el código; lo leen `scan` y la generación de código |
+| `codeRoot` | `.`; `init` escribe `src` cuando existe | <span class="rup-pro-tag">Pro</span> | Dónde está el código; lo leen `scan` y la generación de código |
 | `includeTooling` | `false` | <span class="rup-pro-tag">Pro</span> | Busca puntos de entrada también en las carpetas `tools/`, `scripts/` y de benchmarks. Desde Pro 1.4 |
+| `interface` | `screens` | <span class="rup-pro-tag">Pro</span> | Cómo se accede al sistema: `screens`, `api`, `commands`, separados por comas. Una ficha puede sustituirlo. Desde Pro 1.6 |
+| `language.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Palabras técnicas que pertenecen al dominio, para que `check` no aconseje sobre ellas. Desde Pro 1.6 |
+| `privacy.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Valores que `check` admite en la documentación. Desde Pro 1.6 |
+| `writtenBy` | lo fija la CLI | <span class="rup-pro-tag">Pro</span> | Edición y versión que escribieron por última vez la documentación; lo fijan `init` e `index`. Desde Pro 1.6 |
 | `paths.*` | carpetas numeradas | <span class="rup-free-tag">Free</span> | Nombre de la carpeta de cada disciplina dentro de `outDir` |
 | `useCaseDir` | `use-cases` | <span class="rup-free-tag">Free</span> | Subcarpeta que contiene una carpeta por caso de uso |
 | `plantuml.url` | `http://127.0.0.1:8085` | <span class="rup-free-tag">Free</span> | Dirección del servidor PlantUML |
@@ -55,6 +59,8 @@ opcionales porque se aplican los valores por defecto que se indican más abajo.
 | `theme.roundCorner` | `6` | <span class="rup-pro-tag">Pro</span> | Radio de las esquinas de las cajas |
 | `mermaid.image` | imagen fijada | <span class="rup-pro-tag">Pro</span> | Imagen de contenedor que dibuja Mermaid |
 | `mermaid.timeoutMs` | `180000` | <span class="rup-pro-tag">Pro</span> | Tiempo máximo para un lote de Mermaid |
+
+El proyecto es el directorio más cercano con `rup.config.json`, desde el actual hacia arriba.
 
 ## Precedencia { #precedence }
 

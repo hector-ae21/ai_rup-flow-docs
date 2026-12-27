@@ -12,13 +12,14 @@ skill gratuita e indica cuál:
 
 ```console
 RUP version
-rup-flow Pro 1.5.0 (built on rup-flow free 1.2.0)
+rup-flow Pro 1.6.0 (built on rup-flow free 1.3.0)
 ```
 
 ## Compatibilidad { #compatibility }
 
 | Pro | Contiene la gratuita | Línea de documentación |
 | --- | --- | --- |
+| 1.6.0 | 1.3.0 | 1.3 |
 | 1.5.0 | 1.2.0 | 1.2 |
 | 1.4.0 | 1.1.0 | 1.1 |
 | 1.3.0 | 1.0.2 | 1.0 |
@@ -33,6 +34,22 @@ documenta en la línea de la versión gratuita que contiene. Las páginas y fila
 después de Pro 1.0.
 
 ## Registro de cambios de Pro { #pro-changelog }
+
+### 1.6.0
+
+Construida sobre rup-flow free 1.3.0. Un proyecto que ejecute `check --strict` puede fallar con las advertencias nuevas.
+
+- [Los flujos alternativos se siguen](flow-tracing.md) por su identificador desde la ficha hasta la especificación, el análisis, la secuencia de diseño y una prueba. Se informa de los campos de los wireframes que no llegan ni a la especificación ni al modelo de dominio.
+- [`status`](status.md): un panel con la etapa de cada caso de uso sobre el diagrama de contexto de cada actor y una tabla; `check` avisa cuando está obsoleto. Lista de colores del tema `stages`.
+- [`new use-cases --from <csv>`](use-case-cards.md#many-use-cases-at-once) crea muchos casos de uso a la vez.
+- [`interface`](use-case-cards.md#interface) indica cómo se accede al sistema. Sin pantallas no hay wireframes.
+- Por encima de 12 casos de uso en varios paquetes, la [vista general](diagrams-requirements.md#large-sets) muestra actores y paquetes, y cada paquete tiene su propio diagrama.
+- `check` compara los totales escritos a mano con el contenido, encuentra [datos personales y secretos](../guides/render-and-check.md#what-the-documents-say) y aconseja sobre palabras de diseño o de código, sobre documentación escrita por una versión anterior, sobre estados de contexto recargados y sobre colaboraciones que dibujan abajo al actor que empieza.
+- El proyecto es el directorio más cercano con `rup.config.json`; `init` toma `src` como `codeRoot` cuando existe.
+- Un caso de uso nuevo no tiene requisito salvo que se indique `--requirement`.
+- Las tablas de las plantillas se distribuyen sin filas de ejemplo.
+- La revisión del dibujo ya no aconseja sobre los diagramas generados salvo que las fichas puedan resolverlo.
+- Corregido: `scan` encuentra modelos de Prisma y de ORM, servicios con nombre de fichero y los contratos y pruebas junto a la raíz del código, y da a cada trabajo de una tabla de despacho su propia línea. Las opciones como `--id` en una etiqueta ya no aparecen tachadas. Los diagramas de estado del panel se titulan "Status". La plantilla de especificación se lee de arriba abajo.
 
 ### 1.5.0
 

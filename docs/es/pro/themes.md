@@ -100,6 +100,7 @@ Sobrescribe colores sueltos sobre un preajuste, en la configuración o con un fl
 | `cancel` | Los caminos de cancelación (`-[dotted]->`) |
 | `layers` | Las cajas View, Control, Model y External systems, en ese orden. Tres o cuatro colores; una lista de tres deja el color del preajuste para los sistemas externos |
 | `levels` | Exactamente cuatro colores, uno por nivel del modelo de dominio |
+| `stages` | Exactamente cinco colores, uno por etapa del [panel de estado](status.md): specified, analyzed, designed, implemented, tested. Desde Pro 1.6 |
 
 ```json
 { "theme": { "preset": "ocean", "colors": { "accent": "#0A7A5A" } } }
@@ -109,7 +110,7 @@ Sobrescribe colores sueltos sobre un preajuste, en la configuración o con un fl
 RUP render --theme ocean --color-accent "#0A7A5A"
 ```
 
-Los colores deben ser `#RRGGBB`; un valor erróneo o un número incorrecto de `levels`
+Los colores deben ser `#RRGGBB`; un valor erróneo o un número incorrecto de colores en una lista
 detiene el renderizado con un mensaje.
 
 ## Fuentes y forma { #fonts-and-shape }

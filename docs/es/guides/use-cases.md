@@ -23,7 +23,7 @@ objeto.
 | `--actor` | Uno o varios actores, separados por comas |
 | `--package` | Grupo de casos de uso relacionados |
 | `--goal` | El objetivo del usuario en una frase |
-| `--requirement` | Identificador del requisito, `RF-001` por defecto |
+| `--requirement` | Identificador del requisito; ninguno si no se indica |
 | `--includes`, `--extends` | Nombres de casos de uso relacionados |
 
 `includes` es solo para el comportamiento que se ejecuta siempre. El comportamiento opcional

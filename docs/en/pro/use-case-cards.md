@@ -21,6 +21,35 @@ the test.
 `RUP new use-case <name>` creates all four, assigns the next identifier, adds the row to
 the traceability table and refreshes the index.
 
+## Many use cases at once { #many-use-cases-at-once }
+
+Since Pro 1.6.
+
+```console
+RUP new use-cases --from docs/rup/01-requirements/operations.csv
+```
+
+`operations.csv` works as it is: each use case in its `use_case` column gets its cards, and the
+entity becomes the package. A table of your own needs a `use_case` or `name` column and may add
+`title`, `actor`, `package`, `goal`, `requirement`, `includes`, `extends` and `interface`, with
+several names in a cell separated by `;`.
+
+```csv
+name,title,actor,package
+createOrder,Create order,Customer,Ordering
+shipOrder,Ship order,Warehouse,Fulfilment
+```
+
+A use case that already has a card is left as it is.
+
+## Interface { #interface }
+
+Since Pro 1.6, `interface` says how the system is reached: `screens` (the default), `api` or
+`commands`, several separated by commas. It is set in the
+[configuration](../configuration/index.md), and a card, or `--interface` when creating it,
+overrides it. Without `screens` there are no wireframes, and the boundary of a human actor is the
+API or command, such as `OrderingApi` or `CreateOrderCommand`.
+
 ## One navigation table
 
 Every card of a use case starts with the same table, so you move between disciplines
@@ -61,5 +90,5 @@ as is usual in use-case diagrams.
 - The main flow reaches the goal and each step has a system response.
 - Failure and alternative paths exist for each input and precondition.
 - Entities, attributes and rules referenced exist in the domain model.
-- The wireframes cover the fields of the flow.
+- With screens, the wireframes cover the fields of the flow.
 - The row exists in the traceability table.

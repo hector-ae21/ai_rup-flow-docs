@@ -38,6 +38,11 @@ code `1`.
 | `template <path>` | <span class="rup-pro-tag">Pro</span> | Print or write one template, or list them. Since Pro 1.3. |
 | `context <Actor>` | <span class="rup-pro-tag">Pro</span> | Scaffold the context diagram of an actor. Since Pro 1.4. |
 | `coverage` | <span class="rup-pro-tag">Pro</span> | Entry points covered by a use case, excluded and uncovered. Since Pro 1.4. |
+| `new use-cases --from <csv>` | <span class="rup-pro-tag">Pro</span> | Create the use cases of a table. Since Pro 1.6. |
+| `status` | <span class="rup-pro-tag">Pro</span> | Write the status panel: how far each use case has come. Since Pro 1.6. |
+
+`new`, `index`, `render`, `check` and the Pro commands that work on a project stop when there is no
+`rup.config.json`: run `init` at the project root first, or pass `--root`.
 
 Without a command the CLI prints its usage.
 
@@ -45,7 +50,7 @@ Without a command the CLI prints its usage.
 
 | Flag | Meaning |
 | --- | --- |
-| `--root <dir>` | Project root. Defaults to the current directory. |
+| `--root <dir>` | Project root. Defaults to the nearest directory with `rup.config.json`, from the current one upwards. |
 | `--out <dir>` | Documentation directory, relative to the root (overrides `outDir`). |
 | `--lang <code>` | Language of the documents (overrides `docLanguage`). |
 | `--project <name>` | Project name used in titles. |
@@ -58,7 +63,7 @@ Without a command the CLI prints its usage.
 | Flag | Meaning |
 | --- | --- |
 | `--theme <preset>` | Palette: `default`, `ocean`, `forest`, `sunset`, `grape`, `mono`, `dark` or `high-contrast`. |
-| `--color-<name> "#RRGGBB"` | Override one color: `background`, `text`, `line`, `border`, `primary`, `secondary`, `accent` or `note`. |
+| `--color-<name> "#RRGGBB"` | Override one color: `background`, `text`, `line`, `border`, `primary`, `secondary`, `accent`, `note`, `success`, `failure` or `cancel`. |
 | `--font <name>`, `--font-size <n>` | Font family and size of the diagrams. |
 | `--diagram-language plantuml\|mermaid` | Language of the diagram sources. |
 | `--outputs svg,png,html` | What `render` produces: SVG, PNG previews, the explorer. |
@@ -70,6 +75,8 @@ Without a command the CLI prints its usage.
 ```console
 RUP init --out docs/rup --lang es --project shop
 ```
+
+Without `--code-root`, `codeRoot` is `src` when that folder exists.
 
 Creates the configuration and the skeleton. Files that exist are skipped. The report
 lists what was created; in the free edition it also says how many artifacts are
@@ -87,7 +94,8 @@ RUP new use-case createOrder --title "Create order" --actor Customer --package O
 | `--actor <names>` | Actors, comma separated. Defaults to `Actor`. |
 | `--package <name>` | Package. Defaults to `General`. |
 | `--goal <text>` | The goal in one sentence. |
-| `--requirement <id>` | Requirement identifier. Defaults to `RF-001`. |
+| `--requirement <id>` | Requirement identifier. Without it the use case has none. |
+| `--interface <kinds>` <span class="rup-pro-tag">Pro</span> | How the use case is reached: `screens`, `api`, `commands`. Since Pro 1.6. |
 | `--includes <names>`, `--extends <names>` | Names of related use cases. |
 | `--id <UC-xxx>` | Force the identifier instead of the next free one. |
 | `--discipline <list>` <span class="rup-pro-tag">Pro</span> | Which cards to create: `requirements,analysis,design,implementation`. |
@@ -95,6 +103,17 @@ RUP new use-case createOrder --title "Create order" --actor Customer --package O
 The name must be camelCase made of letters and digits. The command fails otherwise.
 <span class="rup-pro-tag">Pro</span> also adds the row of the use case to the
 traceability table.
+
+## `new use-cases` <span class="rup-pro-tag">Pro</span> { #new-use-cases }
+
+Since Pro 1.6.
+
+```console
+RUP new use-cases --from docs/rup/01-requirements/operations.csv
+```
+
+Creates the use cases of a CSV table and leaves alone those that already have a card. See
+[Many use cases at once](../pro/use-case-cards.md#many-use-cases-at-once).
 
 ## `render`
 
@@ -122,6 +141,22 @@ some examples; `--all` lists every one. Since Pro 1.4.
 hard to read is printed as `advice`, which never fails the command, not even with
 `--strict`. See [Drawing review](../pro/drawing-review.md). Since Pro 1.5.
 
+<span class="rup-pro-tag">Pro</span> Since Pro 1.6 it also follows
+[alternative flows and wireframe fields](../pro/flow-tracing.md) and checks
+[what the documents say](../guides/render-and-check.md#what-the-documents-say). A project that
+passed `check --strict` may fail after the upgrade.
+
+## `status` <span class="rup-pro-tag">Pro</span> { #status }
+
+Since Pro 1.6.
+
+```console
+RUP status
+RUP render
+```
+
+Writes the [status panel](../pro/status.md) in the quality folder.
+
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
 Writes `explorer.html` in the documentation directory: one file, no server, no
@@ -137,7 +172,9 @@ RUP scan --code-root src --write
 Prints, or with `--write` saves as `04-implementation/code-inventory.json`, the
 extensions, manifests and the candidate entities, entry points, services,
 persistence, tests and contracts of the code. `--limit <n>` caps each sample (60 by
-default). Since Pro 1.4 it also lists the
+default). Since Pro 1.6 it recognizes Prisma and ORM models and services named by file, and also
+looks at the schemas, contracts and tests in folders beside the code root, such as `prisma`,
+`migrations`, `contracts` or `test`. Since Pro 1.4 it also lists the
 [entry points](../pro/use-case-discovery.md#entry-point-coverage). The agent reads it to start [code to RUP](../pro/code-to-rup.md).
 
 ## `context` <span class="rup-pro-tag">Pro</span> { #context }
@@ -201,8 +238,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` prints `rup-flow free 1.2.0`, or for Pro `rup-flow Pro 1.5.0 (built on
-rup-flow free 1.2.0)`. With `--json` it prints the edition and versions as JSON.
+`version` prints `rup-flow free 1.3.0`, or for Pro `rup-flow Pro 1.6.0 (built on
+rup-flow free 1.3.0)`. With `--json` it prints the edition and versions as JSON.
 `editions` prints the catalogue as a checklist of what the installation includes.
 
 ## `server`

@@ -23,7 +23,7 @@ object.
 | `--actor` | One or several actors, comma separated |
 | `--package` | Group of related use cases |
 | `--goal` | The user goal in one sentence |
-| `--requirement` | Requirement identifier, `RF-001` by default |
+| `--requirement` | Requirement identifier; none unless given |
 | `--includes`, `--extends` | Names of related use cases |
 
 `includes` is only for behavior that runs every time. Optional or conditional behavior is

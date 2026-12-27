@@ -24,6 +24,7 @@ folder name in every discipline.
 | Entity life-cycle state | PascalCase | `InReview` |
 | Specification state | Who has the turn, or what is shown | `CustomerTurn`, `OrderSummary` |
 | Collaboration: boundary of a human actor | `<UseCase>View` | `CreateOrderView` |
+| Collaboration: boundary of a human actor, without screens | The API `<Name>Api` or the command `<UseCase>Command` it uses | `OrdersApi`, `IssueKeysCommand` |
 | Collaboration: boundary towards an API, a system or the clock | The name of that system | `PaymentGateway` |
 | Collaboration: control | `<Entity>Controller`, singular, shared by the use cases of the entity; `<UseCase>Controller` for a use case of several entities or one the system or time starts | `OrderController` |
 | Collaboration: message | A camelCase operation, verb first, with its parameters and the returned type; a yes/no question reads as one. What a person does may be prose | `validateLines(lines) : boolean`, `isInStock(product)` |

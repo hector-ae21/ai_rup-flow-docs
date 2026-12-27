@@ -21,6 +21,12 @@ carpeta, así que actualizarla nunca reescribe tus documentos.
 
 En Claude en la web, sube el ZIP nuevo en **Customize → Skills**.
 
+!!! warning "`check --strict` puede fallar después de actualizar"
+
+    <span class="rup-pro-tag">Pro</span> Pro 1.6 añade advertencias sobre flujos alternativos, campos de
+    wireframes, totales y datos personales. Un proyecto que pasaba `check --strict` puede fallar hasta
+    que se resuelvan. `index` registra además la versión que escribió la documentación.
+
 ## Agentes que leen un fichero de instrucciones { #agents-that-read-an-instruction-file }
 
 Vuelve a ejecutar `instructions` para cada destino. Solo sustituye el bloque delimitado,

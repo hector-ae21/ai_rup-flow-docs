@@ -9,6 +9,26 @@ Changes of the free skill. The format follows [Keep a Changelog](https://keepach
 
 ## Unreleased
 
+## 1.3.0
+
+### Added
+
+- A `written` hook for extension modules, called after `init` or the index has written the documentation.
+- For extension modules, a `useCaseFiles` hook over the templates of `new use-case`, commands of the form `new <kind>`, and `newUseCase` in the context of a command.
+
+### Changed
+
+- The project is the nearest directory with `rup.config.json`, from the current one upwards. `new`, `index`, `render`, `check` and the commands of an extension fail when there is none.
+- `init` sets `codeRoot` to `src` when that folder exists and `--code-root` is not given.
+- The Pro tip is printed by `init` only.
+- A new use case has no requirement unless `--requirement` is given, and `check` reports an empty one in the traceability.
+- The tables of the templates are shipped without example rows.
+
+### Fixed
+
+- The specification template keeps the start and the decision in one column, read from top to bottom.
+- The class diagram of the shop example uses `CreateOrderView` and `OrderController`.
+
 ## 1.2.0
 
 ### Added

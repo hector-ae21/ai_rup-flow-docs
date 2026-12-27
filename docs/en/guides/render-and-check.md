@@ -62,8 +62,33 @@ node scripts/rup.mjs check --root .
 | `does not exist` <span class="rup-pro-tag">Pro</span> | A reference to a use case, rule or requirement leads nowhere; an error | Define it or correct the reference |
 | `the use-case index comes from an earlier version` <span class="rup-pro-tag">Pro</span> | The index was written by an earlier Pro | Run `index` |
 | `advice` <span class="rup-pro-tag">Pro</span> | A rendered diagram is hard to read; it never fails the check | See [Drawing review](../pro/drawing-review.md) |
+| `flow`, `branch`, `field` <span class="rup-pro-tag">Pro</span> | An alternative flow or a wireframe input gets lost on the way | See [Branches and fields](../pro/flow-tracing.md) |
+| `the status panel is out of date` <span class="rup-pro-tag">Pro</span> | The documentation changed since `status` wrote the panel | Run `status` |
 
 `check --strict` turns warnings into a failing exit code, which suits CI.
+
+## What the documents say { #what-the-documents-say }
+
+<span class="rup-pro-tag">Pro</span> Since Pro 1.6, `check` also reads the text.
+
+- **Totals.** A total written by hand that differs from the content, such as "5 use cases" when
+  there are four, is a warning. Write `<!-- count:use-cases -->4<!-- /count -->` and `index` keeps
+  it; `actors`, `requirements`, `rules` and `entities` work the same way.
+- **Personal data and secrets.** E-mail addresses, private hosts, IP addresses, home folders and
+  tokens or keys in the documentation are warnings, with the value masked. Reserved example
+  addresses are accepted. List the values that may stay in `privacy.ignore`.
+- **Language.** Requirements and analysis say what, not how. Protocols, data stores, frameworks and
+  file names in them are advice; list the words that belong to your domain in `language.ignore`.
+- **Version.** `init` and `index` record the edition and version in `writtenBy`. Documentation
+  written by an older version gets the advice to run `index`.
+- **Diagrams.** A context state with more than two transitions back to itself, and a collaboration
+  that draws the starting actor at the bottom, get advice.
+
+Warnings fail the command with `--strict`; advice never does.
+
+```json title="rup.config.json"
+{ "language": { "ignore": ["SQL"] }, "privacy": { "ignore": ["support@shop.io"] } }
+```
 
 ## What `check` does not do
 

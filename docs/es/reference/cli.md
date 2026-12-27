@@ -38,6 +38,11 @@ terminan con el código `1`.
 | `template <path>` | <span class="rup-pro-tag">Pro</span> | Muestra o escribe una plantilla, o las lista. Desde Pro 1.3. |
 | `context <Actor>` | <span class="rup-pro-tag">Pro</span> | Genera el diagrama de contexto de un actor. Desde Pro 1.4. |
 | `coverage` | <span class="rup-pro-tag">Pro</span> | Puntos de entrada cubiertos por un caso de uso, excluidos y sin cubrir. Desde Pro 1.4. |
+| `new use-cases --from <csv>` | <span class="rup-pro-tag">Pro</span> | Crea los casos de uso de una tabla. Desde Pro 1.6. |
+| `status` | <span class="rup-pro-tag">Pro</span> | Escribe el panel de estado: hasta dónde ha llegado cada caso de uso. Desde Pro 1.6. |
+
+`new`, `index`, `render`, `check` y los comandos de Pro que trabajan sobre un proyecto se detienen si no
+hay `rup.config.json`: ejecuta antes `init` en la raíz del proyecto o indica `--root`.
 
 Sin un comando, la CLI muestra su modo de uso.
 
@@ -45,7 +50,7 @@ Sin un comando, la CLI muestra su modo de uso.
 
 | Opción | Significado |
 | --- | --- |
-| `--root <dir>` | Raíz del proyecto. Por defecto, el directorio actual. |
+| `--root <dir>` | Raíz del proyecto. Por defecto, el directorio más cercano con `rup.config.json`, desde el actual hacia arriba. |
 | `--out <dir>` | Directorio de la documentación, relativo a la raíz (sobrescribe `outDir`). |
 | `--lang <code>` | Idioma de los documentos (sobrescribe `docLanguage`). |
 | `--project <name>` | Nombre del proyecto que aparece en los títulos. |
@@ -58,7 +63,7 @@ Sin un comando, la CLI muestra su modo de uso.
 | Opción | Significado |
 | --- | --- |
 | `--theme <preset>` | Paleta: `default`, `ocean`, `forest`, `sunset`, `grape`, `mono`, `dark` o `high-contrast`. |
-| `--color-<name> "#RRGGBB"` | Sobrescribe un color: `background`, `text`, `line`, `border`, `primary`, `secondary`, `accent` o `note`. |
+| `--color-<name> "#RRGGBB"` | Sobrescribe un color: `background`, `text`, `line`, `border`, `primary`, `secondary`, `accent`, `note`, `success`, `failure` o `cancel`. |
 | `--font <name>`, `--font-size <n>` | Familia y tamaño de la fuente de los diagramas. |
 | `--diagram-language plantuml\|mermaid` | Lenguaje de las fuentes de los diagramas. |
 | `--outputs svg,png,html` | Lo que produce `render`: SVG, vistas PNG, el explorador. |
@@ -70,6 +75,8 @@ Sin un comando, la CLI muestra su modo de uso.
 ```console
 RUP init --out docs/rup --lang es --project shop
 ```
+
+Sin `--code-root`, `codeRoot` es `src` cuando esa carpeta existe.
 
 Crea la configuración y el esqueleto. Los ficheros que ya existen se omiten. El informe
 enumera lo que se ha creado; en la edición gratuita indica además cuántos artefactos hay
@@ -87,7 +94,8 @@ RUP new use-case createOrder --title "Create order" --actor Customer --package O
 | `--actor <names>` | Actores, separados por comas. Por defecto, `Actor`. |
 | `--package <name>` | Paquete. Por defecto, `General`. |
 | `--goal <text>` | El objetivo en una frase. |
-| `--requirement <id>` | Identificador del requisito. Por defecto, `RF-001`. |
+| `--requirement <id>` | Identificador del requisito. Sin él, el caso de uso no tiene ninguno. |
+| `--interface <kinds>` <span class="rup-pro-tag">Pro</span> | Cómo se accede al caso de uso: `screens`, `api`, `commands`. Desde Pro 1.6. |
 | `--includes <names>`, `--extends <names>` | Nombres de casos de uso relacionados. |
 | `--id <UC-xxx>` | Fuerza el identificador en lugar del siguiente libre. |
 | `--discipline <list>` <span class="rup-pro-tag">Pro</span> | Qué fichas crear: `requirements,analysis,design,implementation`. |
@@ -95,6 +103,17 @@ RUP new use-case createOrder --title "Create order" --actor Customer --package O
 El nombre debe estar en camelCase y formado por letras y dígitos. En caso contrario, el
 comando falla. <span class="rup-pro-tag">Pro</span> añade además la fila del caso de uso
 a la tabla de trazabilidad.
+
+## `new use-cases` <span class="rup-pro-tag">Pro</span> { #new-use-cases }
+
+Desde Pro 1.6.
+
+```console
+RUP new use-cases --from docs/rup/01-requirements/operations.csv
+```
+
+Crea los casos de uso de una tabla CSV y deja como están los que ya tienen ficha. Consulta
+[Muchos casos de uso a la vez](../pro/use-case-cards.md#many-use-cases-at-once).
 
 ## `render`
 
@@ -123,6 +142,22 @@ algunos ejemplos; `--all` los enumera todos. Desde Pro 1.4.
 cuesta leer se imprime como `advice`, que nunca hace fallar el comando, ni siquiera con
 `--strict`. Consulta [Revisión del dibujo](../pro/drawing-review.md). Desde Pro 1.5.
 
+<span class="rup-pro-tag">Pro</span> Desde Pro 1.6 sigue además los
+[flujos alternativos y los campos de los wireframes](../pro/flow-tracing.md) y comprueba
+[lo que dicen los documentos](../guides/render-and-check.md#what-the-documents-say). Un proyecto
+que pasaba `check --strict` puede fallar después de actualizar.
+
+## `status` <span class="rup-pro-tag">Pro</span> { #status }
+
+Desde Pro 1.6.
+
+```console
+RUP status
+RUP render
+```
+
+Escribe el [panel de estado](../pro/status.md) en la carpeta de calidad.
+
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
 Escribe `explorer.html` en el directorio de la documentación: un solo fichero, sin
@@ -138,7 +173,9 @@ RUP scan --code-root src --write
 Muestra, o con `--write` guarda como `04-implementation/code-inventory.json`, las
 extensiones, los manifiestos y las entidades, puntos de entrada, servicios, persistencia,
 tests y contratos candidatos del código. `--limit <n>` limita cada muestra (60 por
-defecto). Desde Pro 1.4 enumera además los
+defecto). Desde Pro 1.6 reconoce los modelos de Prisma y de ORM y los servicios con nombre de
+fichero, y mira también los esquemas, contratos y pruebas de las carpetas junto a la raíz del código,
+como `prisma`, `migrations`, `contracts` o `test`. Desde Pro 1.4 enumera además los
 [puntos de entrada](../pro/use-case-discovery.md#entry-point-coverage). El agente lo lee para empezar [De código a RUP](../pro/code-to-rup.md).
 
 ## `context` <span class="rup-pro-tag">Pro</span> { #context }
@@ -203,8 +240,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` muestra `rup-flow free 1.2.0` o, en Pro, `rup-flow Pro 1.5.0 (built on
-rup-flow free 1.2.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
+`version` muestra `rup-flow free 1.3.0` o, en Pro, `rup-flow Pro 1.6.0 (built on
+rup-flow free 1.3.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
 `editions` muestra el catálogo como una lista de comprobación de lo que incluye la
 instalación.
 
