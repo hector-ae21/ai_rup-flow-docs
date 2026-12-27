@@ -1,0 +1,787 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/architecture/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/behavior/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/behavior/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/architecture/behavior/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/decisions/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/decisions/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/architecture/decisions/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/delivery/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/delivery/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/architecture/delivery/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/editions/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/editions/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/architecture/editions/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/structure/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/structure/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/architecture/structure/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/trust-and-data/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/architecture/trust-and-data/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/architecture/trust-and-data/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/configuration/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/configuration/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/configuration/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/contributing/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/contributing/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/contributing/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/diagrams/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/diagrams/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/diagrams/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/diagrams/analysis-classes/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/diagrams/analysis-classes/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/diagrams/analysis-classes/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/diagrams/conventions/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/diagrams/conventions/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/diagrams/conventions/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/diagrams/domain-model-simple/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/diagrams/domain-model-simple/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/diagrams/domain-model-simple/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/diagrams/specification/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/diagrams/specification/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/diagrams/specification/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/getting-started/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/getting-started/compatible-agents/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/getting-started/compatible-agents/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/getting-started/compatible-agents/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/getting-started/first-documentation/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/getting-started/first-documentation/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/getting-started/first-documentation/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/getting-started/how-it-works/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/getting-started/how-it-works/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/getting-started/how-it-works/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/getting-started/installation/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/getting-started/installation/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/getting-started/installation/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/guides/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/guides/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/guides/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/guides/document-a-system/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/guides/document-a-system/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/guides/document-a-system/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/guides/render-and-check/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/guides/render-and-check/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/guides/render-and-check/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/guides/troubleshooting/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/guides/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/guides/troubleshooting/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/guides/use-cases/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/guides/use-cases/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/guides/use-cases/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/code-to-rup/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/code-to-rup/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/code-to-rup/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/compare/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/compare/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/compare/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/diagrams-design/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/diagrams-design/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/diagrams-design/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/diagrams-domain/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/diagrams-domain/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/diagrams-domain/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/diagrams-requirements/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/diagrams-requirements/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/diagrams-requirements/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/documentation-set/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/documentation-set/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/documentation-set/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/domain-libraries/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/domain-libraries/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/domain-libraries/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/explorer/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/explorer/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/explorer/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/get-pro/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/get-pro/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/get-pro/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/license-and-support/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/license-and-support/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/license-and-support/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/mermaid/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/mermaid/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/mermaid/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/naming/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/naming/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/naming/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/packs/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/packs/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/packs/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/rup-to-code/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/rup-to-code/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/rup-to-code/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/secure-coding/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/secure-coding/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/secure-coding/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/subagents/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/subagents/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/subagents/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/sync-and-audit/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/sync-and-audit/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/sync-and-audit/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/themes/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/themes/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/themes/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/use-case-cards/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/use-case-cards/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/use-case-cards/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/use-case-discovery/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/use-case-discovery/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/use-case-discovery/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/versions/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/pro/versions/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/pro/versions/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/reference/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/reference/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/reference/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/reference/cli/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/reference/cli/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/reference/cli/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/reference/folder-structure/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/reference/folder-structure/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/reference/folder-structure/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/reference/front-matter/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/reference/front-matter/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/reference/front-matter/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/reference/provenance/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/reference/provenance/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/reference/provenance/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/releases/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/releases/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/releases/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/releases/changelog/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/releases/changelog/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/releases/changelog/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/releases/updating/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/releases/updating/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/releases/updating/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/releases/versioning/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/releases/versioning/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1es/releases/versioning/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1architecture/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/behavior/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/behavior/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1architecture/behavior/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/decisions/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/decisions/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1architecture/decisions/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/delivery/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/delivery/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1architecture/delivery/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/editions/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/editions/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1architecture/editions/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/structure/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/structure/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1architecture/structure/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/trust-and-data/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/architecture/trust-and-data/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1architecture/trust-and-data/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/configuration/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/configuration/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1configuration/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/contributing/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/contributing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1contributing/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/diagrams/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/diagrams/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1diagrams/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/diagrams/analysis-classes/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/diagrams/analysis-classes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1diagrams/analysis-classes/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/diagrams/conventions/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/diagrams/conventions/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1diagrams/conventions/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/diagrams/domain-model-simple/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/diagrams/domain-model-simple/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1diagrams/domain-model-simple/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/diagrams/specification/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/diagrams/specification/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1diagrams/specification/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/getting-started/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1getting-started/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/getting-started/compatible-agents/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/getting-started/compatible-agents/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1getting-started/compatible-agents/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/getting-started/first-documentation/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/getting-started/first-documentation/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1getting-started/first-documentation/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/getting-started/how-it-works/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/getting-started/how-it-works/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1getting-started/how-it-works/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/getting-started/installation/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/getting-started/installation/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1getting-started/installation/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/guides/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/guides/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1guides/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/guides/document-a-system/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/guides/document-a-system/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1guides/document-a-system/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/guides/render-and-check/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/guides/render-and-check/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1guides/render-and-check/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/guides/troubleshooting/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/guides/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1guides/troubleshooting/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/guides/use-cases/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/guides/use-cases/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1guides/use-cases/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/code-to-rup/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/code-to-rup/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/code-to-rup/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/compare/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/compare/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/compare/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/diagrams-design/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/diagrams-design/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/diagrams-design/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/diagrams-domain/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/diagrams-domain/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/diagrams-domain/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/diagrams-requirements/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/diagrams-requirements/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/diagrams-requirements/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/documentation-set/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/documentation-set/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/documentation-set/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/domain-libraries/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/domain-libraries/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/domain-libraries/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/explorer/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/explorer/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/explorer/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/get-pro/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/get-pro/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/get-pro/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/license-and-support/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/license-and-support/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/license-and-support/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/mermaid/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/mermaid/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/mermaid/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/naming/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/naming/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/naming/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/packs/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/packs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/packs/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/rup-to-code/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/rup-to-code/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/rup-to-code/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/secure-coding/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/secure-coding/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/secure-coding/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/subagents/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/subagents/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/subagents/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/sync-and-audit/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/sync-and-audit/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/sync-and-audit/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/themes/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/themes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/themes/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/use-case-cards/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/use-case-cards/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/use-case-cards/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/use-case-discovery/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/use-case-discovery/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/use-case-discovery/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/versions/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/pro/versions/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1pro/versions/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/reference/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/reference/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1reference/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/reference/cli/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/reference/cli/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1reference/cli/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/reference/folder-structure/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/reference/folder-structure/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1reference/folder-structure/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/reference/front-matter/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/reference/front-matter/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1reference/front-matter/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/reference/provenance/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/reference/provenance/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1reference/provenance/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/releases/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/releases/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1releases/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/releases/changelog/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/releases/changelog/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1releases/changelog/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/releases/updating/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/releases/updating/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1releases/updating/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/releases/versioning/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1/es/releases/versioning/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_rup-flow-docs/1.1releases/versioning/"/>
+    </url>
+</urlset>
