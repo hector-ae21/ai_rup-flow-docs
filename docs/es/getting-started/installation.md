@@ -111,7 +111,7 @@ node <skills folder>/rup-flow/scripts/rup.mjs version
 node <skills folder>/rup-flow/scripts/rup.mjs editions
 ```
 
-`version` muestra `rup-flow free 1.3.0` o `rup-flow Pro 1.6.0 (built on rup-flow
+`version` muestra `rup-flow free 1.3.0` o `rup-flow Pro 1.6.1 (built on rup-flow
 free 1.3.0)`. `editions` enumera lo que incluye la instalación; la primera línea dice
 `free` o `Pro`.
 

@@ -20,11 +20,11 @@ RUP version
 rup-flow free 1.3.0
 
 RUP version
-rup-flow Pro 1.6.0 (built on rup-flow free 1.3.0)
+rup-flow Pro 1.6.1 (built on rup-flow free 1.3.0)
 ```
 
 El mismo número está en el nombre del paquete, `rup-flow-free-1.3.0.zip` o
-`rup-flow-pro-1.6.0.zip`, y en `metadata.version` de `SKILL.md`.
+`rup-flow-pro-1.6.1.zip`, y en `metadata.version` de `SKILL.md`.
 
 ## Cómo se corresponden las ediciones { #how-the-editions-map }
 

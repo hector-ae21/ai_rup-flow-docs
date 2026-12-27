@@ -12,13 +12,14 @@ skill gratuita e indica cuál:
 
 ```console
 RUP version
-rup-flow Pro 1.6.0 (built on rup-flow free 1.3.0)
+rup-flow Pro 1.6.1 (built on rup-flow free 1.3.0)
 ```
 
 ## Compatibilidad { #compatibility }
 
 | Pro | Contiene la gratuita | Línea de documentación |
 | --- | --- | --- |
+| 1.6.1 | 1.3.0 | 1.3 |
 | 1.6.0 | 1.3.0 | 1.3 |
 | 1.5.0 | 1.2.0 | 1.2 |
 | 1.4.0 | 1.1.0 | 1.1 |
@@ -34,6 +35,13 @@ documenta en la línea de la versión gratuita que contiene. Las páginas y fila
 después de Pro 1.0.
 
 ## Registro de cambios de Pro { #pro-changelog }
+
+### 1.6.1
+
+Construida sobre rup-flow free 1.3.0.
+
+- Corregido: en el [explorador interactivo](explorer.md), hacer clic o tocar un elemento vuelve a abrir su rastreo; solo arrastrar mueve el dibujo.
+- El [rastreo](explorer.md#trace-relations) sigue las clases de asociación, abarca lo que contiene una capa, un paquete o un estado compuesto, y llega a los estados de los diagramas de estados, que no se podían seleccionar.
 
 ### 1.6.0
 

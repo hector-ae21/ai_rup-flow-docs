@@ -30,6 +30,11 @@ Haz clic en un elemento para resaltar aquello con lo que está conectado y atenu
 Elige en el panel hasta dónde llegar, relaciones directas o todo lo alcanzable; el panel
 también enumera los elementos relacionados y salta a cada uno.
 
+El rastreo pasa por las clases de asociación, y al seleccionar una capa, un paquete o un
+estado compuesto se incluye lo que contiene. Los estados de los diagramas de estados también
+se pueden seleccionar. Los diagramas de secuencia y los renderizados con Mermaid no tienen
+rastreo.
+
 <div class="site-diagram site-diagram--fit" role="region" aria-label="El explorador rastreando las relaciones de la entidad Order" tabindex="0" markdown>
 
 ![El explorador rastreando las relaciones directas de Order](../../assets/explorer/trace-light.png#only-light){ loading=lazy }
