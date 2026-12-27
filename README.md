@@ -52,8 +52,8 @@ templates in `overrides/partials/strings.html`.
   page, and the Pro tag in tables and steps. Pages without the mark describe the free edition.
 - Never document behaviour that does not exist.
 - Diagrams are PlantUML sources drawn in a light and a dark look; edit the source, not the SVG.
-- The catalogue on the comparison page comes from `editions.json` of the skill (private
-  repository). Update it there first, then here.
+- The catalogue on the comparison page comes from `pro/overlay/editions.json` in the private
+  Pro repository. Update it there first, then here.
 - Examples contain no real credentials or private data.
 
 ## Versions

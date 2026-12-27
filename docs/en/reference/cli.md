@@ -35,6 +35,7 @@ code `1`.
 | `explore` | <span class="rup-pro-tag">Pro</span> | Build `explorer.html`, the interactive viewer of every diagram. |
 | `themes` | <span class="rup-pro-tag">Pro</span> | List the palettes, `--json` for machines. |
 | `scan` | <span class="rup-pro-tag">Pro</span> | Inventory of the code base, the input of code to RUP. |
+| `template <path>` | <span class="rup-pro-tag">Pro</span> | Print or write one template, or list them. Since Pro 1.3. |
 
 Without a command the CLI prints its usage.
 
@@ -128,6 +129,26 @@ extensions, manifests and the candidate entities, entry points, services,
 persistence, tests and contracts of the code. `--limit <n>` caps each sample (60 by
 default). The agent reads it to start [code to RUP](../pro/code-to-rup.md).
 
+## `template` <span class="rup-pro-tag">Pro</span> { #template }
+
+Since Pro 1.3.
+
+```console
+RUP template packs/nestjs/module.ts
+RUP template domains/booking/domain-model.puml --out docs/rup/00-domain-model/domain-model.puml
+RUP template --list orms/prisma
+```
+
+The templates of each [stack pack or ORM guide](../pro/packs.md),
+[domain library](../pro/domain-libraries.md) and skeleton folder ship together in one
+`TEMPLATES.md`. This command returns exactly one of them.
+
+| Argument or flag | Meaning |
+| --- | --- |
+| `<path>` | Print that template to the output, byte for byte. |
+| `--out <file>` | Write it to a file, relative to the root, instead. An existing file is never overwritten: the command stops with code `1`. |
+| `--list [prefix]` | List the paths, all of them or those that start with the prefix. |
+
 ## `instructions`
 
 ```console
@@ -144,8 +165,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` prints `rup-flow free 1.0.1`, or for Pro `rup-flow Pro 1.2.0 (built on
-rup-flow free 1.0.1)`. With `--json` it prints the edition and versions as JSON.
+`version` prints `rup-flow free 1.0.2`, or for Pro `rup-flow Pro 1.3.0 (built on
+rup-flow free 1.0.2)`. With `--json` it prints the edition and versions as JSON.
 `editions` prints the catalogue as a checklist of what the installation includes.
 
 ## `server`

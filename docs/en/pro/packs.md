@@ -61,7 +61,13 @@ base win over both, and the difference is recorded as a decision.
 | `sqlc` | Go | goose migrations; sqlc `vet`, `generate` and `diff` |
 | `eloquent` | PHP | Laravel migrations, rollback and migrate |
 
-The former `nestjs-prisma` pack is kept as an alias of `nestjs` plus `prisma`.
+The former `nestjs-prisma` pack was removed in Pro 1.3: set the framework to `nestjs` and the
+persistence to `prisma`.
+
+Since Pro 1.3 the templates of each pack and guide ship together in one `TEMPLATES.md`, and
+the agent reads only the one it needs with [`template`](../reference/cli.md#template).
+`fastify` takes the templates it shares with `express` from the Express pack, and `django`
+does the same with `fastapi`.
 
 ## What every generated use case has
 

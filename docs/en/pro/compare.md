@@ -84,6 +84,7 @@ The free edition is a working sample of the workflow: it gives you the first dis
 | Eight palettes, custom colors and fonts | — | Included | [Read](themes.md) |
 | Mermaid as a second diagram language | — | Included | [Read](mermaid.md) |
 | PNG previews | — | Included | [Read](mermaid.md) |
+| Print or write one bundled template at a time | — | Included | [Read](../reference/cli.md#template) |
 | Interactive explorer (search, relations, PNG and SVG export) | — | Included | [Read](explorer.md) |
 | Framework packs for code generation (10 frameworks in 7 languages) | — | Included | [Read](packs.md) |
 | ORM and data-access guides (13) | — | Included | [Read](packs.md) |

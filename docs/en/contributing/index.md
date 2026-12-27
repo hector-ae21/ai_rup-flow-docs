@@ -7,9 +7,8 @@ description: How to improve the rup-flow documentation and report problems in th
 
 ## The documentation
 
-This site lives in [ai_rup-flow-docs](https://github.com/hector-ae21/ai_rup-flow-docs), the only
-public repository of the project. Work on a branch, run `npm run verify` and open a pull
-request.
+This site lives in [ai_rup-flow-docs](https://github.com/hector-ae21/ai_rup-flow-docs). Work on a
+branch, run `npm run verify` and open a pull request.
 
 Rules that keep the site honest:
 
@@ -24,10 +23,10 @@ Rules that keep the site honest:
 
 ## The skill
 
-The skill source is private; it is distributed as the free and Pro packages. Report a problem
-in the skill, or a client that ignores the instruction files, in the documentation
-repository's issues with the documentation template and say which edition and version
-(`RUP version`) you use.
+The free edition is developed in [ai_rup-flow](https://github.com/hector-ae21/ai_rup-flow): report a
+problem or propose a change there. rup-flow Pro has a private source: report a problem with it in
+the documentation repository's issues with the documentation template. In both cases say which
+edition and version (`RUP version`) you use.
 
 ## Reporting a problem
 

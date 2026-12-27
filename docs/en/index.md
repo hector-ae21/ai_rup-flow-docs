@@ -259,7 +259,7 @@ Free `1.0` and Pro `1.2`: what changed and how versions map.
 <div class="site-callout" markdown>
 
 **Current documentation:** this site describes rup-flow `1.0` (free) and rup-flow
-Pro `1.2.0`. Use the version selector when you operate another release line so
+Pro `1.3.0`. Use the version selector when you operate another release line so
 commands and configuration match the skill you installed.
 [How versions map](releases/versioning.md)
 

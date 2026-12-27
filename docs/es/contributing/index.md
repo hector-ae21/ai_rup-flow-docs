@@ -7,9 +7,8 @@ description: Cómo mejorar la documentación de rup-flow e informar de problemas
 
 ## La documentación { #the-documentation }
 
-Este sitio está en [ai_rup-flow-docs](https://github.com/hector-ae21/ai_rup-flow-docs), el único
-repositorio público del proyecto. Trabaja en una rama, ejecuta `npm run verify` y abre un pull
-request.
+Este sitio está en [ai_rup-flow-docs](https://github.com/hector-ae21/ai_rup-flow-docs). Trabaja en
+una rama, ejecuta `npm run verify` y abre un pull request.
 
 Reglas que mantienen el sitio honesto:
 
@@ -24,10 +23,10 @@ Reglas que mantienen el sitio honesto:
 
 ## La skill { #the-skill }
 
-El código fuente de la skill es privado; se distribuye como los paquetes gratuito y Pro. Informa de un problema
-en la skill, o de un cliente que ignora los ficheros de instrucciones, en las issues del repositorio
-de documentación con la plantilla de documentación e indica qué edición y versión
-(`RUP version`) usas.
+La edición gratuita se desarrolla en [ai_rup-flow](https://github.com/hector-ae21/ai_rup-flow):
+informa allí de un problema o propón un cambio. El código fuente de rup-flow Pro es privado:
+informa de sus problemas en las issues del repositorio de documentación con la plantilla de
+documentación. En ambos casos indica qué edición y versión (`RUP version`) usas.
 
 ## Informar de un problema { #reporting-a-problem }
 

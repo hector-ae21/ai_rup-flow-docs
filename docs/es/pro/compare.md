@@ -84,6 +84,7 @@ La edición gratuita es una muestra funcional del flujo de trabajo: te da las pr
 | Ocho paletas, colores y fuentes personalizados | — | Incluido | [Leer](themes.md) |
 | Mermaid como segundo lenguaje de diagramas | — | Incluido | [Leer](mermaid.md) |
 | Vistas PNG | — | Incluido | [Leer](mermaid.md) |
+| Mostrar o escribir una plantilla empaquetada cada vez | — | Incluido | [Leer](../reference/cli.md#template) |
 | Explorador interactivo (búsqueda, relaciones, exportación a PNG y SVG) | — | Incluido | [Leer](explorer.md) |
 | Paquetes de framework para generar código (10 frameworks en 7 lenguajes) | — | Incluido | [Leer](packs.md) |
 | Guías de ORM y acceso a datos (13) | — | Incluido | [Leer](packs.md) |

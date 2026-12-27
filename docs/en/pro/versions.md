@@ -12,13 +12,14 @@ skill and states which one:
 
 ```console
 RUP version
-rup-flow Pro 1.2.0 (built on rup-flow free 1.0.1)
+rup-flow Pro 1.3.0 (built on rup-flow free 1.0.2)
 ```
 
 ## Compatibility
 
 | Pro | Contains free | Documentation line |
 | --- | --- | --- |
+| 1.3.0 | 1.0.2 | 1.0 |
 | 1.2.0 | 1.0.1 | 1.0 |
 | 1.1.0 | 1.0.1 | 1.0 |
 | 1.0.1 | 1.0.1 | 1.0 |
@@ -30,6 +31,15 @@ on the line of the free version it contains. Pages and rows marked
 after Pro 1.0.
 
 ## Pro changelog
+
+### 1.3.0
+
+Built on rup-flow free 1.0.2.
+
+- [`template`](../reference/cli.md#template) prints or writes one template of a stack pack, ORM guide, domain library or skeleton folder at a time, and lists the available ones.
+- A smaller package: 125 files instead of 336. The templates of each pack, guide, library and skeleton folder ship together in one `TEMPLATES.md`.
+- The templates that Express and Fastify, and FastAPI and Django, share ship once, in the Express and FastAPI packs.
+- Removed the `nestjs-prisma` pack alias: set the framework to `nestjs` and the persistence to `prisma`.
 
 ### 1.2.0
 

@@ -50,6 +50,9 @@ actors sign in.
 | Non-functional concerns | Since 1.1: the regulation, privacy, concurrency and security points of the domain, such as PCI DSS for payments, health data, e-money licences or minors in education, each to be confirmed |
 | Questions to ask | What the agent asks before using the library |
 
+Since Pro 1.3 the three diagrams ship in the library's `TEMPLATES.md`; [`template`](../reference/cli.md#template)
+prints one or writes it into your project.
+
 The Pro build checks that every library is consistent with its diagrams, and every diagram
 renders.
 

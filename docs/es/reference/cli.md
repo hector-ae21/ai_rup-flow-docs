@@ -35,6 +35,7 @@ terminan con el código `1`.
 | `explore` | <span class="rup-pro-tag">Pro</span> | Genera `explorer.html`, el visor interactivo de todos los diagramas. |
 | `themes` | <span class="rup-pro-tag">Pro</span> | Lista las paletas; con `--json`, para máquinas. |
 | `scan` | <span class="rup-pro-tag">Pro</span> | Inventario de la base de código, la entrada de De código a RUP. |
+| `template <path>` | <span class="rup-pro-tag">Pro</span> | Muestra o escribe una plantilla, o las lista. Desde Pro 1.3. |
 
 Sin un comando, la CLI muestra su modo de uso.
 
@@ -129,6 +130,26 @@ extensiones, los manifiestos y las entidades, puntos de entrada, servicios, pers
 tests y contratos candidatos del código. `--limit <n>` limita cada muestra (60 por
 defecto). El agente lo lee para empezar [De código a RUP](../pro/code-to-rup.md).
 
+## `template` <span class="rup-pro-tag">Pro</span> { #template }
+
+Desde Pro 1.3.
+
+```console
+RUP template packs/nestjs/module.ts
+RUP template domains/booking/domain-model.puml --out docs/rup/00-domain-model/domain-model.puml
+RUP template --list orms/prisma
+```
+
+Las plantillas de cada [paquete de framework o guía de ORM](../pro/packs.md),
+[biblioteca de dominio](../pro/domain-libraries.md) y carpeta del esqueleto se distribuyen
+juntas en un `TEMPLATES.md`. Este comando devuelve exactamente una.
+
+| Argumento u opción | Significado |
+| --- | --- |
+| `<path>` | Muestra esa plantilla en la salida, byte a byte. |
+| `--out <file>` | En su lugar, la escribe en un fichero, relativo a la raíz. Nunca sobrescribe uno existente: el comando se detiene con el código `1`. |
+| `--list [prefix]` | Lista las rutas, todas o las que empiezan por el prefijo. |
+
 ## `instructions`
 
 ```console
@@ -146,8 +167,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` muestra `rup-flow free 1.0.1` o, en Pro, `rup-flow Pro 1.2.0 (built on
-rup-flow free 1.0.1)`. Con `--json`, muestra la edición y las versiones en formato JSON.
+`version` muestra `rup-flow free 1.0.2` o, en Pro, `rup-flow Pro 1.3.0 (built on
+rup-flow free 1.0.2)`. Con `--json`, muestra la edición y las versiones en formato JSON.
 `editions` muestra el catálogo como una lista de comprobación de lo que incluye la
 instalación.
 

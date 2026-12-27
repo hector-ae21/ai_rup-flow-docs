@@ -62,7 +62,13 @@ decisión.
 | `sqlc` | Go | Migraciones de goose; `vet`, `generate` y `diff` de sqlc |
 | `eloquent` | PHP | Migraciones de Laravel, rollback y migrate |
 
-El antiguo paquete `nestjs-prisma` se conserva como alias de `nestjs` más `prisma`.
+El antiguo paquete `nestjs-prisma` se eliminó en Pro 1.3: indica `nestjs` como framework y
+`prisma` como persistencia.
+
+Desde Pro 1.3 las plantillas de cada paquete y guía se distribuyen juntas en un
+`TEMPLATES.md`, y el agente lee solo la que necesita con
+[`template`](../reference/cli.md#template). `fastify` toma del paquete de Express las
+plantillas que comparte con `express`, y `django` hace lo mismo con `fastapi`.
 
 ## Qué tiene cada caso de uso generado { #what-every-generated-use-case-has }
 

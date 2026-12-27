@@ -39,7 +39,7 @@
     "katex": "0.18.2"
   },
   "rupFlow": {
-    "version": "1.0.1",
-    "proVersion": "1.2.0"
+    "version": "1.0.2",
+    "proVersion": "1.3.0"
   }
 }

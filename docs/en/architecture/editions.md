@@ -11,11 +11,12 @@ There is one CLI. Which edition you run depends on one file.
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML diagram of how the Pro package is assembled from the free skill and the Pro overlay" tabindex="0" markdown>
 
-![The main branch holds the free skill, the CLI and the catalogue and becomes the free package; the pro branch adds an overlay with the extension, templates, references, packs, libraries and subagents, which is laid over a copy of the free skill to make the Pro package](../../assets/diagrams/light/editions-overlay.svg#only-light)
-![The main branch holds the free skill, the CLI and the catalogue and becomes the free package; the pro branch adds an overlay with the extension, templates, references, packs, libraries and subagents, which is laid over a copy of the free skill to make the Pro package](../../assets/diagrams/dark/editions-overlay.svg#only-dark)
+![The free repository holds the free skill, the CLI and the catalogue and becomes the free package; the Pro repository adds an overlay with the extension, templates, references, packs, libraries and subagents, which is laid over a copy of the free skill to make the Pro package](../../assets/diagrams/light/editions-overlay.svg#only-light)
+![The free repository holds the free skill, the CLI and the catalogue and becomes the free package; the Pro repository adds an overlay with the extension, templates, references, packs, libraries and subagents, which is laid over a copy of the free skill to make the Pro package](../../assets/diagrams/dark/editions-overlay.svg#only-dark)
 
 </div>
 
+The free skill lives in the public repository, and the Pro repository mounts it as a submodule.
 The free package is the free skill, zipped. The Pro package is a copy of the free skill with
 the Pro overlay laid over it and the folder renamed `rup-flow-pro`. Files in the overlay
 replace files of the same path, which is how Pro swaps a short template for its full
