@@ -56,5 +56,5 @@ compartir como un fichero.
 
 Comunica las vulnerabilidades en privado a quien mantiene el proyecto; no abras una issue
 pública. La
-[política de seguridad](https://github.com/hector-ae21/rup-flow-docs/blob/v0.x/SECURITY.md)
+[política de seguridad](https://github.com/hector-ae21/ai_rup-flow-docs/blob/v0.x/SECURITY.md)
 explica dónde.

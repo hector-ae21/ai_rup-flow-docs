@@ -23,7 +23,7 @@ already generated stays yours. The full text ships inside the package as `LICENS
 ## Support
 
 - Questions and defects in the documentation:
-  [open an issue](https://github.com/hector-ae21/rup-flow-docs/issues).
+  [open an issue](https://github.com/hector-ae21/ai_rup-flow-docs/issues).
 - Defects in the skill, free or Pro: the same issue tracker, saying which edition and version (`RUP version`) you use.
 - Support is best effort and runs through those channels.
 

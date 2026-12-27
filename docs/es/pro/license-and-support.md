@@ -24,7 +24,7 @@ ya hayas generado sigue siendo tuyo. El texto completo va dentro del paquete com
 ## Soporte { #support }
 
 - Preguntas y errores de la documentación:
-  [abre una issue](https://github.com/hector-ae21/rup-flow-docs/issues).
+  [abre una issue](https://github.com/hector-ae21/ai_rup-flow-docs/issues).
 - Errores de la skill, Free o Pro: el mismo gestor de issues, indicando qué edición y versión (`RUP version`) usas.
 - El soporte se presta en la medida de lo posible y a través de esos canales.
 
