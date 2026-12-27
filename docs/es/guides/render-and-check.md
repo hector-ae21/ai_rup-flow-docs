@@ -61,6 +61,7 @@ node scripts/rup.mjs check --root .
 | `should be named ...View`, `no control named ...Controller` <span class="rup-pro-tag">Pro</span> | Una colaboración no sigue el [esquema de nombres](../pro/naming.md) | Renombra en un paso aparte |
 | `does not exist` <span class="rup-pro-tag">Pro</span> | Una referencia a un caso de uso, una regla o un requisito no lleva a nada; es un error | Defínelo o corrige la referencia |
 | `the use-case index comes from an earlier version` <span class="rup-pro-tag">Pro</span> | El índice lo escribió una versión anterior de Pro | Ejecuta `index` |
+| `advice` <span class="rup-pro-tag">Pro</span> | Un diagrama dibujado cuesta de leer; nunca hace fallar la comprobación | Consulta [Revisión del dibujo](../pro/drawing-review.md) |
 
 `check --strict` convierte las advertencias en un código de salida de error, algo adecuado para CI.
 

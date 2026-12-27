@@ -27,15 +27,25 @@ O en la configuración:
 
 | Artefacto | Tipo de Mermaid | Notas |
 | --- | --- | --- |
-| Modelo de dominio, clases de análisis, clases de diseño | `classDiagram` con `direction TB` | Niveles mediante `:::level1` a `:::level4` |
-| Ciclo de vida de entidades, especificación | `stateDiagram-v2` | El estado compuesto lleva el nombre del caso de uso; las notas narran Actor y System |
-| Colaboración | `flowchart TB` | Etiquetas numeradas en las aristas |
-| Secuencia | `sequenceDiagram` | `alt` y `else` para los caminos de fallo |
+| Modelo de dominio, clases de diseño | `classDiagram` con `direction TB` | Niveles mediante `:::level1` a `:::level4` |
+| Clases de análisis | `flowchart TB` | Un `subgraph` por capa, sin los símbolos de frontera, control y entidad |
+| Ciclo de vida de entidades, especificación | `stateDiagram-v2` | El estado compuesto lleva el nombre del caso de uso; `<<choice>>` por decisión; los caminos se distinguen por su etiqueta |
+| Colaboración | `flowchart TB` | Un `subgraph` por capa; etiquetas numeradas en las aristas |
+| Secuencia | `sequenceDiagram` | `alt`, `opt` y `loop` |
 | Modelo de datos | `erDiagram` | |
 | Despliegue | `flowchart TB` con `subgraph` | |
 | Diagrama de casos de uso | `flowchart LR` | Mermaid no tiene diagrama de casos de uso, así que se dibuja como un diagrama de flujo con la misma agrupación |
 
 Las etiquetas con paréntesis, dos puntos o saltos de línea van entre comillas.
+
+### Límites { #limits }
+
+Mermaid no puede dibujar parte de lo que hacen las fuentes PlantUML:
+
+- Los símbolos de frontera, control y entidad: la etiqueta nombra el estereotipo.
+- Las clases de asociación: la clase se enlaza con los dos extremos y una nota lo dice.
+- Las transiciones con color o estilo: en una especificación, solo la etiqueta distingue
+  los caminos principal, de fallo y de cancelación.
 
 ### Renderizado { #rendering }
 

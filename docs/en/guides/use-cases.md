@@ -26,6 +26,9 @@ object.
 | `--requirement` | Requirement identifier, `RF-001` by default |
 | `--includes`, `--extends` | Names of related use cases |
 
+`includes` is only for behavior that runs every time. Optional or conditional behavior is
+`extends`, declared by the extending card.
+
 ## Keep the index fresh
 
 The requirements `README.md` holds a generated table between the markers

@@ -42,6 +42,14 @@ is drawn, so the sources stay clean.
 7. Avoid relations from one hub to everything; introduce a package.
 8. If lines still cross badly after two adjustments, split the diagram.
 
+## Per diagram
+
+| Diagram | How it is written |
+| --- | --- |
+| Simplified domain model | Entities and relations, multiplicities on every relation, composition only when the part cannot live without the whole |
+| Use-case specification | A composite state named after the use case, a `<<choice>>` per decision, paths marked by line style and label, short notes |
+| Analysis classes | `<<boundary>>`, `<<control>>` and `<<entity>>` stereotypes, arrows pointing down |
+
 ## Sandbox
 
 The PlantUML server runs with the `SANDBOX` profile. Diagrams must not use

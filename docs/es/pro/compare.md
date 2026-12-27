@@ -30,6 +30,7 @@ La edición gratuita es una muestra funcional del flujo de trabajo: te da las pr
 | Modelo de datos | — | Incluido | [Leer](diagrams-design.md) |
 | Componentes e interfaces | — | Incluido | [Leer](diagrams-design.md) |
 | Despliegue | — | Incluido | [Leer](diagrams-design.md) |
+| Revisión del dibujo de los diagramas generados | — | Incluido | [Leer](drawing-review.md) |
 
 </div>
 

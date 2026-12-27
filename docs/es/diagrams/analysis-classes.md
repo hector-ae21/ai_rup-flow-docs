@@ -10,8 +10,7 @@ La primera estructura del software derivada de los casos de uso: lo que toca el 
 
 <div class="site-diagram" role="region" aria-label="Diagrama de clases UML desplazable de las clases de análisis" tabindex="0" markdown>
 
-![Clases de análisis de la tienda online: la vista de creación del pedido, un controlador y entidades](../../assets/gallery/light/analysis-classes.svg#only-light)
-![Clases de análisis de la tienda online: la vista de creación del pedido, un controlador y entidades](../../assets/gallery/dark/analysis-classes.svg#only-dark)
+![Clases de análisis de la tienda online: una pantalla de pago, un controlador y entidades](../../assets/gallery/free/analysis-classes.svg)
 
 </div>
 
@@ -24,17 +23,17 @@ hide empty members
 skinparam linetype polyline
 top to bottom direction
 
-class CreateOrderView <<boundary>>
-class OrderController <<control>>
+class CheckoutScreen <<boundary>>
+class CreateOrderController <<control>>
 class Order <<entity>>
 class OrderLine <<entity>>
 class Product <<entity>>
 class Customer <<entity>>
 
-CreateOrderView --> OrderController
-OrderController --> Order
-OrderController --> Product
-OrderController --> Customer
+CheckoutScreen --> CreateOrderController
+CreateOrderController --> Order
+CreateOrderController --> Product
+CreateOrderController --> Customer
 Order *-- OrderLine
 OrderLine --> Product
 
@@ -52,7 +51,7 @@ OrderLine --> Product
 ## Convenciones { #conventions }
 
 - Las flechas apuntan hacia abajo, de frontera a control y de control a entidad.
-- Una clase de control coordina los casos de uso de una entidad, o un caso de uso de varias.
+- Una clase de control por caso de uso.
 - Los nombres de las entidades son los del modelo de dominio.
 
 !!! pro "En Pro"

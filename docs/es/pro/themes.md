@@ -95,6 +95,10 @@ Sobrescribe colores sueltos sobre un preajuste, en la configuración o con un fl
 | `secondary` | Los grupos y paquetes |
 | `accent` | Los resaltados |
 | `note` | Las notas |
+| `success` | Los caminos principales de una especificación (`-[bold]->`) |
+| `failure` | Los caminos de fallo (`-[dashed]->`) |
+| `cancel` | Los caminos de cancelación (`-[dotted]->`) |
+| `layers` | Las cajas View, Control, Model y External systems, en ese orden. Tres o cuatro colores; una lista de tres deja el color del preajuste para los sistemas externos |
 | `levels` | Exactamente cuatro colores, uno por nivel del modelo de dominio |
 
 ```json
@@ -124,6 +128,9 @@ detiene el renderizado con un mensaje.
   en PlantUML (`:::level1` en Mermaid) y el renderizador lo colorea a partir de `levels`.
 - Los estereotipos como `<<boundary>>`, `<<control>>` y `<<entity>>` son contenido y se
   quedan.
+- Las cajas de capa se etiquetan con `<<viewLayer>>`, `<<controlLayer>>`, `<<modelLayer>>`
+  y `<<externalLayer>>`. Esos estereotipos y los estilos de línea de una especificación son
+  lo que colorea el renderizador, así que consérvalos.
 - Los wireframes son diseños salt de PlantUML y no se les aplica tema.
 
 ## Relacionado { #related }

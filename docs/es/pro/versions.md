@@ -12,13 +12,14 @@ skill gratuita e indica cuál:
 
 ```console
 RUP version
-rup-flow Pro 1.4.0 (built on rup-flow free 1.1.0)
+rup-flow Pro 1.5.0 (built on rup-flow free 1.2.0)
 ```
 
 ## Compatibilidad { #compatibility }
 
 | Pro | Contiene la gratuita | Línea de documentación |
 | --- | --- | --- |
+| 1.5.0 | 1.2.0 | 1.2 |
 | 1.4.0 | 1.1.0 | 1.1 |
 | 1.3.0 | 1.0.2 | 1.0 |
 | 1.2.0 | 1.0.1 | 1.0 |
@@ -32,6 +33,20 @@ documenta en la línea de la versión gratuita que contiene. Las páginas y fila
 después de Pro 1.0.
 
 ## Registro de cambios de Pro { #pro-changelog }
+
+### 1.5.0
+
+Construida sobre rup-flow free 1.2.0.
+
+- [Revisión del dibujo](drawing-review.md): `check` mide cada SVG renderizado e imprime consejos con una sugerencia. Un consejo nunca hace fallar la comprobación, ni siquiera con `--strict`.
+- [Colores del tema](themes.md) `success`, `failure`, `cancel` y `layers`. Una especificación marca sus caminos con el estilo de línea y el tema los colorea.
+- Vistas: un diagrama general y uno por paquete, actor o parte, con una nota "Not drawn: ..."; los diagramas de casos de uso generados por actor la llevan.
+- Las plantillas de especificación usan decisiones `<<choice>>`, caminos marcados y notas cortas; las secuencias usan `alt`, `opt` y `loop`.
+- Las plantillas de análisis dibujan los símbolos de frontera, control y entidad en una caja de color por capa, dentro del paquete del caso de uso, con los sistemas externos en su propia caja. Mermaid usa diagramas de flujo con un subgrafo por capa, sin los símbolos.
+- Las plantillas de dominio dan multiplicidades en todas las relaciones y muestran una clase de asociación; los modelos simplificados de las bibliotecas de dominio también tienen multiplicidades.
+- Las plantillas indican su dirección.
+- El ejemplo de la tienda está redibujado.
+- Corregido: en los temas oscuros, algunos nodos, símbolos, nubes, separadores de secuencia y filas impares de un modelo de datos de Mermaid salían en blanco o negro sobre un fondo equivocado. Los estados compuestos tienen su propio fondo, y las multiplicidades ya no se dibujan sobre los títulos de los paquetes de nivel.
 
 ### 1.4.0
 

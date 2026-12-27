@@ -1,31 +1,28 @@
 ---
 title: Catálogo de diagramas
-description: Los quince diagramas que dibuja rup-flow, tres gratuitos y doce en Pro, cada uno en versión clara y oscura.
+description: Los quince diagramas que dibuja rup-flow, tres gratuitos y doce en Pro, con las imágenes de Pro en versión clara y oscura.
 ---
 
 # Catálogo de diagramas
 
-rup-flow dibuja quince tipos de diagrama a partir de un proyecto de ejemplo, una tienda online. Tres son gratuitos y cubren las primeras disciplinas; los otros doce forman parte de rup-flow Pro. Todas las imágenes siguen el tema de esta página. El catálogo es el que muestra la CLI con `RUP editions`.
+rup-flow dibuja quince tipos de diagrama a partir de un proyecto de ejemplo, una tienda online. Tres son gratuitos y cubren las primeras disciplinas; los otros doce forman parte de rup-flow Pro. Las imágenes gratuitas son lo que dibuja la edición gratuita, con el aspecto por defecto de PlantUML; las de Pro siguen el tema de esta página. El catálogo es el que muestra la CLI con `RUP editions`.
 
 ## Free { #free }
 
 <div class="rup-gallery" markdown>
 
 <figure markdown>
-![Modelo de dominio simplificado (claro)](../../assets/gallery/light/domain-model-simple.svg#only-light){ loading=lazy }
-![Modelo de dominio simplificado (oscuro)](../../assets/gallery/dark/domain-model-simple.svg#only-dark){ loading=lazy }
+![Modelo de dominio simplificado](../../assets/gallery/free/domain-model-simple.svg){ loading=lazy }
 <figcaption><a href="domain-model-simple/">Modelo de dominio simplificado</a> <span class="rup-free-tag">Free</span></figcaption>
 </figure>
 
 <figure markdown>
-![Especificación de caso de uso (claro)](../../assets/gallery/light/specification.svg#only-light){ loading=lazy }
-![Especificación de caso de uso (oscuro)](../../assets/gallery/dark/specification.svg#only-dark){ loading=lazy }
+![Especificación de caso de uso](../../assets/gallery/free/specification.svg){ loading=lazy }
 <figcaption><a href="specification/">Especificación de caso de uso</a> <span class="rup-free-tag">Free</span></figcaption>
 </figure>
 
 <figure markdown>
-![Clases de análisis (claro)](../../assets/gallery/light/analysis-classes.svg#only-light){ loading=lazy }
-![Clases de análisis (oscuro)](../../assets/gallery/dark/analysis-classes.svg#only-dark){ loading=lazy }
+![Clases de análisis](../../assets/gallery/free/analysis-classes.svg){ loading=lazy }
 <figcaption><a href="analysis-classes/">Clases de análisis</a> <span class="rup-free-tag">Free</span></figcaption>
 </figure>
 

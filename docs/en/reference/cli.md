@@ -118,6 +118,10 @@ reports is listed in [Render and check diagrams](../guides/render-and-check.md).
 <span class="rup-pro-tag">Pro</span> A kind of finding with more than ten cases is printed once, with its count and
 some examples; `--all` lists every one. Since Pro 1.4.
 
+<span class="rup-pro-tag">Pro</span> The rendered diagrams are also reviewed, and what is
+hard to read is printed as `advice`, which never fails the command, not even with
+`--strict`. See [Drawing review](../pro/drawing-review.md). Since Pro 1.5.
+
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
 Writes `explorer.html` in the documentation directory: one file, no server, no
@@ -197,8 +201,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` prints `rup-flow free 1.1.0`, or for Pro `rup-flow Pro 1.4.0 (built on
-rup-flow free 1.1.0)`. With `--json` it prints the edition and versions as JSON.
+`version` prints `rup-flow free 1.2.0`, or for Pro `rup-flow Pro 1.5.0 (built on
+rup-flow free 1.2.0)`. With `--json` it prints the edition and versions as JSON.
 `editions` prints the catalogue as a checklist of what the installation includes.
 
 ## `server`

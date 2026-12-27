@@ -11,8 +11,7 @@ caminos con palabras; si divergen, gana la especificación y se corrige la ficha
 
 <div class="site-diagram" role="region" aria-label="Diagrama de estados UML desplazable del caso de uso createOrder()" tabindex="0" markdown>
 
-![Diagrama de estados del caso de uso createOrder(): Basket, Checkout, Validating y Placed](../../assets/gallery/light/specification.svg#only-light)
-![Diagrama de estados del caso de uso createOrder(): Basket, Checkout, Validating y Placed](../../assets/gallery/dark/specification.svg#only-dark)
+![Diagrama de estados del caso de uso createOrder(): CustomerTurn, OrderSummary, una decisión y OrderPlaced, con el camino principal y dos caminos de error de vuelta al inicio](../../assets/gallery/free/specification.svg)
 
 </div>
 
@@ -23,23 +22,29 @@ caminos con palabras; si divergen, gana la especificación y se corrige la ficha
 !theme plain
 skinparam linetype polyline
 hide empty description
+top to bottom direction
 
 state "createOrder" as createOrder {
-  state " " as Basket
-  state " " as Checkout
-  state " " as Validating
-  state " " as Placed
+  state "CustomerTurn" as CustomerTurn
+  state "OrderSummary" as OrderSummary
+  state check <<choice>>
+  state "OrderPlaced" as OrderPlaced
 
-  [*] --> Basket
-  Basket --> Checkout : Customer checks out
-  Checkout --> Validating : Customer confirms
-  Validating --> Checkout : System reports a problem
-  Validating --> Placed : System creates the order
-  Placed --> [*]
+  [*] -down[bold]-> CustomerTurn
+  CustomerTurn -[bold]-> OrderSummary : check out
+  OrderSummary -[bold]-> check : confirm address
+  check -[bold]-> OrderPlaced : [lines and address valid]
+  check -up[dashed]-> CustomerTurn : error: [stock exceeded]
+  check -up[dashed]-> CustomerTurn : error: [address incomplete]
+  OrderPlaced -[bold]-> [*]
 
-  note on link
-    Actor: asks to check out
-    System: shows lines, totals and the address form
+  note right of OrderSummary
+    System: shows lines, totals
+    and the address form
+  end note
+  note right of OrderPlaced
+    System: creates the order,
+    reserves stock, shows its number
   end note
 }
 
@@ -48,11 +53,10 @@ state "createOrder" as createOrder {
 
 ## Convenciones { #conventions }
 
-- Un estado compuesto con el nombre del caso de uso; los estados internos no tienen
-  etiqueta visible.
-- Las transiciones son los eventos de la conversación.
-- Las notas de las transiciones narran lo que hace el actor y lo que responde el sistema.
-- Los caminos de error y de cancelación son transiciones explícitas.
+- Un estado compuesto con el nombre del caso de uso; los estados interiores dicen de quién es el turno o qué se muestra.
+- Las transiciones son los eventos de la conversación, con un `<<choice>>` por cada decisión y la condición en cada rama.
+- El estilo de línea y la etiqueta marcan el camino: `-[bold]->` principal, `-[dashed]->` fallo (etiqueta `error: ...`), `-[dotted]->` cancelación (etiqueta `cancel`).
+- Las condiciones y las respuestas del sistema van en notas de una o dos líneas.
 - `skinparam linetype polyline`.
 
 ## Lista de comprobación { #checklist }

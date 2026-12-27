@@ -1,29 +1,40 @@
 ---
 title: Diagramas de análisis y diseño
-description: Los diagramas de colaboración, clases de diseño, secuencia, modelo de datos, componentes y despliegue de rup-flow Pro.
+description: Los diagramas de clases de análisis, colaboración, clases de diseño, secuencia, modelo de datos, componentes y despliegue de rup-flow Pro.
 edition: pro
 since: "1.0"
 ---
 
 # Diagramas de análisis y diseño
 
-## Colaboración de análisis { #analysis-collaboration }
+## Clases de análisis { #analysis-classes }
 
-<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Colaboración del caso de uso createOrder() entre el actor, una frontera, un control y dos entidades" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Clases de análisis de la tienda en línea con sus símbolos: cuatro vistas en la caja View, OrderController y ValidateStockController en Control, y Order, Product y Address en Model, con una leyenda que dice que Customer y OrderLine no se dibujan" tabindex="0" markdown>
 
-![Colaboración del caso de uso createOrder() entre el actor, una frontera, un control y dos entidades](../../assets/gallery/light/collaboration.svg#only-light){ loading=lazy }
-![Colaboración del caso de uso createOrder() entre el actor, una frontera, un control y dos entidades](../../assets/gallery/dark/collaboration.svg#only-dark){ loading=lazy }
+![Clases de análisis de la tienda en línea con sus símbolos: cuatro vistas en la caja View, OrderController y ValidateStockController en Control, y Order, Product y Address en Model, con una leyenda que dice que Customer y OrderLine no se dibujan](../../assets/gallery/light/analysis-classes.svg#only-light){ loading=lazy }
+![Clases de análisis de la tienda en línea con sus símbolos: cuatro vistas en la caja View, OrderController y ValidateStockController en Control, y Order, Product y Address en Model, con una leyenda que dice que Customer y OrderLine no se dibujan](../../assets/gallery/dark/analysis-classes.svg#only-dark){ loading=lazy }
 
 </div>
 
-Una por caso de uso: el actor, la frontera que usa, el control que coordina y las entidades afectadas, con mensajes numerados. Las fronteras solo hablan con controles; las entidades nunca llaman hacia arriba.
+Pro dibuja las clases de análisis con los mismos símbolos y cajas de capa que las colaboraciones. No hay límite de elementos: un modelo grande tiene un diagrama general y una vista por paquete, actor o parte, y la vista que deja algo fuera lo dice en una leyenda "Not drawn: ...".
+
+## Colaboración de análisis { #analysis-collaboration }
+
+<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Colaboración del caso de uso createOrder() en el paquete Ordering: el Customer, CreateOrderView en la caja View, OrderController y ValidateStockController en Control, y Order, Product y Address en Model, con seis mensajes numerados" tabindex="0" markdown>
+
+![Colaboración del caso de uso createOrder() en el paquete Ordering: el Customer, CreateOrderView en la caja View, OrderController y ValidateStockController en Control, y Order, Product y Address en Model, con seis mensajes numerados](../../assets/gallery/light/collaboration.svg#only-light){ loading=lazy }
+![Colaboración del caso de uso createOrder() en el paquete Ordering: el Customer, CreateOrderView en la caja View, OrderController y ValidateStockController en Control, y Order, Product y Address en Model, con seis mensajes numerados](../../assets/gallery/dark/collaboration.svg#only-dark){ loading=lazy }
+
+</div>
+
+Una por caso de uso: el actor, la frontera que usa, el control que coordina y las entidades afectadas, con mensajes numerados. Cada clase se dibuja con su símbolo de frontera, control o entidad, en una caja de color por capa dentro del paquete del caso de uso. Un sistema externo, como otro servicio, una base de datos o el reloj, va en su propia caja, External systems. Las fronteras solo hablan con controles; las entidades nunca llaman hacia arriba.
 
 ## Clases de diseño { #design-classes }
 
-<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Clases de diseño agrupadas en los paquetes api, application, domain y persistence" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Clases de diseño de createOrder() agrupadas en los paquetes api, application, domain y persistence, con una leyenda que dice lo que no se dibuja" tabindex="0" markdown>
 
-![Clases de diseño agrupadas en los paquetes api, application, domain y persistence](../../assets/gallery/light/design-classes.svg#only-light){ loading=lazy }
-![Clases de diseño agrupadas en los paquetes api, application, domain y persistence](../../assets/gallery/dark/design-classes.svg#only-dark){ loading=lazy }
+![Clases de diseño de createOrder() agrupadas en los paquetes api, application, domain y persistence, con una leyenda que dice lo que no se dibuja](../../assets/gallery/light/design-classes.svg#only-light){ loading=lazy }
+![Clases de diseño de createOrder() agrupadas en los paquetes api, application, domain y persistence, con una leyenda que dice lo que no se dibuja](../../assets/gallery/dark/design-classes.svg#only-dark){ loading=lazy }
 
 </div>
 
@@ -31,14 +42,14 @@ Paquetes por capa o por funcionalidad, según se haya registrado en una decisió
 
 ## Secuencia de diseño { #design-sequence }
 
-<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Secuencia de createOrder() con el camino de fallo por falta de existencias y el límite de transacción" tabindex="0" markdown>
+<div class="site-diagram" role="region" aria-label="Diagrama desplazable: Secuencia de createOrder(): una dirección incompleta responde 422; si no, empieza una transacción, cada línea se bloquea en un bucle, superar las existencias responde 409 y con existencias suficientes se guarda el pedido y se responde 201" tabindex="0" markdown>
 
-![Secuencia de createOrder() con el camino de fallo por falta de existencias y el límite de transacción](../../assets/gallery/light/sequence.svg#only-light){ loading=lazy }
-![Secuencia de createOrder() con el camino de fallo por falta de existencias y el límite de transacción](../../assets/gallery/dark/sequence.svg#only-dark){ loading=lazy }
+![Secuencia de createOrder(): una dirección incompleta responde 422; si no, empieza una transacción, cada línea se bloquea en un bucle, superar las existencias responde 409 y con existencias suficientes se guarda el pedido y se responde 201](../../assets/gallery/light/sequence.svg#only-light){ loading=lazy }
+![Secuencia de createOrder(): una dirección incompleta responde 422; si no, empieza una transacción, cada línea se bloquea en un bucle, superar las existencias responde 409 y con existencias suficientes se guarda el pedido y se responde 201](../../assets/gallery/dark/sequence.svg#only-dark){ loading=lazy }
 
 </div>
 
-Mensajes entre elementos de diseño concretos, incluidos el camino de fallo como bloque alt y el límite de transacción como nota. Debe seguir los mismos caminos que la especificación.
+Mensajes entre elementos de diseño concretos. Las ramas y repeticiones de la especificación son bloques `alt`, `opt` y `loop`, aparece cada error que nombra, y una nota marca el límite de la transacción. Debe seguir los mismos caminos que la especificación.
 
 ## Modelo de datos { #data-model }
 

@@ -27,15 +27,25 @@ Or in the configuration:
 
 | Artifact | Mermaid type | Notes |
 | --- | --- | --- |
-| Domain model, analysis classes, design classes | `classDiagram` with `direction TB` | Levels through `:::level1` to `:::level4` |
-| Entity lifecycle, specification | `stateDiagram-v2` | The composite state carries the use-case name; notes narrate Actor and System |
-| Collaboration | `flowchart TB` | Numbered edge labels |
-| Sequence | `sequenceDiagram` | `alt` and `else` for failure paths |
+| Domain model, design classes | `classDiagram` with `direction TB` | Levels through `:::level1` to `:::level4` |
+| Analysis classes | `flowchart TB` | One `subgraph` per layer, without the boundary, control and entity symbols |
+| Entity lifecycle, specification | `stateDiagram-v2` | The composite state carries the use-case name; `<<choice>>` per decision; paths told apart by their label |
+| Collaboration | `flowchart TB` | One `subgraph` per layer; numbered edge labels |
+| Sequence | `sequenceDiagram` | `alt`, `opt` and `loop` |
 | Data model | `erDiagram` | |
 | Deployment | `flowchart TB` with `subgraph` | |
 | Use-case diagram | `flowchart LR` | Mermaid has no use-case diagram, so it is drawn as a flowchart with the same grouping |
 
 Labels with parentheses, colons or line breaks are quoted.
+
+### Limits
+
+Mermaid cannot draw some of what the PlantUML sources do:
+
+- The boundary, control and entity symbols: the label names the stereotype.
+- Association classes: the class is linked to both ends and a note says so.
+- Colored or styled transitions: in a specification, only the label tells main, failure
+  and cancel paths apart.
 
 ### Rendering
 

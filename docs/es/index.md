@@ -9,7 +9,7 @@ hide:
 
 <div class="site-hero__copy" markdown>
 
-<p class="site-eyebrow">Skill de documentación RUP · rup-flow 1.1</p>
+<p class="site-eyebrow">Skill de documentación RUP · rup-flow 1.2</p>
 
 # Documenta tu sistema y constrúyelo <span>a partir de los mismos modelos</span> { #document-your-system-and-build-it-from-the-same-models }
 
@@ -190,14 +190,12 @@ se ha mirado el resultado. Lo que queda fuera de tu edición se nombra, no se im
 <div class="rup-gallery" markdown>
 
 <figure markdown>
-![Modelo de dominio simplificado (claro)](../assets/gallery/light/domain-model-simple.svg#only-light){ loading=lazy }
-![Modelo de dominio simplificado (oscuro)](../assets/gallery/dark/domain-model-simple.svg#only-dark){ loading=lazy }
+![Modelo de dominio simplificado](../assets/gallery/free/domain-model-simple.svg){ loading=lazy }
 <figcaption><a href="diagrams/domain-model-simple/">Modelo de dominio simplificado</a> <span class="rup-free-tag">Free</span></figcaption>
 </figure>
 
 <figure markdown>
-![Clases de análisis (claro)](../assets/gallery/light/analysis-classes.svg#only-light){ loading=lazy }
-![Clases de análisis (oscuro)](../assets/gallery/dark/analysis-classes.svg#only-dark){ loading=lazy }
+![Clases de análisis](../assets/gallery/free/analysis-classes.svg){ loading=lazy }
 <figcaption><a href="diagrams/analysis-classes/">Clases de análisis</a> <span class="rup-free-tag">Free</span></figcaption>
 </figure>
 
@@ -249,7 +247,7 @@ Estructura, comportamiento, ediciones, confianza y entrega, con diagramas.
 
 ### Versiones { #releases }
 
-Free `1.1` y Pro `1.4`: qué ha cambiado y cómo se corresponden las versiones.
+Free `1.2` y Pro `1.5`: qué ha cambiado y cómo se corresponden las versiones.
 
 [Abre las versiones](releases/index.md)
 
@@ -259,8 +257,8 @@ Free `1.1` y Pro `1.4`: qué ha cambiado y cómo se corresponden las versiones.
 
 <div class="site-callout" markdown>
 
-**Documentación actual:** este sitio describe rup-flow `1.1` (gratuita) y rup-flow
-Pro `1.4.0`. Usa el selector de versiones cuando trabajes con otra línea de versiones, para
+**Documentación actual:** este sitio describe rup-flow `1.2` (gratuita) y rup-flow
+Pro `1.5.0`. Usa el selector de versiones cuando trabajes con otra línea de versiones, para
 que los comandos y la configuración coincidan con la skill que has instalado.
 [Cómo se corresponden las versiones](releases/versioning.md)
 

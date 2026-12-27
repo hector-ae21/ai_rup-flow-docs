@@ -9,6 +9,19 @@ Cambios de la skill gratuita. El formato sigue [Keep a Changelog](https://keepac
 
 ## Sin publicar { #unreleased }
 
+## 1.2.0
+
+### Añadido
+
+- Una lista `advice` en `check` para los módulos de extensión: se imprime y nunca hace fallar, ni siquiera con `--strict`.
+- Referencias sobre las multiplicidades del modelo de dominio simplificado, sobre las decisiones y los caminos de una especificación y sobre include frente a extend.
+
+### Cambiado
+
+- La plantilla de especificación usa un `<<choice>>` por cada decisión y marca los caminos principal, de fallo y de cancelación con el estilo de línea y la etiqueta.
+- La plantilla del modelo de dominio simplificado da multiplicidades e indica la dirección de cada relación.
+- El ejemplo de la tienda está redibujado.
+
 ## 1.1.0
 
 ### Añadido
