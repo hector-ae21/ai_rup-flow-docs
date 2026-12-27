@@ -39,6 +39,7 @@ opcionales porque se aplican los valores por defecto que se indican más abajo.
 | `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Idioma de los documentos. Los nombres de fichero, los ID, las claves del front matter y los identificadores de PlantUML se quedan en inglés |
 | `codeRoot` | `.`; `init` escribe `src` cuando existe | <span class="rup-pro-tag">Pro</span> | Dónde está el código; lo leen `scan` y la generación de código |
 | `includeTooling` | `false` | <span class="rup-pro-tag">Pro</span> | Busca puntos de entrada también en las carpetas `tools/`, `scripts/` y de benchmarks. Desde Pro 1.4 |
+| `profile` | ninguno; `init` lo fija en un proyecto nuevo | <span class="rup-pro-tag">Pro</span> | `essential`, `complete` o `large`: qué se escribe y qué pide `check`. Consulta [Perfiles](../pro/profiles.md). Desde Pro 2.0 |
 | `interface` | `screens` | <span class="rup-pro-tag">Pro</span> | Cómo se accede al sistema: `screens`, `api`, `commands`, separados por comas. Una ficha puede sustituirlo. Desde Pro 1.6 |
 | `language.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Palabras técnicas que pertenecen al dominio, para que `check` no aconseje sobre ellas. Desde Pro 1.6 |
 | `privacy.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Valores que `check` admite en la documentación. Desde Pro 1.6 |

@@ -1,13 +1,13 @@
 ---
 title: Releases
 description: Choose the correct rup-flow documentation, understand how the free and Pro versions map and trace immutable releases.
-application_line: "1.3"
-validated_application_version: "1.3.0"
+application_line: "1.4"
+validated_application_version: "1.4.0"
 ---
 
 # Releases
 
-This site documents the rup-flow `1.3` release line: the free edition `1.3.x` and the
+This site documents the rup-flow `1.4` release line: the free edition `1.4.x` and the
 rup-flow Pro releases built on it. The version selector uses `MAJOR.MINOR`; exact patches
 appear in the changelogs. Separate immutable tags and GitHub releases identify each
 approved publication of these pages.
@@ -50,8 +50,8 @@ Move to a new version without losing your documentation.
 
 | Edition | Version line | Tag | Package |
 | --- | --- | --- | --- |
-| Free | `1.3.x` | `vMAJOR.MINOR.PATCH` | `rup-flow-free-<version>.zip` |
-| Pro | `1.x`, built on a named free version | `pro-vMAJOR.MINOR.PATCH` | `rup-flow-pro-<version>.zip` |
+| Free | `1.4.x` | `vMAJOR.MINOR.PATCH` | `rup-flow-free-<version>.zip` |
+| Pro | Its own, built on a named free version | `pro-vMAJOR.MINOR.PATCH` | `rup-flow-pro-<version>.zip` |
 
 This site follows the free edition's line. A Pro release states the free version it
 contains (`RUP version`), and every Pro page here describes capabilities that exist in

@@ -41,9 +41,10 @@ La extensión es un módulo al que la CLI llama en puntos definidos:
 | Plantillas | Solo existen las plantillas gratuitas; `init` y `new use-case` omiten el resto y las cuentan | Las demás plantillas están presentes y se escriben |
 | Renderizado | Aspecto por defecto de PlantUML | Paletas, Mermaid, vistas PNG |
 | Índice de casos de uso | Una tabla | Una tabla y los diagramas de casos de uso |
-| Comandos | Los comandos gratuitos | Además, `themes`, `explore`, `scan`, `template`, `context`, `coverage`, `status` y `new use-cases`, incluidos en el texto de uso |
+| Comandos | Los comandos gratuitos | Además, `themes`, `explore`, `scan`, `template`, `context`, `coverage`, `status`, `new use-cases` y `migrate`, incluidos en el texto de uso |
 | Comprobaciones | Estructura, enlaces y diagramas | Además, las que registra la extensión. Una comprobación puede añadir errores, avisos y consejos; los consejos se imprimen y nunca hacen fallar, ni siquiera con `--strict` |
-| `init` | Los ficheros gratuitos | Además, los que añade la extensión |
+| `init` | Los ficheros gratuitos | La extensión puede cambiar los ficheros escritos y añadir ajustes y líneas al informe |
+| Diagramas dentro de documentos | No se leen | La extensión los enumera; `render` los dibuja junto al documento y `check` espera el dibujo |
 | Después de escribir | Nada | Se llama a la extensión después de que `init` o el índice escriban la documentación |
 | Ficheros de un caso de uso | Las plantillas gratuitas | La extensión elige las plantillas que escribe `new use-case` |
 | Variables de plantilla | Las variables gratuitas | Además, las que añade la extensión |

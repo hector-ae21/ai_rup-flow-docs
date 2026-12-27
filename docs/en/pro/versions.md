@@ -12,13 +12,14 @@ skill and states which one:
 
 ```console
 RUP version
-rup-flow Pro 1.6.1 (built on rup-flow free 1.3.0)
+rup-flow Pro 2.0.0 (built on rup-flow free 1.4.0)
 ```
 
 ## Compatibility
 
 | Pro | Contains free | Documentation line |
 | --- | --- | --- |
+| 2.0.0 | 1.4.0 | 1.4 |
 | 1.6.1 | 1.3.0 | 1.3 |
 | 1.6.0 | 1.3.0 | 1.3 |
 | 1.5.0 | 1.2.0 | 1.2 |
@@ -35,6 +36,37 @@ on the line of the free version it contains. Pages and rows marked
 after Pro 1.0.
 
 ## Pro changelog
+
+### 2.0.0
+
+Built on rup-flow free 1.4.0. To bring a project of 1.x to it, see [Move from 1.x to 2.0](migration.md).
+
+#### Breaking changes
+
+| Change | What to do |
+| --- | --- |
+| `init` proposes a [profile](profiles.md) from the size of the project, and a small one gets the `essential` skeleton: one file per use case and no analysis, design or implementation folder. | Pass `--profile complete` for the four cards per use case, or change `profile` in `rup.config.json` before creating use cases. |
+| Some references of the skill are merged and renamed: `methodology`, `domain-model` and `analysis-design` into `requirements-to-docs`; `code-to-rup` to `code-to-docs`; `rup-to-code` and `modular-design` into `docs-to-code`. | Update your own instructions that name them. Copy the subagents of `agents/` again. |
+| With a profile, `check` asks for its documents; with `--strict` their findings fail. | Fill them in, or cite an open question where the answer is not known. A project without a profile is checked as before. |
+
+#### Added
+
+- [Profiles](profiles.md) `essential`, `complete` and `large`: `profile` in the config, `init --profile`; `scan` says which one fits.
+- [Glossary, vision, risks, iteration plan and log of decisions](project-documents.md) and discarded ideas, each with its check; non-functional requirements need a figure and how it is measured.
+- [Single-file use cases](single-file.md), with their diagrams written inside and rendered next to the card.
+- [`migrate`](migration.md), with a dry run.
+- The [explorer](explorer.md) lists the diagrams written inside documents, with their trace, source and document.
+- `scan` and `coverage` take the exported functions and classes of a JavaScript or TypeScript [library](use-case-discovery.md#libraries) as its entry points.
+- [Advice](../guides/render-and-check.md#what-the-documents-say) on a specification that still is the template, and on specifications with the same structure once their names are removed.
+- In a `large` project, the packages are looked for among the elements the component diagram declares.
+
+#### Changed
+
+- The workflow table of the skill is ordered by task.
+
+#### Fixed
+
+- The [drawing review](drawing-review.md) counted no element in most state diagrams.
 
 ### 1.6.1
 

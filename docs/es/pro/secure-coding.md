@@ -8,7 +8,7 @@ since: "1.1"
 # Diseño modular y código seguro
 
 Pro aplica dos referencias a cada ejecución de [De RUP a código](rup-to-code.md), sea cual
-sea el stack: `modular-design.md` y `secure-coding.md`. Cada
+sea el stack: `docs-to-code.md`, que contiene las reglas de diseño modular, y `secure-coding.md`. Cada
 [paquete de framework](packs.md) explica cómo las cumple su framework, en sus secciones
 `Modules` y `Security`. No son opciones: el código generado que las incumple es un defecto
 para el [revisor de seguridad](subagents.md).

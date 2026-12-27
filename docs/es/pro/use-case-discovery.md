@@ -81,6 +81,14 @@ de proceso con su manejador.
     carpetas `tools/`, `scripts/` y de benchmarks quedan fuera; `--include-tooling`, o
     `"includeTooling": true` en la configuración, las añade.
 
+### Bibliotecas { #libraries }
+
+Desde Pro 2.0. Una biblioteca no tiene rutas ni comandos. Cuando un proyecto no tiene ningún
+otro punto de entrada, `scan` y `coverage` toman las funciones y clases que exporta una
+biblioteca de JavaScript o TypeScript desde los módulos nombrados en `exports`, `main`,
+`module` o `types` de su `package.json`; un fichero compilado se relaciona con su código. Un
+paquete marcado como `private` no es una biblioteca, y los tipos exportados quedan fuera.
+
 Enlaza cada punto de entrada con su caso de uso en uno de dos sitios:
 
 - la clave `entryPoints` del front matter de la ficha de requisitos, por ejemplo

@@ -83,6 +83,29 @@ Pro writes the same tree and fills in the rest. New or fuller entries are marked
 The numbering is kept in both editions, so a project moves to Pro without renaming
 anything. See [The complete documentation set](../pro/documentation-set.md).
 
+Since Pro 2.0 the tree above is that of the `complete` and `large`
+[profiles](../pro/profiles.md), which also write `00-domain-model/glossary.md`,
+`01-requirements/vision.md` and, in `05-quality`, `risks.md`, `iterations.md` and
+`decision-log.md`. The `essential` profile writes a shorter tree:
+
+```text
+<outDir>/
+├── README.md
+├── 00-domain-model/
+│   ├── README.md                      dictionary and rules
+│   ├── domain-model.puml/.svg
+│   └── glossary.md
+├── 01-requirements/
+│   ├── README.md                      use-case index and diagrams
+│   ├── vision.md
+│   ├── actors.md
+│   ├── requirements.md
+│   └── use-cases/<name>/README.md     one file per use case
+└── 05-quality/
+    ├── traceability.csv
+    └── open-questions.md
+```
+
 ## What each folder is for
 
 | Folder | Purpose |

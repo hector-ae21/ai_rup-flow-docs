@@ -14,12 +14,15 @@ that records its identifier, status, origin and source of truth; see
 
 | Discipline | Free | Pro adds |
 | --- | --- | --- |
-| `00-domain-model` | Simplified model, dictionary, rules | Ranked model, levels, attributes, multiplicities, entity lifecycles |
-| `01-requirements` | Actors, requirements, use-case card, specification | Use-case diagrams, wireframes, navigation between cards |
+| `00-domain-model` | Simplified model, dictionary, rules | Ranked model, levels, attributes, multiplicities, entity lifecycles, glossary |
+| `01-requirements` | Actors, requirements, use-case card, specification | Vision, use-case diagrams, wireframes, navigation between cards |
 | `02-analysis` | Analysis classes | Collaboration per use case, analysis card |
 | `03-design` | none | Design classes, sequence per use case, data model, components, deployment, project configuration |
 | `04-implementation` | none | Code map, implementation and tests card per use case |
-| `05-quality` | Open questions | Project profile, traceability, audit, decision records |
+| `05-quality` | Open questions | Project profile, traceability, audit, risks, iteration plan, decision log and records |
+
+How much of this a project gets depends on its [profile](profiles.md). The sections below
+describe the `complete` set; `essential` keeps a use case in [one file](single-file.md).
 
 ## 00 Domain model
 
@@ -86,6 +89,7 @@ the code and the tests that implement it.
 | Open questions | Every unknown, who asked, what it blocks |
 | Audit | Findings with evidence, severity, impact and fix, and the checks not executed |
 | Decision records | One `DEC-xxx` per decision and its reasons |
+| Risks, iteration plan, decision log | See [Project documents](project-documents.md) |
 
 ## Consistency rules
 

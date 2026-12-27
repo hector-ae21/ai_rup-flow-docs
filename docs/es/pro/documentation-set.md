@@ -14,12 +14,16 @@ front matter que registra su identificador, estado, origen y fuente de verdad; c
 
 | Disciplina | Free | Pro añade |
 | --- | --- | --- |
-| `00-domain-model` | Modelo simplificado, diccionario, reglas | Modelo clasificado por importancia, niveles, atributos, multiplicidades, ciclos de vida de las entidades |
-| `01-requirements` | Actores, requisitos, ficha de caso de uso, especificación | Diagramas de casos de uso, wireframes, navegación entre fichas |
+| `00-domain-model` | Modelo simplificado, diccionario, reglas | Modelo clasificado por importancia, niveles, atributos, multiplicidades, ciclos de vida de las entidades, glosario |
+| `01-requirements` | Actores, requisitos, ficha de caso de uso, especificación | Visión, diagramas de casos de uso, wireframes, navegación entre fichas |
 | `02-analysis` | Clases de análisis | Colaboración por caso de uso, ficha de análisis |
 | `03-design` | nada | Clases de diseño, secuencia por caso de uso, modelo de datos, componentes, despliegue, configuración del proyecto |
 | `04-implementation` | nada | Mapa de código, ficha de implementación y tests por caso de uso |
-| `05-quality` | Preguntas abiertas | Perfil del proyecto, trazabilidad, auditoría, registros de decisiones |
+| `05-quality` | Preguntas abiertas | Perfil del proyecto, trazabilidad, auditoría, riesgos, plan de iteraciones, registro y fichas de decisiones |
+
+Cuánto de esto recibe un proyecto depende de su [perfil](profiles.md). Las secciones
+siguientes describen el conjunto `complete`; `essential` guarda cada caso de uso en
+[un solo fichero](single-file.md).
 
 ## 00 Modelo de dominio { #00-domain-model }
 
@@ -89,6 +93,7 @@ una ficha con el código y los tests que lo implementan.
 | Preguntas abiertas | Cada incógnita, quién la planteó, qué bloquea |
 | Auditoría | Hallazgos con evidencia, gravedad, impacto y corrección, y las comprobaciones no ejecutadas |
 | Registros de decisiones | Un `DEC-xxx` por decisión y sus razones |
+| Riesgos, plan de iteraciones, registro de decisiones | Consulta [Documentos del proyecto](project-documents.md) |
 
 ## Reglas de coherencia { #consistency-rules }
 

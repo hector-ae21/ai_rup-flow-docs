@@ -38,6 +38,7 @@ extends:
 | `requirement` | `RF-001` | Requisito al que sirve el caso de uso; vacío hasta que se indique |
 | `includes`, `extends` | nombres de casos de uso | Relaciones que se dibujan en los diagramas de casos de uso |
 | `entryPoints` | puntos de entrada, separados por comas | <span class="rup-pro-tag">Pro</span> Puntos de entrada del código que cubre el caso de uso. Desde Pro 1.4 |
+| `layout` | `single` | <span class="rup-pro-tag">Pro</span> La ficha contiene todas las disciplinas del caso de uso. Desde Pro 2.0 |
 | `interface` | `screens`, `api`, `commands` | <span class="rup-pro-tag">Pro</span> Cómo se accede al caso de uso; sustituye a la configuración. Desde Pro 1.6 |
 
 El índice de casos de uso y `check` leen `id`, `title`, `actor`, `package`, `status`,

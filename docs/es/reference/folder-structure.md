@@ -84,6 +84,29 @@ marcadas.
 La numeración se mantiene en las dos ediciones, así que un proyecto pasa a Pro sin
 renombrar nada. Consulta [El conjunto de documentación completo](../pro/documentation-set.md).
 
+Desde Pro 2.0, el árbol anterior es el de los [perfiles](../pro/profiles.md) `complete` y
+`large`, que además escriben `00-domain-model/glossary.md`, `01-requirements/vision.md` y,
+en `05-quality`, `risks.md`, `iterations.md` y `decision-log.md`. El perfil `essential`
+escribe un árbol más corto:
+
+```text
+<outDir>/
+├── README.md
+├── 00-domain-model/
+│   ├── README.md                      dictionary and rules
+│   ├── domain-model.puml/.svg
+│   └── glossary.md
+├── 01-requirements/
+│   ├── README.md                      use-case index and diagrams
+│   ├── vision.md
+│   ├── actors.md
+│   ├── requirements.md
+│   └── use-cases/<name>/README.md     one file per use case
+└── 05-quality/
+    ├── traceability.csv
+    └── open-questions.md
+```
+
 ## Para qué sirve cada carpeta { #what-each-folder-is-for }
 
 | Carpeta | Función |

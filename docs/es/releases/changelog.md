@@ -9,6 +9,20 @@ Cambios de la skill gratuita. El formato sigue [Keep a Changelog](https://keepac
 
 ## Sin publicar { #unreleased }
 
+## 1.4.0
+
+### Añadido
+
+- Para los módulos de extensión, un punto `init` que puede cambiar los ficheros que escribe `init` y los ajustes que guarda, y un punto `embedded` para los diagramas escritos dentro de documentos, que `render` dibuja junto al documento y `check` espera.
+
+### Corregido
+
+- Un diagrama con un elemento llamado `Error` ya no se notifica como error de sintaxis: el error se lee de lo que responde el servidor PlantUML, y se muestran su mensaje y su línea.
+
+### Cambiado
+
+- `new use-case` deja vacías las celdas de análisis y diseño de la trazabilidad cuando el caso de uso no tiene ficha de esa disciplina.
+
 ## 1.3.0
 
 ### Añadido

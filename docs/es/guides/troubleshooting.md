@@ -17,8 +17,14 @@ Docker Desktop o el demonio de Docker está parado. Arráncalo y vuelve a intent
 
 ## Un diagrama no se renderiza { #a-diagram-fails-to-render }
 
-`PlantUML reported a syntax error in this diagram` nombra el fichero en el informe de
-renderizado. Corrige la fuente; no pegues colores ni líneas `!include`, porque el servidor está
+El informe de renderizado nombra el fichero y dice por qué, con la línea cuando el servidor
+la da:
+
+```text
+PlantUML reported an error in this diagram at line 2: Syntax Error? (Assumed diagram type: class)
+```
+
+Corrige la fuente; no pegues colores ni líneas `!include`, porque el servidor está
 aislado en un sandbox.
 
 ## `... is part of rup-flow Pro`

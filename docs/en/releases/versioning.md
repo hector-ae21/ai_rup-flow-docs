@@ -17,19 +17,20 @@ Four numbers answer four different questions:
 
 ```console
 RUP version
-rup-flow free 1.3.0
+rup-flow free 1.4.0
 
 RUP version
-rup-flow Pro 1.6.1 (built on rup-flow free 1.3.0)
+rup-flow Pro 2.0.0 (built on rup-flow free 1.4.0)
 ```
 
-The same number is in the name of the package, `rup-flow-free-1.3.0.zip` or
-`rup-flow-pro-1.6.1.zip`, and in the `metadata.version` of `SKILL.md`.
+The same number is in the name of the package, `rup-flow-free-1.4.0.zip` or
+`rup-flow-pro-2.0.0.zip`, and in the `metadata.version` of `SKILL.md`.
 
 ## How the editions map
 
 | Pro | Contains free | Read the docs of line |
 | --- | --- | --- |
+| 2.0.x | 1.4.x | 1.4 |
 | 1.6.x | 1.3.x | 1.3 |
 | 1.5.x | 1.2.x | 1.2 |
 | 1.4.x | 1.1.x | 1.1 |
@@ -44,10 +45,10 @@ The version selector and the canonical address use the free edition's `MAJOR.MIN
 Compatible patches update the same line instead of creating a new copy of the site.
 
 ```text
-Edition line:      1.3.x
-Validated version: 1.3.0
-Version selector:  1.3
-Canonical path:    /ai_rup-flow-docs/1.3/
+Edition line:      1.4.x
+Validated version: 1.4.0
+Version selector:  1.4
+Canonical path:    /ai_rup-flow-docs/1.4/
 ```
 
 ## Aliases

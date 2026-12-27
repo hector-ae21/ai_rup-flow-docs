@@ -80,6 +80,10 @@ revisan de forma independiente.
 
 </div>
 
+Pro ajusta la documentación al proyecto con un [perfil](profiles.md): un fichero por caso de
+uso para una biblioteca pequeña, todas las disciplinas para un producto o un sistema de varios
+subsistemas.
+
 ## ¿Es Pro para ti? { #is-pro-for-you }
 
 | Si ... | Pro te da |
@@ -92,8 +96,8 @@ revisan de forma independiente.
 
 ## Cómo se versiona Pro { #how-pro-is-versioned }
 
-Pro tiene su propia versión, hoy `1.6.1`, y siempre indica la versión gratuita que
-contiene: `rup.mjs version` imprime `rup-flow Pro 1.6.1 (built on rup-flow free 1.3.0)`.
+Pro tiene su propia versión, hoy `2.0.0`, y siempre indica la versión gratuita que
+contiene: `rup.mjs version` imprime `rup-flow Pro 2.0.0 (built on rup-flow free 1.4.0)`.
 Las páginas y filas de este sitio marcadas con <span class="rup-pro-tag">Pro</span> indican
 desde qué versión de Pro se aplican. Consulta [Versiones de Pro y compatibilidad](versions.md).
 

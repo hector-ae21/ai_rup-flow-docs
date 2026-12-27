@@ -65,6 +65,9 @@ node scripts/rup.mjs check --root .
 | `flow`, `branch`, `field` <span class="rup-pro-tag">Pro</span> | An alternative flow or a wireframe input gets lost on the way | See [Branches and fields](../pro/flow-tracing.md) |
 | `the status panel is out of date` <span class="rup-pro-tag">Pro</span> | The documentation changed since `status` wrote the panel | Run `status` |
 
+Since Pro 2.0 a project with a [profile](../pro/profiles.md) is also checked for its
+[project documents](../pro/project-documents.md).
+
 `check --strict` turns warnings into a failing exit code, which suits CI.
 
 ## What the documents say { #what-the-documents-say }
@@ -83,6 +86,10 @@ node scripts/rup.mjs check --root .
   written by an older version gets the advice to run `index`.
 - **Diagrams.** A context state with more than two transitions back to itself, and a collaboration
   that draws the starting actor at the bottom, get advice.
+- **Specifications.** Since Pro 2.0, a specification that still is the template is advice, and
+  so are specifications that have the same structure once their names are removed: each use case
+  has its own situations and branches. The second compares statecharts with three transitions or
+  more.
 
 Warnings fail the command with `--strict`; advice never does.
 

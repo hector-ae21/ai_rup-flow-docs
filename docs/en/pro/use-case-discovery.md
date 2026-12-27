@@ -80,6 +80,14 @@ a job or process type to its handler.
     `scripts/` and benchmark folders are left out; `--include-tooling`, or
     `"includeTooling": true` in the configuration, adds them.
 
+### Libraries { #libraries }
+
+Since Pro 2.0. A library has no routes or commands. When a project has no other entry point,
+`scan` and `coverage` take the functions and classes that a JavaScript or TypeScript library
+exports, from the modules named in `exports`, `main`, `module` or `types` of its
+`package.json`; a built file is traced back to its source. A package marked `private` is not a
+library, and exported types are left out.
+
 Link each entry point to its use case in one of two places:
 
 - the `entryPoints` key in the front matter of the requirements card, for example

@@ -58,7 +58,7 @@ Descomprime de forma que la carpeta quede dentro de la carpeta de skills de tu a
 === "Claude Code"
 
     ```console
-    unzip rup-flow-free-1.3.0.zip -d ~/.claude/skills
+    unzip rup-flow-free-1.4.0.zip -d ~/.claude/skills
     ```
 
     Usa `.claude/skills` dentro de un proyecto para instalarla solo en ese proyecto. Después
@@ -73,7 +73,7 @@ Descomprime de forma que la carpeta quede dentro de la carpeta de skills de tu a
 === "Codex, Gemini CLI y otros"
 
     ```console
-    unzip rup-flow-free-1.3.0.zip -d ~/.agents/skills
+    unzip rup-flow-free-1.4.0.zip -d ~/.agents/skills
     ```
 
     Los clientes que leen `.agents/skills` la detectan. Di «Usa rup-flow para ...».
@@ -83,13 +83,13 @@ Descomprime de forma que la carpeta quede dentro de la carpeta de skills de tu a
     Cada cliente indica en su documentación cuál es su carpeta de skills. Descomprime ahí:
 
     ```console
-    unzip rup-flow-free-1.3.0.zip -d <skills folder of your client>
+    unzip rup-flow-free-1.4.0.zip -d <skills folder of your client>
     ```
 
 En Windows, usa el explorador de archivos o `Expand-Archive`:
 
 ```console
-Expand-Archive rup-flow-free-1.3.0.zip -DestinationPath $HOME\.claude\skills
+Expand-Archive rup-flow-free-1.4.0.zip -DestinationPath $HOME\.claude\skills
 ```
 
 ## Agentes que leen un fichero de instrucciones { #agents-that-read-an-instruction-file }
@@ -111,8 +111,8 @@ node <skills folder>/rup-flow/scripts/rup.mjs version
 node <skills folder>/rup-flow/scripts/rup.mjs editions
 ```
 
-`version` muestra `rup-flow free 1.3.0` o `rup-flow Pro 1.6.1 (built on rup-flow
-free 1.3.0)`. `editions` enumera lo que incluye la instalación; la primera línea dice
+`version` muestra `rup-flow free 1.4.0` o `rup-flow Pro 2.0.0 (built on rup-flow
+free 1.4.0)`. `editions` enumera lo que incluye la instalación; la primera línea dice
 `free` o `Pro`.
 
 ## Actualizar { #update }

@@ -51,6 +51,7 @@ diagrams and diagrams rendered with Mermaid have no trace.
 | Find in diagram | Highlights matches and dims the rest |
 | Grouping | By discipline or by use case |
 | Siblings | Chips jump between the diagrams of the same use case or section |
+| Diagrams in documents | Diagrams written inside documents, such as [single-file cards](single-file.md), are listed with the others, with their trace, source and document. Since Pro 2.0 |
 | Source | The PlantUML or Mermaid source of the diagram, with a copy button |
 | Document | The Markdown card that sits next to the diagram, with links that open other documents and diagrams inside the explorer |
 | Export | The current diagram as SVG or as a 2x PNG |

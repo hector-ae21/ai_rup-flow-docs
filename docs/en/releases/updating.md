@@ -20,6 +20,12 @@ folder, so updating it never rewrites your documents.
 
 On Claude on the web, upload the new ZIP in **Customize → Skills**.
 
+!!! warning "Moving to Pro 2.0"
+
+    <span class="rup-pro-tag">Pro</span> A project documented with 1.x keeps working. Some references of the
+    skill change name, so copy the subagents again and update instructions of your own that name
+    them. To bring the project to 2.0, see [Move from 1.x to 2.0](../pro/migration.md).
+
 !!! warning "`check --strict` may fail after the upgrade"
 
     <span class="rup-pro-tag">Pro</span> Pro 1.6 adds warnings on alternative flows, wireframe fields,
