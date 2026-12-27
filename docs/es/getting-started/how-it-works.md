@@ -17,7 +17,8 @@ description: Las partes de rup-flow y de qué se encarga cada una.
 `SKILL.md` contiene las reglas de funcionamiento e indica al agente qué referencia leer
 para cada petición. Las referencias (`methodology`, `domain-model`, `use-cases`,
 `diagram-conventions`, `structure`) se cargan bajo demanda para que el agente dedique su
-atención a tu proyecto y no a texto repetitivo.
+atención a tu proyecto y no a texto repetitivo. Esas son las referencias de la edición
+gratuita; Pro tiene las suyas, ordenadas por tarea.
 
 La skill se escribe una sola vez en el formato abierto
 [Agent Skills](https://agentskills.io/specification). Los agentes que no leen

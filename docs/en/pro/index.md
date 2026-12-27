@@ -79,6 +79,9 @@ independently.
 
 </div>
 
+Pro sizes the documentation to the project with a [profile](profiles.md): one file per use
+case for a small library, every discipline for a product or a system of several subsystems.
+
 ## Is Pro for you?
 
 | If you ... | Pro gives you |
@@ -91,8 +94,8 @@ independently.
 
 ## How Pro is versioned
 
-Pro has its own version, `1.6.1` today, and always states the free version it
-contains: `rup.mjs version` prints `rup-flow Pro 1.6.1 (built on rup-flow free 1.3.0)`.
+Pro has its own version, `2.0.0` today, and always states the free version it
+contains: `rup.mjs version` prints `rup-flow Pro 2.0.0 (built on rup-flow free 1.4.0)`.
 Pages and rows of this site marked <span class="rup-pro-tag">Pro</span> say since
 which Pro version they apply. See [Pro versions and compatibility](versions.md).
 

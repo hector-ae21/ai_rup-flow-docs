@@ -1,6 +1,6 @@
 ---
 title: Use-case cards
-description: The four cards of a use case in rup-flow Pro and how they link to each other.
+description: The cards of a use case in rup-flow Pro, four or a single file, and how they link to each other.
 edition: pro
 since: "1.0"
 ---
@@ -17,6 +17,9 @@ the test.
 | Analysis | `02-analysis/use-cases/<name>` | Participating classes with one responsibility each, collaboration |
 | Design | `03-design/use-cases/<name>` | The elements that realize it, sequence, failure path |
 | Implementation | `04-implementation/use-cases/<name>` | Code locations, tests table |
+
+Since Pro 2.0 this is the layout of the `complete` and `large` [profiles](profiles.md); with
+`essential`, a use case is [one file](single-file.md).
 
 `RUP new use-case <name>` creates all four, assigns the next identifier, adds the row to
 the traceability table and refreshes the index.

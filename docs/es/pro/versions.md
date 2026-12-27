@@ -12,13 +12,14 @@ skill gratuita e indica cuál:
 
 ```console
 RUP version
-rup-flow Pro 1.6.1 (built on rup-flow free 1.3.0)
+rup-flow Pro 2.0.0 (built on rup-flow free 1.4.0)
 ```
 
 ## Compatibilidad { #compatibility }
 
 | Pro | Contiene la gratuita | Línea de documentación |
 | --- | --- | --- |
+| 2.0.0 | 1.4.0 | 1.4 |
 | 1.6.1 | 1.3.0 | 1.3 |
 | 1.6.0 | 1.3.0 | 1.3 |
 | 1.5.0 | 1.2.0 | 1.2 |
@@ -35,6 +36,37 @@ documenta en la línea de la versión gratuita que contiene. Las páginas y fila
 después de Pro 1.0.
 
 ## Registro de cambios de Pro { #pro-changelog }
+
+### 2.0.0
+
+Construida sobre rup-flow free 1.4.0. Para llevar a ella un proyecto de 1.x, consulta [Pasar de 1.x a 2.0](migration.md).
+
+#### Cambios incompatibles { #breaking-changes }
+
+| Cambio | Qué hacer |
+| --- | --- |
+| `init` propone un [perfil](profiles.md) según el tamaño del proyecto, y uno pequeño recibe el esqueleto `essential`: un fichero por caso de uso y sin carpetas de análisis, diseño ni implementación. | Indica `--profile complete` para tener las cuatro fichas por caso de uso o, en un proyecto ya creado, `migrate --profile <name> --write`; `init` rechaza un perfil distinto del configurado. |
+| Algunas referencias de la skill se unen y cambian de nombre: `methodology`, `domain-model` y `analysis-design` pasan a `requirements-to-docs`; `code-to-rup` a `code-to-docs`; `rup-to-code` y `modular-design` a `docs-to-code`. | Actualiza tus propias instrucciones que las nombren. Vuelve a copiar los subagentes de `agents/`. |
+| Con un perfil, `check` pide sus documentos; con `--strict`, sus avisos hacen fallar el comando. | Rellénalos, o cita una pregunta abierta donde no se sepa la respuesta. Un proyecto sin perfil se comprueba como antes. |
+
+#### Añadido { #added }
+
+- [Perfiles](profiles.md) `essential`, `complete` y `large`: `profile` en la configuración, `init --profile`; `scan` dice cuál encaja. Una biblioteca recibe `interface: api`, y a un proyecto con Mermaid no se le propone `essential`, cuyas fichas son PlantUML.
+- [Glosario, visión, riesgos, plan de iteraciones y registro de decisiones](project-documents.md) e ideas descartadas, cada uno con su comprobación; los requisitos no funcionales necesitan una cifra y cómo se mide.
+- [Casos de uso en un solo fichero](single-file.md), con sus diagramas escritos dentro y dibujados junto a la ficha.
+- [`migrate`](migration.md), con simulación previa.
+- El [explorador](explorer.md) lista los diagramas escritos dentro de documentos, con su rastreo, su código y su documento.
+- `scan` y `coverage` toman como puntos de entrada las funciones y clases que exporta una [biblioteca](use-case-discovery.md#libraries) de JavaScript o TypeScript.
+- [Consejos](../guides/render-and-check.md#what-the-documents-say) sobre una especificación que sigue siendo la plantilla, y sobre especificaciones con la misma estructura al quitar sus nombres.
+- En un proyecto `large`, los paquetes se buscan entre los elementos que declara el diagrama de componentes.
+
+#### Cambiado { #changed }
+
+- La tabla de flujos de trabajo de la skill está ordenada por tarea.
+
+#### Corregido { #fixed }
+
+- La [revisión del dibujo](drawing-review.md) no contaba ningún elemento en la mayoría de los diagramas de estados.
 
 ### 1.6.1
 

@@ -38,6 +38,7 @@ extends:
 | `requirement` | `RF-001` | Requirement the use case serves; empty until one is given |
 | `includes`, `extends` | use-case names | Relations drawn in use-case diagrams |
 | `entryPoints` | entry points, comma separated | <span class="rup-pro-tag">Pro</span> Entry points of the code that the use case covers. Since Pro 1.4 |
+| `layout` | `single` | <span class="rup-pro-tag">Pro</span> The card holds every discipline of the use case. Since Pro 2.0 |
 | `interface` | `screens`, `api`, `commands` | <span class="rup-pro-tag">Pro</span> How the use case is reached; overrides the configuration. Since Pro 1.6 |
 
 The use-case index and `check` read `id`, `title`, `actor`, `package`, `status`,

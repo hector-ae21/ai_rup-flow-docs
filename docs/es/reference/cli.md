@@ -21,8 +21,8 @@ terminan con el código `1`.
 
 | Comando | Edición | Efecto |
 | --- | --- | --- |
-| `init` | <span class="rup-free-tag">Free</span> | Crea `rup.config.json` y el esqueleto de la documentación. Nunca sobrescribe un fichero. |
-| `new use-case <camelName>` | <span class="rup-free-tag">Free</span> | Genera las fichas de un caso de uso y actualiza el índice. Free: ficha de requisitos y especificación. <span class="rup-pro-tag">Pro</span>: además, fichas de análisis, diseño e implementación, wireframes, colaboración y secuencia. |
+| `init` | <span class="rup-free-tag">Free</span> | Crea `rup.config.json` y el esqueleto de la documentación. Nunca sobrescribe un fichero. <span class="rup-pro-tag">Pro</span>: a la medida de un [perfil](../pro/profiles.md). |
+| `new use-case <camelName>` | <span class="rup-free-tag">Free</span> | Genera las fichas de un caso de uso y actualiza el índice. Free: ficha de requisitos y especificación. <span class="rup-pro-tag">Pro</span>: además, fichas de análisis, diseño e implementación, wireframes, colaboración y secuencia, o una [ficha de un solo fichero](../pro/single-file.md) con el perfil `essential`. |
 | `index` | <span class="rup-free-tag">Free</span> | Regenera el índice de casos de uso a partir de las fichas. <span class="rup-pro-tag">Pro</span>: también los diagramas de casos de uso. |
 | `render` | <span class="rup-free-tag">Free</span> | Dibuja cada fuente `.puml` en un `.svg` mediante el servidor PlantUML. <span class="rup-pro-tag">Pro</span>: con tema, además de Mermaid y PNG. |
 | `check` | <span class="rup-free-tag">Free</span> | Verifica la estructura, los enlaces y los diagramas. <span class="rup-pro-tag">Pro</span>: además, comprobaciones de trazabilidad y de realización. |
@@ -40,6 +40,7 @@ terminan con el código `1`.
 | `coverage` | <span class="rup-pro-tag">Pro</span> | Puntos de entrada cubiertos por un caso de uso, excluidos y sin cubrir. Desde Pro 1.4. |
 | `new use-cases --from <csv>` | <span class="rup-pro-tag">Pro</span> | Crea los casos de uso de una tabla. Desde Pro 1.6. |
 | `status` | <span class="rup-pro-tag">Pro</span> | Escribe el panel de estado: hasta dónde ha llegado cada caso de uso. Desde Pro 1.6. |
+| `migrate` | <span class="rup-pro-tag">Pro</span> | Lleva un proyecto de 1.x a 2.0, o cambia su perfil; sin `--write`, solo simula. Desde Pro 2.0. |
 
 `new`, `index`, `render`, `check` y los comandos de Pro que trabajan sobre un proyecto se detienen si no
 hay `rup.config.json`: ejecuta antes `init` en la raíz del proyecto o indica `--root`.
@@ -68,6 +69,7 @@ Sin un comando, la CLI muestra su modo de uso.
 | `--diagram-language plantuml\|mermaid` | Lenguaje de las fuentes de los diagramas. |
 | `--outputs svg,png,html` | Lo que produce `render`: SVG, vistas PNG, el explorador. |
 | `--preview-png` | Añade vistas PNG a las salidas. |
+| `--profile essential\|complete\|large` | Tamaño de la documentación, en `init` y `migrate`. Desde Pro 2.0. |
 | `--include-tooling` | Analiza también las carpetas `tools/`, `scripts/` y de benchmarks, en `scan`, `coverage` y `check`. Desde Pro 1.4. |
 
 ## `init`
@@ -81,6 +83,13 @@ Sin `--code-root`, `codeRoot` es `src` cuando esa carpeta existe.
 Crea la configuración y el esqueleto. Los ficheros que ya existen se omiten. El informe
 enumera lo que se ha creado; en la edición gratuita indica además cuántos artefactos hay
 disponibles en Pro.
+
+<span class="rup-pro-tag">Pro</span> Desde Pro 2.0 escribe el esqueleto de un [perfil](../pro/profiles.md): el de
+`--profile`, el de la configuración o, en un proyecto nuevo, el propuesto según su tamaño, con
+el motivo. Un proyecto creado sin perfil sigue sin él. Cuando `rup.config.json` ya existe,
+`--profile` con un perfil distinto del suyo, o cuando no tiene ninguno, no escribe nada, sale
+con el código `1` y remite a `migrate --profile`. Una biblioteca nueva recibe
+`interface: api`.
 
 ## `new use-case`
 
@@ -158,6 +167,22 @@ RUP render
 
 Escribe el [panel de estado](../pro/status.md) en la carpeta de calidad.
 
+## `migrate` <span class="rup-pro-tag">Pro</span> { #migrate }
+
+Desde Pro 2.0.
+
+```console
+RUP migrate
+RUP migrate --write
+```
+
+Lista lo que cambiaría en un proyecto documentado con 1.x, o al cambiar de perfil, y con
+`--write` lo hace. Fija el perfil y añade los documentos que pide; al pasar a un perfil mayor
+añade el esqueleto que falta, y con `essential` pone cada caso de uso en un fichero. Los
+identificadores no cambian. `--profile` elige el perfil. Consulta
+[Cambiar de perfil](../pro/profiles.md#change-the-profile) y
+[Pasar de 1.x a 2.0](../pro/migration.md).
+
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
 Escribe `explorer.html` en el directorio de la documentación: un solo fichero, sin
@@ -173,7 +198,8 @@ RUP scan --code-root src --write
 Muestra, o con `--write` guarda como `04-implementation/code-inventory.json`, las
 extensiones, los manifiestos y las entidades, puntos de entrada, servicios, persistencia,
 tests y contratos candidatos del código. `--limit <n>` limita cada muestra (60 por
-defecto). Desde Pro 1.6 reconoce los modelos de Prisma y de ORM y los servicios con nombre de
+defecto). Desde Pro 2.0 dice además en `proposedProfile` qué [perfil](../pro/profiles.md)
+encaja, y lista las [exportaciones de una biblioteca](../pro/use-case-discovery.md#libraries). Desde Pro 1.6 reconoce los modelos de Prisma y de ORM y los servicios con nombre de
 fichero, y mira también los esquemas, contratos y pruebas de las carpetas junto a la raíz del código,
 como `prisma`, `migrations`, `contracts` o `test`. Desde Pro 1.4 enumera además los
 [puntos de entrada](../pro/use-case-discovery.md#entry-point-coverage). El agente lo lee para empezar [De código a RUP](../pro/code-to-rup.md).
@@ -240,8 +266,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` muestra `rup-flow free 1.3.0` o, en Pro, `rup-flow Pro 1.6.1 (built on
-rup-flow free 1.3.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
+`version` muestra `rup-flow free 1.4.0` o, en Pro, `rup-flow Pro 2.0.0 (built on
+rup-flow free 1.4.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
 `editions` muestra el catálogo como una lista de comprobación de lo que incluye la
 instalación.
 

@@ -47,6 +47,8 @@ The free edition is a working sample of the workflow: it gives you the first dis
 | Use-case requirements card | Included | Included | [Read](../guides/use-cases.md) |
 | Analysis README | Included | Included | [Read](../reference/folder-structure.md) |
 | Open questions | Included | Included | [Read](../reference/provenance.md) |
+| Vision and glossary | — | Included | [Read](project-documents.md) |
+| Risks, iteration plan and log of decisions | — | Included | [Read](project-documents.md) |
 | Domain hierarchy of levels | — | Included | [Read](documentation-set.md) |
 | Use-case analysis card | — | Included | [Read](use-case-cards.md) |
 | Use-case design card | — | Included | [Read](use-case-cards.md) |
@@ -90,6 +92,8 @@ The free edition is a working sample of the workflow: it gives you the first dis
 | PNG previews | — | Included | [Read](mermaid.md) |
 | Print or write one bundled template at a time | — | Included | [Read](../reference/cli.md#template) |
 | Entry-point coverage command | — | Included | [Read](use-case-discovery.md#entry-point-coverage) |
+| Profiles by size, with single-file use cases | — | Included | [Read](profiles.md) |
+| Migration of 1.x projects with a dry run | — | Included | [Read](migration.md) |
 | Flows and fields traced to tests, totals, language and personal data | — | Included | [Read](flow-tracing.md) |
 | Interactive explorer (search, relations, PNG and SVG export) | — | Included | [Read](explorer.md) |
 | Framework packs for code generation (10 frameworks in 7 languages) | — | Included | [Read](packs.md) |

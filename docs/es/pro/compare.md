@@ -47,6 +47,8 @@ La edición gratuita es una muestra funcional del flujo de trabajo: te da las pr
 | Ficha de requisitos de caso de uso | Incluido | Incluido | [Leer](../guides/use-cases.md) |
 | README de análisis | Incluido | Incluido | [Leer](../reference/folder-structure.md) |
 | Preguntas abiertas | Incluido | Incluido | [Leer](../reference/provenance.md) |
+| Visión y glosario | — | Incluido | [Leer](project-documents.md) |
+| Riesgos, plan de iteraciones y registro de decisiones | — | Incluido | [Leer](project-documents.md) |
 | Jerarquía de niveles del dominio | — | Incluido | [Leer](documentation-set.md) |
 | Ficha de análisis de caso de uso | — | Incluido | [Leer](use-case-cards.md) |
 | Ficha de diseño de caso de uso | — | Incluido | [Leer](use-case-cards.md) |
@@ -90,6 +92,8 @@ La edición gratuita es una muestra funcional del flujo de trabajo: te da las pr
 | Vistas PNG | — | Incluido | [Leer](mermaid.md) |
 | Mostrar o escribir una plantilla empaquetada cada vez | — | Incluido | [Leer](../reference/cli.md#template) |
 | Comando de cobertura de puntos de entrada | — | Incluido | [Leer](use-case-discovery.md#entry-point-coverage) |
+| Perfiles por tamaño, con casos de uso en un solo fichero | — | Incluido | [Leer](profiles.md) |
+| Migración de proyectos 1.x con simulación previa | — | Incluido | [Leer](migration.md) |
 | Flujos y campos seguidos hasta las pruebas, totales, lenguaje y datos personales | — | Incluido | [Leer](flow-tracing.md) |
 | Explorador interactivo (búsqueda, relaciones, exportación a PNG y SVG) | — | Incluido | [Leer](explorer.md) |
 | Paquetes de framework para generar código (10 frameworks en 7 lenguajes) | — | Incluido | [Leer](packs.md) |

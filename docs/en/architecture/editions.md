@@ -41,9 +41,10 @@ The extension is a module that the CLI calls at defined points:
 | Templates | Only the free templates exist; `init` and `new use-case` skip the rest and count them | The remaining templates are present and are written |
 | Rendering | Default PlantUML look | Palettes, Mermaid, PNG previews |
 | Use-case index | A table | A table and the use-case diagrams |
-| Commands | The free commands | Plus `themes`, `explore`, `scan`, `template`, `context`, `coverage`, `status` and `new use-cases`, listed in the usage text |
+| Commands | The free commands | Plus `themes`, `explore`, `scan`, `template`, `context`, `coverage`, `status`, `new use-cases` and `migrate`, listed in the usage text |
 | Checks | Structure, links and diagrams | Plus the checks the extension registers. A check can add errors, warnings and advice; advice is printed and never fails, not even with `--strict` |
-| `init` | The free files | Plus the files the extension adds |
+| `init` | The free files | The extension can change the files written and add settings and report lines |
+| Diagrams inside documents | Not read | The extension lists them; `render` draws them beside the document and `check` expects the drawing |
 | After writing | Nothing | The extension is called after `init` or the index has written the documentation |
 | Use-case files | The free templates | The extension chooses the templates `new use-case` writes |
 | Template variables | The free variables | Plus the variables the extension adds |

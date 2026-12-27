@@ -100,6 +100,10 @@ plugins:
             "Free and Pro compared": "Comparativa de Free y Pro"
             "Documentation": "Documentación"
             "The complete documentation set": "El conjunto de documentación completo"
+            "Profiles": "Perfiles"
+            "Project documents": "Documentos del proyecto"
+            "Single-file use cases": "Casos de uso en un solo fichero"
+            "Move from 1.x to 2.0": "Pasar de 1.x a 2.0"
             "Use-case cards": "Fichas de casos de uso"
             "Branches and fields": "Ramas y campos"
             "Status panel": "Panel de estado"
@@ -248,8 +252,11 @@ nav:
       - Free and Pro compared: pro/compare.md
       - Documentation:
           - The complete documentation set: pro/documentation-set.md
+          - Profiles: pro/profiles.md
+          - Project documents: pro/project-documents.md
           - Use-case discovery: pro/use-case-discovery.md
           - Use-case cards: pro/use-case-cards.md
+          - Single-file use cases: pro/single-file.md
           - Branches and fields: pro/flow-tracing.md
           - Status panel: pro/status.md
           - Names: pro/naming.md
@@ -271,6 +278,7 @@ nav:
           - Domain libraries: pro/domain-libraries.md
           - Subagents: pro/subagents.md
       - Get Pro: pro/get-pro.md
+      - Move from 1.x to 2.0: pro/migration.md
       - Pro versions and compatibility: pro/versions.md
       - License and support: pro/license-and-support.md
   - Releases:

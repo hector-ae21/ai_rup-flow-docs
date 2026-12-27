@@ -21,8 +21,8 @@ code `1`.
 
 | Command | Edition | Effect |
 | --- | --- | --- |
-| `init` | <span class="rup-free-tag">Free</span> | Create `rup.config.json` and the documentation skeleton. Never overwrites a file. |
-| `new use-case <camelName>` | <span class="rup-free-tag">Free</span> | Scaffold the cards of a use case, then refresh the index. Free: requirements card and specification. <span class="rup-pro-tag">Pro</span>: also analysis, design and implementation cards, wireframes, collaboration and sequence. |
+| `init` | <span class="rup-free-tag">Free</span> | Create `rup.config.json` and the documentation skeleton. Never overwrites a file. <span class="rup-pro-tag">Pro</span>: sized by a [profile](../pro/profiles.md). |
+| `new use-case <camelName>` | <span class="rup-free-tag">Free</span> | Scaffold the cards of a use case, then refresh the index. Free: requirements card and specification. <span class="rup-pro-tag">Pro</span>: also analysis, design and implementation cards, wireframes, collaboration and sequence, or one [single-file card](../pro/single-file.md) with the `essential` profile. |
 | `index` | <span class="rup-free-tag">Free</span> | Regenerate the use-case index from the cards. <span class="rup-pro-tag">Pro</span>: also the use-case diagrams. |
 | `render` | <span class="rup-free-tag">Free</span> | Draw every `.puml` source into a `.svg` through the PlantUML server. <span class="rup-pro-tag">Pro</span>: themed, plus Mermaid and PNG. |
 | `check` | <span class="rup-free-tag">Free</span> | Verify structure, links and diagrams. <span class="rup-pro-tag">Pro</span>: also traceability and realization checks. |
@@ -40,6 +40,7 @@ code `1`.
 | `coverage` | <span class="rup-pro-tag">Pro</span> | Entry points covered by a use case, excluded and uncovered. Since Pro 1.4. |
 | `new use-cases --from <csv>` | <span class="rup-pro-tag">Pro</span> | Create the use cases of a table. Since Pro 1.6. |
 | `status` | <span class="rup-pro-tag">Pro</span> | Write the status panel: how far each use case has come. Since Pro 1.6. |
+| `migrate` | <span class="rup-pro-tag">Pro</span> | Bring a project of 1.x to 2.0, or change its profile; a dry run without `--write`. Since Pro 2.0. |
 
 `new`, `index`, `render`, `check` and the Pro commands that work on a project stop when there is no
 `rup.config.json`: run `init` at the project root first, or pass `--root`.
@@ -68,6 +69,7 @@ Without a command the CLI prints its usage.
 | `--diagram-language plantuml\|mermaid` | Language of the diagram sources. |
 | `--outputs svg,png,html` | What `render` produces: SVG, PNG previews, the explorer. |
 | `--preview-png` | Add PNG previews to the outputs. |
+| `--profile essential\|complete\|large` | Size of the documentation, in `init` and `migrate`. Since Pro 2.0. |
 | `--include-tooling` | Also scan the `tools/`, `scripts/` and benchmark folders, in `scan`, `coverage` and `check`. Since Pro 1.4. |
 
 ## `init`
@@ -81,6 +83,12 @@ Without `--code-root`, `codeRoot` is `src` when that folder exists.
 Creates the configuration and the skeleton. Files that exist are skipped. The report
 lists what was created; in the free edition it also says how many artifacts are
 available in Pro.
+
+<span class="rup-pro-tag">Pro</span> Since Pro 2.0 it writes the skeleton of a [profile](../pro/profiles.md): the one of
+`--profile`, of the configuration or, on a new project, the one proposed from its size, with the
+reason. A project set up without a profile keeps none. When `rup.config.json` already exists,
+`--profile` with another profile than its own, or when it has none, writes nothing, exits with
+code `1` and points to `migrate --profile`. A new library gets `interface: api`.
 
 ## `new use-case`
 
@@ -157,6 +165,22 @@ RUP render
 
 Writes the [status panel](../pro/status.md) in the quality folder.
 
+## `migrate` <span class="rup-pro-tag">Pro</span> { #migrate }
+
+Since Pro 2.0.
+
+```console
+RUP migrate
+RUP migrate --write
+```
+
+Lists what would change in a project documented with 1.x, or on a change of profile, and with
+`--write` does it. It sets the profile and adds the documents it asks for; going to a larger
+profile it adds the missing skeleton, and for `essential` it puts each use case in one file.
+Identifiers do not change. `--profile` chooses the profile. See
+[Change the profile](../pro/profiles.md#change-the-profile) and
+[Move from 1.x to 2.0](../pro/migration.md).
+
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
 Writes `explorer.html` in the documentation directory: one file, no server, no
@@ -172,7 +196,8 @@ RUP scan --code-root src --write
 Prints, or with `--write` saves as `04-implementation/code-inventory.json`, the
 extensions, manifests and the candidate entities, entry points, services,
 persistence, tests and contracts of the code. `--limit <n>` caps each sample (60 by
-default). Since Pro 1.6 it recognizes Prisma and ORM models and services named by file, and also
+default). Since Pro 2.0 it also says in `proposedProfile` which [profile](../pro/profiles.md)
+fits, and lists the [exports of a library](../pro/use-case-discovery.md#libraries). Since Pro 1.6 it recognizes Prisma and ORM models and services named by file, and also
 looks at the schemas, contracts and tests in folders beside the code root, such as `prisma`,
 `migrations`, `contracts` or `test`. Since Pro 1.4 it also lists the
 [entry points](../pro/use-case-discovery.md#entry-point-coverage). The agent reads it to start [code to RUP](../pro/code-to-rup.md).
@@ -238,8 +263,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` prints `rup-flow free 1.3.0`, or for Pro `rup-flow Pro 1.6.1 (built on
-rup-flow free 1.3.0)`. With `--json` it prints the edition and versions as JSON.
+`version` prints `rup-flow free 1.4.0`, or for Pro `rup-flow Pro 2.0.0 (built on
+rup-flow free 1.4.0)`. With `--json` it prints the edition and versions as JSON.
 `editions` prints the catalogue as a checklist of what the installation includes.
 
 ## `server`

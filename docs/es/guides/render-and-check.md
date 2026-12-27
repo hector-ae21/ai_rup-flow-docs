@@ -65,6 +65,9 @@ node scripts/rup.mjs check --root .
 | `flow`, `branch`, `field` <span class="rup-pro-tag">Pro</span> | Un flujo alternativo o un campo de un wireframe se pierde por el camino | Consulta [Ramas y campos](../pro/flow-tracing.md) |
 | `the status panel is out of date` <span class="rup-pro-tag">Pro</span> | La documentación ha cambiado desde que `status` escribió el panel | Ejecuta `status` |
 
+Desde Pro 2.0, en un proyecto con [perfil](../pro/profiles.md) se comprueban además sus
+[documentos del proyecto](../pro/project-documents.md).
+
 `check --strict` convierte las advertencias en un código de salida de error, algo adecuado para CI.
 
 ## Lo que dicen los documentos { #what-the-documents-say }
@@ -85,6 +88,10 @@ node scripts/rup.mjs check --root .
   escrita por una versión anterior recibe el consejo de ejecutar `index`.
 - **Diagramas.** Un estado de contexto con más de dos transiciones de vuelta a sí mismo, y una
   colaboración que dibuja abajo al actor que empieza, reciben un consejo.
+- **Especificaciones.** Desde Pro 2.0, una especificación que sigue siendo la plantilla es un
+  consejo, y también las especificaciones con la misma estructura al quitar sus nombres: cada
+  caso de uso tiene sus propias situaciones y ramas. Lo segundo compara diagramas de estados con
+  tres transiciones o más.
 
 Las advertencias hacen fallar el comando con `--strict`; los consejos, nunca.
 

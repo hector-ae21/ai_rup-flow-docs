@@ -52,6 +52,7 @@ rastreo.
 | Buscar en el diagrama | Resalta las coincidencias y atenúa el resto |
 | Agrupación | Por disciplina o por caso de uso |
 | Diagramas hermanos | Unos botones saltan entre los diagramas del mismo caso de uso o sección |
+| Diagramas en documentos | Los diagramas escritos dentro de documentos, como las [fichas de un solo fichero](single-file.md), se listan con los demás, con su rastreo, su código y su documento. Desde Pro 2.0 |
 | Código fuente | El código PlantUML o Mermaid del diagrama, con un botón para copiarlo |
 | Documento | La ficha Markdown que acompaña al diagrama, con enlaces que abren otros documentos y diagramas dentro del explorador |
 | Exportación | El diagrama actual como SVG o como PNG a 2x |

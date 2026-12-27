@@ -17,8 +17,13 @@ Docker Desktop or the Docker daemon is stopped. Start it and retry.
 
 ## A diagram fails to render
 
-`PlantUML reported a syntax error in this diagram` names the file in the render
-report. Fix the source; do not paste colors or `!include` lines, the server is
+The render report names the file and says why, with the line when the server gives it:
+
+```text
+PlantUML reported an error in this diagram at line 2: Syntax Error? (Assumed diagram type: class)
+```
+
+Fix the source; do not paste colors or `!include` lines, the server is
 sandboxed.
 
 ## `... is part of rup-flow Pro`

@@ -9,6 +9,20 @@ Changes of the free skill. The format follows [Keep a Changelog](https://keepach
 
 ## Unreleased
 
+## 1.4.0
+
+### Added
+
+- For extension modules, an `init` hook that can change the files `init` writes and the settings it stores, and an `embedded` hook for diagrams written inside documents, which `render` draws next to the document and `check` expects.
+
+### Fixed
+
+- A diagram with an element labeled `Error` is no longer reported as a syntax error: the error is read from what the PlantUML server answers, and its message and line are shown.
+
+### Changed
+
+- `new use-case` leaves the analysis and design cells of the traceability empty when the use case has no card of that discipline.
+
 ## 1.3.0
 
 ### Added

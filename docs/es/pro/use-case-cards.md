@@ -1,6 +1,6 @@
 ---
 title: Fichas de casos de uso
-description: Las cuatro fichas de un caso de uso en rup-flow Pro y cómo se enlazan entre sí.
+description: Las fichas de un caso de uso en rup-flow Pro, cuatro o un solo fichero, y cómo se enlazan entre sí.
 edition: pro
 since: "1.0"
 ---
@@ -17,6 +17,9 @@ requisito hasta el test.
 | Análisis | `02-analysis/use-cases/<name>` | Clases participantes, cada una con una responsabilidad, y colaboración |
 | Diseño | `03-design/use-cases/<name>` | Los elementos que lo realizan, secuencia, camino de fallo |
 | Implementación | `04-implementation/use-cases/<name>` | Ubicaciones en el código, tabla de tests |
+
+Desde Pro 2.0 esta es la disposición de los [perfiles](profiles.md) `complete` y `large`; con
+`essential`, un caso de uso es [un solo fichero](single-file.md).
 
 `RUP new use-case <name>` crea las cuatro, asigna el siguiente identificador, añade la fila
 a la tabla de trazabilidad y actualiza el índice.

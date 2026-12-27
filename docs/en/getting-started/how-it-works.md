@@ -17,7 +17,8 @@ description: The parts of rup-flow and what each one is responsible for.
 `SKILL.md` holds the operating rules and tells the agent which reference to read
 for each request. The references (`methodology`, `domain-model`, `use-cases`,
 `diagram-conventions`, `structure`) are loaded on demand so the agent spends its
-attention on your project, not on boilerplate.
+attention on your project, not on boilerplate. Those are the references of the free edition;
+Pro has its own set, ordered by task.
 
 The skill is written once in the open
 [Agent Skills](https://agentskills.io/specification) format. Agents that do not read

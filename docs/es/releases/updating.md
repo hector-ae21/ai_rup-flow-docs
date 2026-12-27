@@ -21,6 +21,13 @@ carpeta, así que actualizarla nunca reescribe tus documentos.
 
 En Claude en la web, sube el ZIP nuevo en **Customize → Skills**.
 
+!!! warning "Pasar a Pro 2.0"
+
+    <span class="rup-pro-tag">Pro</span> Un proyecto documentado con 1.x sigue funcionando. Algunas referencias de
+    la skill cambian de nombre, así que vuelve a copiar los subagentes y actualiza las
+    instrucciones propias que las nombren. Para llevar el proyecto a 2.0, consulta
+    [Pasar de 1.x a 2.0](../pro/migration.md).
+
 !!! warning "`check --strict` puede fallar después de actualizar"
 
     <span class="rup-pro-tag">Pro</span> Pro 1.6 añade advertencias sobre flujos alternativos, campos de

@@ -8,7 +8,7 @@ since: "1.1"
 # Modular design and secure coding
 
 Pro applies two references to every run of [RUP to code](rup-to-code.md), whatever the
-stack: `modular-design.md` and `secure-coding.md`. Each [stack pack](packs.md) says how
+stack: `docs-to-code.md`, which holds the modular design rules, and `secure-coding.md`. Each [stack pack](packs.md) says how
 its framework meets them, in its `Modules` and `Security` sections. They are not options:
 generated code that breaks them is a defect for the
 [security reviewer](subagents.md).
