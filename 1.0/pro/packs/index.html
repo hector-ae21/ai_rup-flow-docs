@@ -3414,7 +3414,12 @@ base win over both, and the difference is recorded as a decision.</p>
 </tr>
 </tbody>
 </table>
-<p>The former <code>nestjs-prisma</code> pack is kept as an alias of <code>nestjs</code> plus <code>prisma</code>.</p>
+<p>The former <code>nestjs-prisma</code> pack was removed in Pro 1.3: set the framework to <code>nestjs</code> and the
+persistence to <code>prisma</code>.</p>
+<p>Since Pro 1.3 the templates of each pack and guide ship together in one <code>TEMPLATES.md</code>, and
+the agent reads only the one it needs with <a href="../../reference/cli/#template"><code>template</code></a>.
+<code>fastify</code> takes the templates it shares with <code>express</code> from the Express pack, and <code>django</code>
+does the same with <code>fastapi</code>.</p>
 <h2 id="what-every-generated-use-case-has">What every generated use case has<a class="headerlink" href="#what-every-generated-use-case-has" title="Permanent link">&para;</a></h2>
 <p>Whatever the stack, the packs generate the same shape, so a reviewer finds the same things
 in every language:</p>

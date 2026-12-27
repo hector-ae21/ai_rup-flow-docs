@@ -3203,10 +3203,11 @@
 <p>There is one CLI. Which edition you run depends on one file.</p>
 <h2 id="assembly">Assembly<a class="headerlink" href="#assembly" title="Permanent link">&para;</a></h2>
 <div aria-label="Scrollable UML diagram of how the Pro package is assembled from the free skill and the Pro overlay" class="site-diagram" role="region" tabindex="0">
-<p><img alt="The main branch holds the free skill, the CLI and the catalogue and becomes the free package; the pro branch adds an overlay with the extension, templates, references, packs, libraries and subagents, which is laid over a copy of the free skill to make the Pro package" src="../../assets/diagrams/light/editions-overlay.svg#only-light" />
-<img alt="The main branch holds the free skill, the CLI and the catalogue and becomes the free package; the pro branch adds an overlay with the extension, templates, references, packs, libraries and subagents, which is laid over a copy of the free skill to make the Pro package" src="../../assets/diagrams/dark/editions-overlay.svg#only-dark" /></p>
+<p><img alt="The free repository holds the free skill, the CLI and the catalogue and becomes the free package; the Pro repository adds an overlay with the extension, templates, references, packs, libraries and subagents, which is laid over a copy of the free skill to make the Pro package" src="../../assets/diagrams/light/editions-overlay.svg#only-light" />
+<img alt="The free repository holds the free skill, the CLI and the catalogue and becomes the free package; the Pro repository adds an overlay with the extension, templates, references, packs, libraries and subagents, which is laid over a copy of the free skill to make the Pro package" src="../../assets/diagrams/dark/editions-overlay.svg#only-dark" /></p>
 </div>
-<p>The free package is the free skill, zipped. The Pro package is a copy of the free skill with
+<p>The free skill lives in the public repository, and the Pro repository mounts it as a submodule.
+The free package is the free skill, zipped. The Pro package is a copy of the free skill with
 the Pro overlay laid over it and the folder renamed <code>rup-flow-pro</code>. Files in the overlay
 replace files of the same path, which is how Pro swaps a short template for its full
 version without a second code path. The build also records the Pro version and the free

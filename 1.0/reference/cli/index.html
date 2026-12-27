@@ -1264,6 +1264,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        template Pro
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#instructions" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3286,6 +3297,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        template Pro
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#instructions" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3441,6 +3463,11 @@ code <code>1</code>.</p>
 <td><code>scan</code></td>
 <td><span class="rup-pro-tag">Pro</span></td>
 <td>Inventory of the code base, the input of code to RUP.</td>
+</tr>
+<tr>
+<td><code>template &lt;path&gt;</code></td>
+<td><span class="rup-pro-tag">Pro</span></td>
+<td>Print or write one template, or list them. Since Pro 1.3.</td>
 </tr>
 </tbody>
 </table>
@@ -3610,17 +3637,48 @@ in <a href="../../pro/explorer/">The interactive explorer</a>.</p>
 extensions, manifests and the candidate entities, entry points, services,
 persistence, tests and contracts of the code. <code>--limit &lt;n&gt;</code> caps each sample (60 by
 default). The agent reads it to start <a href="../../pro/code-to-rup/">code to RUP</a>.</p>
+<h2 id="template"><code>template</code> <span class="rup-pro-tag">Pro</span><a class="headerlink" href="#template" title="Permanent link">&para;</a></h2>
+<p>Since Pro 1.3.</p>
+<div class="highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="go">RUP template packs/nestjs/module.ts</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="go">RUP template domains/booking/domain-model.puml --out docs/rup/00-domain-model/domain-model.puml</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="go">RUP template --list orms/prisma</span>
+</span></code></pre></div>
+<p>The templates of each <a href="../../pro/packs/">stack pack or ORM guide</a>,
+<a href="../../pro/domain-libraries/">domain library</a> and skeleton folder ship together in one
+<code>TEMPLATES.md</code>. This command returns exactly one of them.</p>
+<table>
+<thead>
+<tr>
+<th>Argument or flag</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>&lt;path&gt;</code></td>
+<td>Print that template to the output, byte for byte.</td>
+</tr>
+<tr>
+<td><code>--out &lt;file&gt;</code></td>
+<td>Write it to a file, relative to the root, instead. An existing file is never overwritten: the command stops with code <code>1</code>.</td>
+</tr>
+<tr>
+<td><code>--list [prefix]</code></td>
+<td>List the paths, all of them or those that start with the prefix.</td>
+</tr>
+</tbody>
+</table>
 <h2 id="instructions"><code>instructions</code><a class="headerlink" href="#instructions" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="go">RUP instructions --target agents,claude,gemini</span>
+<div class="highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="go">RUP instructions --target agents,claude,gemini</span>
 </span></code></pre></div>
 <p>Without <code>--target</code> it lists the targets. <code>--skill-path &lt;dir&gt;</code> sets where the block
 says the skill lives. All targets are in <a href="../../getting-started/compatible-agents/">Compatible agents</a>.</p>
 <h2 id="version-and-editions"><code>version</code> and <code>editions</code><a class="headerlink" href="#version-and-editions" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="go">RUP version</span>
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="go">RUP editions --json</span>
+<div class="highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="go">RUP version</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="go">RUP editions --json</span>
 </span></code></pre></div>
-<p><code>version</code> prints <code>rup-flow free 1.0.1</code>, or for Pro <code>rup-flow Pro 1.2.0 (built on
-rup-flow free 1.0.1)</code>. With <code>--json</code> it prints the edition and versions as JSON.
+<p><code>version</code> prints <code>rup-flow free 1.0.2</code>, or for Pro <code>rup-flow Pro 1.3.0 (built on
+rup-flow free 1.0.2)</code>. With <code>--json</code> it prints the edition and versions as JSON.
 <code>editions</code> prints the catalogue as a checklist of what the installation includes.</p>
 <h2 id="server"><code>server</code><a class="headerlink" href="#server" title="Permanent link">&para;</a></h2>
 <p>Needs Docker with Compose. The port comes from <code>plantuml.url</code>.</p>

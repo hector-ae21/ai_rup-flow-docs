@@ -3203,10 +3203,11 @@
 <p>Hay una sola CLI. La edición que ejecutas depende de un fichero.</p>
 <h2 id="assembly">Ensamblaje<a class="headerlink" href="#assembly" title="Permanent link">&para;</a></h2>
 <div aria-label="Diagrama UML desplazable de cómo se ensambla el paquete Pro a partir de la skill gratuita y la capa Pro" class="site-diagram" role="region" tabindex="0">
-<p><img alt="La rama main contiene la skill gratuita, la CLI y el catálogo, y se convierte en el paquete gratuito; la rama pro añade una capa con la extensión, plantillas, referencias, paquetes, bibliotecas y subagentes, que se superpone a una copia de la skill gratuita para formar el paquete Pro" src="../../../assets/diagrams/light/editions-overlay.svg#only-light" />
-<img alt="La rama main contiene la skill gratuita, la CLI y el catálogo, y se convierte en el paquete gratuito; la rama pro añade una capa con la extensión, plantillas, referencias, paquetes, bibliotecas y subagentes, que se superpone a una copia de la skill gratuita para formar el paquete Pro" src="../../../assets/diagrams/dark/editions-overlay.svg#only-dark" /></p>
+<p><img alt="El repositorio gratuito contiene la skill gratuita, la CLI y el catálogo, y se convierte en el paquete gratuito; el repositorio Pro añade una capa con la extensión, plantillas, referencias, paquetes, bibliotecas y subagentes, que se superpone a una copia de la skill gratuita para formar el paquete Pro" src="../../../assets/diagrams/light/editions-overlay.svg#only-light" />
+<img alt="El repositorio gratuito contiene la skill gratuita, la CLI y el catálogo, y se convierte en el paquete gratuito; el repositorio Pro añade una capa con la extensión, plantillas, referencias, paquetes, bibliotecas y subagentes, que se superpone a una copia de la skill gratuita para formar el paquete Pro" src="../../../assets/diagrams/dark/editions-overlay.svg#only-dark" /></p>
 </div>
-<p>El paquete gratuito es la skill gratuita, comprimida en ZIP. El paquete Pro es una copia de
+<p>La skill gratuita está en el repositorio público, y el repositorio Pro la incorpora como submódulo.
+El paquete gratuito es la skill gratuita, comprimida en ZIP. El paquete Pro es una copia de
 la skill gratuita con la capa Pro superpuesta y la carpeta renombrada a <code>rup-flow-pro</code>. Los
 ficheros de la capa sustituyen a los que tienen la misma ruta, que es como Pro cambia una
 plantilla corta por su versión completa sin un segundo camino en el código. La construcción

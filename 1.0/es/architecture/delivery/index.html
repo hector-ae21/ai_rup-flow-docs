@@ -1783,10 +1783,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#one-repository-two-branches" class="md-nav__link">
+  <a href="#two-repositories" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Un repositorio, dos ramas
+        Dos repositorios
       
     </span>
   </a>
@@ -3099,10 +3099,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#one-repository-two-branches" class="md-nav__link">
+  <a href="#two-repositories" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Un repositorio, dos ramas
+        Dos repositorios
       
     </span>
   </a>
@@ -3178,17 +3178,18 @@
 
 
 <h1 id="entrega-y-ramas">Entrega y ramas<a class="headerlink" href="#entrega-y-ramas" title="Permanent link">&para;</a></h1>
-<h2 id="one-repository-two-branches">Un repositorio, dos ramas<a class="headerlink" href="#one-repository-two-branches" title="Permanent link">&para;</a></h2>
-<p>El código fuente vive en un único repositorio privado con dos ramas de larga duración. Lo que
-se publica son los paquetes construidos a partir de ellas; el código fuente, no.</p>
+<h2 id="two-repositories">Dos repositorios<a class="headerlink" href="#two-repositories" title="Permanent link">&para;</a></h2>
+<p>Cada edición tiene su propio repositorio. La skill gratuita es pública; rup-flow Pro es
+privado e incorpora el repositorio gratuito como submódulo. Lo que Pro publica es el paquete
+construido a partir de él, no el código fuente.</p>
 <div aria-label="Diagrama UML desplazable del modelo de ramas y versiones" class="site-diagram" role="region" tabindex="0">
-<p><img alt="La rama main contiene la edición gratuita y se fusiona en la rama pro; las etiquetas de Git de cada rama disparan workflows de publicación que construyen los paquetes versionados gratuito y Pro; el sitio público de documentación describe ambos" src="../../../assets/diagrams/light/branch-model.svg#only-light" />
-<img alt="La rama main contiene la edición gratuita y se fusiona en la rama pro; las etiquetas de Git de cada rama disparan workflows de publicación que construyen los paquetes versionados gratuito y Pro; el sitio público de documentación describe ambos" src="../../../assets/diagrams/dark/branch-model.svg#only-dark" /></p>
+<p><img alt="El repositorio público gratuito publica el paquete gratuito y el repositorio privado Pro lo incorpora como submódulo y publica el paquete Pro; el sitio público de documentación describe ambos" src="../../../assets/diagrams/light/branch-model.svg#only-light" />
+<img alt="El repositorio público gratuito publica el paquete gratuito y el repositorio privado Pro lo incorpora como submódulo y publica el paquete Pro; el sitio público de documentación describe ambos" src="../../../assets/diagrams/dark/branch-model.svg#only-dark" /></p>
 </div>
 <table>
 <thead>
 <tr>
-<th>Rama</th>
+<th>Repositorio</th>
 <th>Contiene</th>
 <th>Etiqueta de Git</th>
 <th>Paquete</th>
@@ -3196,23 +3197,23 @@ se publica son los paquetes construidos a partir de ellas; el código fuente, no
 </thead>
 <tbody>
 <tr>
-<td><code>main</code></td>
+<td><a href="https://github.com/hector-ae21/ai_rup-flow">ai_rup-flow</a>, público</td>
 <td>La edición gratuita</td>
 <td><code>vMAJOR.MINOR.PATCH</code></td>
 <td><code>rup-flow-free-&lt;version&gt;.zip</code></td>
 </tr>
 <tr>
-<td><code>pro</code></td>
-<td><code>main</code> más la carpeta <code>pro/</code>: capa, construcción, tests, licencia</td>
+<td>Pro, privado</td>
+<td>La capa, la construcción, los tests y la licencia de Pro, con la edición gratuita en <code>free/</code></td>
 <td><code>pro-vMAJOR.MINOR.PATCH</code></td>
 <td><code>rup-flow-pro-&lt;version&gt;.zip</code></td>
 </tr>
 </tbody>
 </table>
-<p><code>main</code> está completa y nunca contiene nada de Pro. Cuando un cambio llega a <code>main</code>, se fusiona
-en <code>pro</code>, así que la construcción de Pro siempre contiene una versión gratuita conocida, y el
-paquete Pro la indica. Ambas ramas solo admiten cambios mediante pull requests con
-<code>CI complete</code>.</p>
+<p>El repositorio gratuito está completo por sí solo y no contiene nada de Pro. El submódulo de
+Pro apunta a una etiqueta de publicación de la edición gratuita, así que la construcción de
+Pro siempre contiene una versión gratuita conocida, y el paquete Pro la indica. La rama
+<code>main</code> de cada repositorio solo admite cambios mediante pull requests con <code>CI complete</code>.</p>
 <h2 id="from-change-to-package">Del cambio al paquete<a class="headerlink" href="#from-change-to-package" title="Permanent link">&para;</a></h2>
 <div aria-label="Diagrama UML desplazable del proceso de publicación" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Una pull request ejecuta la CI; cuando la CI está completa, se fusiona; una etiqueta de Git con la versión incrementada y el registro de cambios escrito inicia el workflow de publicación, que comprueba, construye y empaqueta; la release de GitHub lleva el ZIP versionado, que se sube a la ficha del marketplace" src="../../../assets/diagrams/light/release-pipeline.svg#only-light" />
@@ -3244,8 +3245,11 @@ paquete Pro la indica. Ambas ramas solo admiten cambios mediante pull requests c
 </tr>
 </tbody>
 </table>
+<p>Validate, Test y Render se ejecutan en el repositorio gratuito, y Pro tests en el repositorio
+Pro.</p>
 <p>El workflow de publicación comprueba que la etiqueta de Git coincide con la versión de los
-ficheros, ejecuta los tests, construye el paquete y lo adjunta a la release de GitHub con la
+ficheros (en Pro, también que el submódulo esté en una etiqueta de publicación de la edición
+gratuita), ejecuta los tests, construye el paquete y lo adjunta a la release de GitHub con la
 sección del registro de cambios como notas. Una versión publicada nunca se sobrescribe.</p>
 <h2 id="version-identity">Identidad de la versión<a class="headerlink" href="#version-identity" title="Permanent link">&para;</a></h2>
 <p>Un paquete nombra su versión en tres sitios que deben coincidir: el nombre del fichero, los

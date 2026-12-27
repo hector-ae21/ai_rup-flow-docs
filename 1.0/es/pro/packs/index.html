@@ -3415,7 +3415,12 @@ decisión.</p>
 </tr>
 </tbody>
 </table>
-<p>El antiguo paquete <code>nestjs-prisma</code> se conserva como alias de <code>nestjs</code> más <code>prisma</code>.</p>
+<p>El antiguo paquete <code>nestjs-prisma</code> se eliminó en Pro 1.3: indica <code>nestjs</code> como framework y
+<code>prisma</code> como persistencia.</p>
+<p>Desde Pro 1.3 las plantillas de cada paquete y guía se distribuyen juntas en un
+<code>TEMPLATES.md</code>, y el agente lee solo la que necesita con
+<a href="../../reference/cli/#template"><code>template</code></a>. <code>fastify</code> toma del paquete de Express las
+plantillas que comparte con <code>express</code>, y <code>django</code> hace lo mismo con <code>fastapi</code>.</p>
 <h2 id="what-every-generated-use-case-has">Qué tiene cada caso de uso generado<a class="headerlink" href="#what-every-generated-use-case-has" title="Permanent link">&para;</a></h2>
 <p>Sea cual sea el stack, los paquetes generan la misma forma, así que quien revisa encuentra
 lo mismo en todos los lenguajes:</p>
