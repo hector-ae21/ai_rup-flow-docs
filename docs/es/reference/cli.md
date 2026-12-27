@@ -240,7 +240,7 @@ RUP version
 RUP editions --json
 ```
 
-`version` muestra `rup-flow free 1.3.0` o, en Pro, `rup-flow Pro 1.6.0 (built on
+`version` muestra `rup-flow free 1.3.0` o, en Pro, `rup-flow Pro 1.6.1 (built on
 rup-flow free 1.3.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
 `editions` muestra el catálogo como una lista de comprobación de lo que incluye la
 instalación.

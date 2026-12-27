@@ -30,6 +30,10 @@ Click an element to highlight what it is connected to and dim the rest. Choose h
 to go, direct relations or everything reachable, in the panel, which also lists the
 related elements and jumps to each one.
 
+The trace goes through association classes, and selecting a layer, a package or a composite
+state takes in what it contains. The states of statecharts can be selected too. Sequence
+diagrams and diagrams rendered with Mermaid have no trace.
+
 <div class="site-diagram site-diagram--fit" role="region" aria-label="The explorer tracing the relations of the Order entity" tabindex="0" markdown>
 
 ![The explorer tracing the direct relations of Order](../../assets/explorer/trace-light.png#only-light){ loading=lazy }

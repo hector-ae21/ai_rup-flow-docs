@@ -12,13 +12,14 @@ skill and states which one:
 
 ```console
 RUP version
-rup-flow Pro 1.6.0 (built on rup-flow free 1.3.0)
+rup-flow Pro 1.6.1 (built on rup-flow free 1.3.0)
 ```
 
 ## Compatibility
 
 | Pro | Contains free | Documentation line |
 | --- | --- | --- |
+| 1.6.1 | 1.3.0 | 1.3 |
 | 1.6.0 | 1.3.0 | 1.3 |
 | 1.5.0 | 1.2.0 | 1.2 |
 | 1.4.0 | 1.1.0 | 1.1 |
@@ -34,6 +35,13 @@ on the line of the free version it contains. Pages and rows marked
 after Pro 1.0.
 
 ## Pro changelog
+
+### 1.6.1
+
+Built on rup-flow free 1.3.0.
+
+- Fixed: in the [interactive explorer](explorer.md), clicking or tapping an element opens its trace again; only dragging moves the drawing.
+- The [trace](explorer.md#trace-relations) follows association classes, takes in what a layer, a package or a composite state contains, and reaches the states of statecharts, which could not be selected.
 
 ### 1.6.0
 
