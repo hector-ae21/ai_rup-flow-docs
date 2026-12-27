@@ -42,7 +42,7 @@ The extension is a module that the CLI calls at defined points:
 | Rendering | Default PlantUML look | Palettes, Mermaid, PNG previews |
 | Use-case index | A table | A table and the use-case diagrams |
 | Commands | The free commands | Plus `themes`, `explore`, `scan`, `template`, `context` and `coverage`, listed in the usage text |
-| Checks | Structure, links and diagrams | Plus the checks the extension registers |
+| Checks | Structure, links and diagrams | Plus the checks the extension registers. A check can add errors, warnings and advice; advice is printed and never fails, not even with `--strict` |
 | `init` | The free files | Plus the files the extension adds |
 | Template variables | The free variables | Plus the variables the extension adds |
 | Configuration | A Mermaid language or a non-`svg` output is rejected | Accepted |

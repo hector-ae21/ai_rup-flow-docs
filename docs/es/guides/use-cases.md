@@ -26,6 +26,9 @@ objeto.
 | `--requirement` | Identificador del requisito, `RF-001` por defecto |
 | `--includes`, `--extends` | Nombres de casos de uso relacionados |
 
+`includes` es solo para el comportamiento que se ejecuta siempre. El comportamiento opcional
+o condicional es `extends`, declarado por la ficha que extiende.
+
 ## Mantén el índice al día { #keep-the-index-fresh }
 
 El `README.md` de requisitos contiene una tabla generada entre los marcadores

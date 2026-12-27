@@ -95,6 +95,10 @@ Override single colors on top of a preset, in the configuration or with a flag:
 | `secondary` | Groups and packages |
 | `accent` | Highlights |
 | `note` | Notes |
+| `success` | Main paths of a specification (`-[bold]->`) |
+| `failure` | Failure paths (`-[dashed]->`) |
+| `cancel` | Cancel paths (`-[dotted]->`) |
+| `layers` | The View, Control, Model and External systems boxes, in that order. Three or four colors; a list of three leaves the preset color for external systems |
 | `levels` | Exactly four colors, one per domain-model level |
 
 ```json
@@ -124,6 +128,9 @@ with a message.
   PlantUML (`:::level1` in Mermaid) and the renderer colors it from `levels`.
 - Stereotypes such as `<<boundary>>`, `<<control>>` and `<<entity>>` are content and
   stay.
+- The layer boxes are tagged `<<viewLayer>>`, `<<controlLayer>>`, `<<modelLayer>>` and
+  `<<externalLayer>>`. Those stereotypes and the line styles of a specification are what
+  the renderer colors, so keep them.
 - Wireframes are PlantUML salt layouts and are not themed.
 
 ## Related

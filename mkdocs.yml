@@ -112,6 +112,7 @@ plugins:
             "Sync and audit": "Sincronización y auditoría"
             "Look and navigation": "Aspecto y navegación"
             "Themes": "Temas"
+            "Drawing review": "Revisión del dibujo"
             "Mermaid and PNG previews": "Mermaid y vistas PNG"
             "The interactive explorer": "El explorador interactivo"
             "Extras": "Extras"
@@ -257,6 +258,7 @@ nav:
           - Sync and audit: pro/sync-and-audit.md
       - Look and navigation:
           - Themes: pro/themes.md
+          - Drawing review: pro/drawing-review.md
           - Mermaid and PNG previews: pro/mermaid.md
           - The interactive explorer: pro/explorer.md
       - Extras:

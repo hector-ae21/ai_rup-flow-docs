@@ -1,13 +1,13 @@
 ---
 title: Versiones
 description: Elige la documentación de rup-flow que corresponde, entiende cómo se relacionan las versiones Free y Pro y localiza las publicaciones inmutables.
-application_line: "1.1"
-validated_application_version: "1.1.0"
+application_line: "1.2"
+validated_application_version: "1.2.0"
 ---
 
 # Versiones
 
-Este sitio documenta la línea de versiones `1.1` de rup-flow: la edición gratuita `1.1.x`
+Este sitio documenta la línea de versiones `1.2` de rup-flow: la edición gratuita `1.2.x`
 y las versiones de rup-flow Pro construidas sobre ella. El selector de versión usa
 `MAJOR.MINOR`; los parches exactos aparecen en los registros de cambios. Etiquetas de Git
 y releases de GitHub independientes e inmutables identifican cada publicación aprobada de
@@ -52,7 +52,7 @@ Pasa a una versión nueva sin perder tu documentación.
 
 | Edición | Línea de versiones | Etiqueta de Git | Paquete |
 | --- | --- | --- | --- |
-| Free | `1.1.x` | `vMAJOR.MINOR.PATCH` | `rup-flow-free-<version>.zip` |
+| Free | `1.2.x` | `vMAJOR.MINOR.PATCH` | `rup-flow-free-<version>.zip` |
 | Pro | `1.x`, construida sobre una versión Free determinada | `pro-vMAJOR.MINOR.PATCH` | `rup-flow-pro-<version>.zip` |
 
 Este sitio sigue la línea de la edición gratuita. Cada versión de Pro indica la versión

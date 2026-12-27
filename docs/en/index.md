@@ -9,7 +9,7 @@ hide:
 
 <div class="site-hero__copy" markdown>
 
-<p class="site-eyebrow">RUP documentation skill · rup-flow 1.1</p>
+<p class="site-eyebrow">RUP documentation skill · rup-flow 1.2</p>
 
 # Document your system and build it <span>from the same models</span>
 
@@ -189,14 +189,12 @@ was looked at. Anything outside your edition is named, not improvised.
 <div class="rup-gallery" markdown>
 
 <figure markdown>
-![Simplified domain model (light)](../assets/gallery/light/domain-model-simple.svg#only-light){ loading=lazy }
-![Simplified domain model (dark)](../assets/gallery/dark/domain-model-simple.svg#only-dark){ loading=lazy }
+![Simplified domain model](../assets/gallery/free/domain-model-simple.svg){ loading=lazy }
 <figcaption><a href="diagrams/domain-model-simple/">Simplified domain model</a> <span class="rup-free-tag">Free</span></figcaption>
 </figure>
 
 <figure markdown>
-![Analysis classes (light)](../assets/gallery/light/analysis-classes.svg#only-light){ loading=lazy }
-![Analysis classes (dark)](../assets/gallery/dark/analysis-classes.svg#only-dark){ loading=lazy }
+![Analysis classes](../assets/gallery/free/analysis-classes.svg){ loading=lazy }
 <figcaption><a href="diagrams/analysis-classes/">Analysis classes</a> <span class="rup-free-tag">Free</span></figcaption>
 </figure>
 
@@ -248,7 +246,7 @@ Structure, behaviour, editions, trust and delivery, with diagrams.
 
 ### Releases
 
-Free `1.1` and Pro `1.4`: what changed and how versions map.
+Free `1.2` and Pro `1.5`: what changed and how versions map.
 
 [Open the releases](releases/index.md)
 
@@ -258,8 +256,8 @@ Free `1.1` and Pro `1.4`: what changed and how versions map.
 
 <div class="site-callout" markdown>
 
-**Current documentation:** this site describes rup-flow `1.1` (free) and rup-flow
-Pro `1.4.0`. Use the version selector when you operate another release line so
+**Current documentation:** this site describes rup-flow `1.2` (free) and rup-flow
+Pro `1.5.0`. Use the version selector when you operate another release line so
 commands and configuration match the skill you installed.
 [How versions map](releases/versioning.md)
 

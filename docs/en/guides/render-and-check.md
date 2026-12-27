@@ -61,6 +61,7 @@ node scripts/rup.mjs check --root .
 | `should be named ...View`, `no control named ...Controller` <span class="rup-pro-tag">Pro</span> | A collaboration does not follow the [naming scheme](../pro/naming.md) | Rename in a separate step |
 | `does not exist` <span class="rup-pro-tag">Pro</span> | A reference to a use case, rule or requirement leads nowhere; an error | Define it or correct the reference |
 | `the use-case index comes from an earlier version` <span class="rup-pro-tag">Pro</span> | The index was written by an earlier Pro | Run `index` |
+| `advice` <span class="rup-pro-tag">Pro</span> | A rendered diagram is hard to read; it never fails the check | See [Drawing review](../pro/drawing-review.md) |
 
 `check --strict` turns warnings into a failing exit code, which suits CI.
 

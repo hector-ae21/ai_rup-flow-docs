@@ -30,6 +30,7 @@ The free edition is a working sample of the workflow: it gives you the first dis
 | Data model | — | Included | [Read](diagrams-design.md) |
 | Components and interfaces | — | Included | [Read](diagrams-design.md) |
 | Deployment | — | Included | [Read](diagrams-design.md) |
+| Drawing review of the rendered diagrams | — | Included | [Read](drawing-review.md) |
 
 </div>
 

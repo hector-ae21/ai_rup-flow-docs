@@ -42,7 +42,7 @@ La extensión es un módulo al que la CLI llama en puntos definidos:
 | Renderizado | Aspecto por defecto de PlantUML | Paletas, Mermaid, vistas PNG |
 | Índice de casos de uso | Una tabla | Una tabla y los diagramas de casos de uso |
 | Comandos | Los comandos gratuitos | Además, `themes`, `explore`, `scan`, `template`, `context` y `coverage`, incluidos en el texto de uso |
-| Comprobaciones | Estructura, enlaces y diagramas | Además, las que registra la extensión |
+| Comprobaciones | Estructura, enlaces y diagramas | Además, las que registra la extensión. Una comprobación puede añadir errores, avisos y consejos; los consejos se imprimen y nunca hacen fallar, ni siquiera con `--strict` |
 | `init` | Los ficheros gratuitos | Además, los que añade la extensión |
 | Variables de plantilla | Las variables gratuitas | Además, las que añade la extensión |
 | Configuración | Se rechaza un lenguaje Mermaid o una salida distinta de `svg` | Se aceptan |

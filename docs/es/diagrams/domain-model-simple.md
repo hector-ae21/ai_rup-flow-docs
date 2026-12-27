@@ -10,8 +10,7 @@ atributos y los niveles de importancia; el detalle está en el diccionario de en
 
 <div class="site-diagram" role="region" aria-label="Diagrama de clases UML desplazable del modelo de dominio simplificado" tabindex="0" markdown>
 
-![Modelo de dominio simplificado de una tienda online con Order, OrderLine, Customer, Product y Address](../../assets/gallery/light/domain-model-simple.svg#only-light)
-![Modelo de dominio simplificado de una tienda online con Order, OrderLine, Customer, Product y Address](../../assets/gallery/dark/domain-model-simple.svg#only-dark)
+![Modelo de dominio simplificado de una tienda online con Order, OrderLine, Customer, Product y Address](../../assets/gallery/free/domain-model-simple.svg)
 
 </div>
 
@@ -31,10 +30,10 @@ class OrderLine
 class Product
 class Address
 
-Order *-- OrderLine
-Customer -- Order
-OrderLine --> Product
-Order --> Address
+Customer "1" -down- "0..*" Order
+Order "1" *-down- "1..*" OrderLine
+OrderLine "0..*" -down-> "1" Product
+Order "0..*" -down-> "1" Address
 
 @enduml
 ```
@@ -42,6 +41,7 @@ Order --> Address
 ## Cómo dibujarlo { #how-to-draw-it }
 
 - Fichero `00-domain-model/domain-model-simple.puml`.
+- Multiplicidades en los dos extremos de cada relación y `top to bottom direction`.
 - Solo entidades y relaciones. Elige cada relación por su significado: composición solo
   cuando la parte no puede existir sin el todo.
 - Limítalo a doce entidades o menos; divídelo antes que apretarlo.
@@ -54,6 +54,6 @@ clave, fuente) y las reglas de negocio (`RN-xxx`).
 
 !!! pro "En Pro"
 
-    Pro dibuja el mismo modelo ordenado por importancia, con atributos y
-    multiplicidades, y añade el ciclo de vida de las entidades cuyo estado cambia el
+    Pro dibuja el mismo modelo ordenado por importancia, con
+    atributos, y añade el ciclo de vida de las entidades cuyo estado cambia el
     comportamiento. Consulta el [catálogo](index.md).

@@ -12,8 +12,7 @@ corrected.
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML statechart of the createOrder() use case" tabindex="0" markdown>
 
-![Statechart of the createOrder() use case: Basket, Checkout, Validating and Placed](../../assets/gallery/light/specification.svg#only-light)
-![Statechart of the createOrder() use case: Basket, Checkout, Validating and Placed](../../assets/gallery/dark/specification.svg#only-dark)
+![Statechart of the createOrder() use case: CustomerTurn, OrderSummary, a decision and OrderPlaced, with the main path and two error paths back to the start](../../assets/gallery/free/specification.svg)
 
 </div>
 
@@ -24,23 +23,29 @@ corrected.
 !theme plain
 skinparam linetype polyline
 hide empty description
+top to bottom direction
 
 state "createOrder" as createOrder {
-  state " " as Basket
-  state " " as Checkout
-  state " " as Validating
-  state " " as Placed
+  state "CustomerTurn" as CustomerTurn
+  state "OrderSummary" as OrderSummary
+  state check <<choice>>
+  state "OrderPlaced" as OrderPlaced
 
-  [*] --> Basket
-  Basket --> Checkout : Customer checks out
-  Checkout --> Validating : Customer confirms
-  Validating --> Checkout : System reports a problem
-  Validating --> Placed : System creates the order
-  Placed --> [*]
+  [*] -down[bold]-> CustomerTurn
+  CustomerTurn -[bold]-> OrderSummary : check out
+  OrderSummary -[bold]-> check : confirm address
+  check -[bold]-> OrderPlaced : [lines and address valid]
+  check -up[dashed]-> CustomerTurn : error: [stock exceeded]
+  check -up[dashed]-> CustomerTurn : error: [address incomplete]
+  OrderPlaced -[bold]-> [*]
 
-  note on link
-    Actor: asks to check out
-    System: shows lines, totals and the address form
+  note right of OrderSummary
+    System: shows lines, totals
+    and the address form
+  end note
+  note right of OrderPlaced
+    System: creates the order,
+    reserves stock, shows its number
   end note
 }
 
@@ -49,10 +54,10 @@ state "createOrder" as createOrder {
 
 ## Conventions
 
-- A composite state named after the use case; inner states have no visible label.
-- Transitions are the events of the conversation.
-- Notes on transitions narrate what the actor does and what the system answers.
-- Error and cancel paths are explicit transitions.
+- A composite state named after the use case; inner states say whose turn it is or what is shown.
+- Transitions are the events of the conversation, with a `<<choice>>` for each decision and the condition on every branch.
+- The line style and the label mark the path: `-[bold]->` main, `-[dashed]->` failure (label `error: ...`), `-[dotted]->` cancel (label `cancel`).
+- Conditions and system answers go in notes of one or two lines.
 - `skinparam linetype polyline`.
 
 ## Checklist

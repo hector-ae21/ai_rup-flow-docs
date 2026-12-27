@@ -1,31 +1,28 @@
 ---
 title: Diagram catalogue
-description: The fifteen diagrams rup-flow draws, three free and twelve in Pro, each in a light and a dark look.
+description: The fifteen diagrams rup-flow draws, three free and twelve in Pro, with Pro images in a light and a dark look.
 ---
 
 # Diagram catalogue
 
-rup-flow draws fifteen kinds of diagram from one example project, an online shop. Three are free and cover the first disciplines; the other twelve are part of rup-flow Pro. Every image follows the theme of this page. The catalogue is the one the CLI prints with `RUP editions`.
+rup-flow draws fifteen kinds of diagram from one example project, an online shop. Three are free and cover the first disciplines; the other twelve are part of rup-flow Pro. The free images are what the free edition draws, in the default PlantUML look; the Pro images follow the theme of this page. The catalogue is the one the CLI prints with `RUP editions`.
 
 ## Free
 
 <div class="rup-gallery" markdown>
 
 <figure markdown>
-![Simplified domain model (light)](../../assets/gallery/light/domain-model-simple.svg#only-light){ loading=lazy }
-![Simplified domain model (dark)](../../assets/gallery/dark/domain-model-simple.svg#only-dark){ loading=lazy }
+![Simplified domain model](../../assets/gallery/free/domain-model-simple.svg){ loading=lazy }
 <figcaption><a href="domain-model-simple/">Simplified domain model</a> <span class="rup-free-tag">Free</span></figcaption>
 </figure>
 
 <figure markdown>
-![Use-case specification (light)](../../assets/gallery/light/specification.svg#only-light){ loading=lazy }
-![Use-case specification (dark)](../../assets/gallery/dark/specification.svg#only-dark){ loading=lazy }
+![Use-case specification](../../assets/gallery/free/specification.svg){ loading=lazy }
 <figcaption><a href="specification/">Use-case specification</a> <span class="rup-free-tag">Free</span></figcaption>
 </figure>
 
 <figure markdown>
-![Analysis classes (light)](../../assets/gallery/light/analysis-classes.svg#only-light){ loading=lazy }
-![Analysis classes (dark)](../../assets/gallery/dark/analysis-classes.svg#only-dark){ loading=lazy }
+![Analysis classes](../../assets/gallery/free/analysis-classes.svg){ loading=lazy }
 <figcaption><a href="analysis-classes/">Analysis classes</a> <span class="rup-free-tag">Free</span></figcaption>
 </figure>
 

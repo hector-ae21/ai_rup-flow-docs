@@ -12,13 +12,14 @@ skill and states which one:
 
 ```console
 RUP version
-rup-flow Pro 1.4.0 (built on rup-flow free 1.1.0)
+rup-flow Pro 1.5.0 (built on rup-flow free 1.2.0)
 ```
 
 ## Compatibility
 
 | Pro | Contains free | Documentation line |
 | --- | --- | --- |
+| 1.5.0 | 1.2.0 | 1.2 |
 | 1.4.0 | 1.1.0 | 1.1 |
 | 1.3.0 | 1.0.2 | 1.0 |
 | 1.2.0 | 1.0.1 | 1.0 |
@@ -32,6 +33,20 @@ on the line of the free version it contains. Pages and rows marked
 after Pro 1.0.
 
 ## Pro changelog
+
+### 1.5.0
+
+Built on rup-flow free 1.2.0.
+
+- [Drawing review](drawing-review.md): `check` measures each rendered SVG and prints advice with a suggestion. Advice never fails a check, not even with `--strict`.
+- [Theme colors](themes.md) `success`, `failure`, `cancel` and `layers`. A specification marks its paths with the line style and the theme colors them.
+- Views: a general diagram plus one per package, actor or part, with a "Not drawn: ..." note; the generated per-actor use-case diagrams carry it.
+- Specification templates use `<<choice>>` decisions, marked paths and short notes; sequences use `alt`, `opt` and `loop`.
+- Analysis templates draw boundary, control and entity symbols in one colored box per layer, inside the package of the use case, with external systems in their own box. Mermaid uses flowcharts with one subgraph per layer, without the symbols.
+- Domain templates give multiplicities on every relation and show an association class; the simplified models of the domain libraries have multiplicities too.
+- Templates state their direction.
+- The shop example is redrawn.
+- Fixed: in dark themes some nodes, symbols, clouds, sequence dividers and odd rows of a Mermaid data model were white or black on the wrong background. Composite states have their own background, and multiplicities are no longer drawn over the titles of the level packages.
 
 ### 1.4.0
 

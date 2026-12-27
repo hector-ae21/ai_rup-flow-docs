@@ -43,6 +43,14 @@ dibujar el diagrama, así que las fuentes se mantienen limpias.
 7. Evita relaciones desde un nodo central hacia todo; introduce un paquete.
 8. Si las líneas siguen cruzándose mal tras dos ajustes, divide el diagrama.
 
+## Por diagrama { #per-diagram }
+
+| Diagrama | Cómo se escribe |
+| --- | --- |
+| Modelo de dominio simplificado | Entidades y relaciones, multiplicidades en todas las relaciones, composición solo cuando la parte no puede existir sin el todo |
+| Especificación de caso de uso | Un estado compuesto con el nombre del caso de uso, un `<<choice>>` por decisión, caminos marcados con el estilo de línea y la etiqueta, notas cortas |
+| Clases de análisis | Estereotipos `<<boundary>>`, `<<control>>` y `<<entity>>`, flechas hacia abajo |
+
 ## Sandbox
 
 El servidor PlantUML se ejecuta con el perfil `SANDBOX`. Los diagramas no deben usar

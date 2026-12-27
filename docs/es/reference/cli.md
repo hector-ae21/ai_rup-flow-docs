@@ -119,6 +119,10 @@ lo provocan los errores. Lo que informa se enumera en
 <span class="rup-pro-tag">Pro</span> Un tipo de hallazgo con más de diez casos se imprime una vez, con su número y
 algunos ejemplos; `--all` los enumera todos. Desde Pro 1.4.
 
+<span class="rup-pro-tag">Pro</span> También se revisan los diagramas dibujados, y lo que
+cuesta leer se imprime como `advice`, que nunca hace fallar el comando, ni siquiera con
+`--strict`. Consulta [Revisión del dibujo](../pro/drawing-review.md). Desde Pro 1.5.
+
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
 Escribe `explorer.html` en el directorio de la documentación: un solo fichero, sin
@@ -199,8 +203,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` muestra `rup-flow free 1.1.0` o, en Pro, `rup-flow Pro 1.4.0 (built on
-rup-flow free 1.1.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
+`version` muestra `rup-flow free 1.2.0` o, en Pro, `rup-flow Pro 1.5.0 (built on
+rup-flow free 1.2.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
 `editions` muestra el catálogo como una lista de comprobación de lo que incluye la
 instalación.
 
