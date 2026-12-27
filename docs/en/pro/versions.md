@@ -45,13 +45,13 @@ Built on rup-flow free 1.4.0. To bring a project of 1.x to it, see [Move from 1.
 
 | Change | What to do |
 | --- | --- |
-| `init` proposes a [profile](profiles.md) from the size of the project, and a small one gets the `essential` skeleton: one file per use case and no analysis, design or implementation folder. | Pass `--profile complete` for the four cards per use case, or change `profile` in `rup.config.json` before creating use cases. |
+| `init` proposes a [profile](profiles.md) from the size of the project, and a small one gets the `essential` skeleton: one file per use case and no analysis, design or implementation folder. | Pass `--profile complete` for the four cards per use case, or, on a project already set up, `migrate --profile <name> --write`; `init` refuses another profile than the configured one. |
 | Some references of the skill are merged and renamed: `methodology`, `domain-model` and `analysis-design` into `requirements-to-docs`; `code-to-rup` to `code-to-docs`; `rup-to-code` and `modular-design` into `docs-to-code`. | Update your own instructions that name them. Copy the subagents of `agents/` again. |
 | With a profile, `check` asks for its documents; with `--strict` their findings fail. | Fill them in, or cite an open question where the answer is not known. A project without a profile is checked as before. |
 
 #### Added
 
-- [Profiles](profiles.md) `essential`, `complete` and `large`: `profile` in the config, `init --profile`; `scan` says which one fits.
+- [Profiles](profiles.md) `essential`, `complete` and `large`: `profile` in the config, `init --profile`; `scan` says which one fits. A library gets `interface: api`, and a Mermaid project is not proposed `essential`, whose cards are PlantUML.
 - [Glossary, vision, risks, iteration plan and log of decisions](project-documents.md) and discarded ideas, each with its check; non-functional requirements need a figure and how it is measured.
 - [Single-file use cases](single-file.md), with their diagrams written inside and rendered next to the card.
 - [`migrate`](migration.md), with a dry run.

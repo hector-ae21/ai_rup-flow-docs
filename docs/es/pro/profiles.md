@@ -37,9 +37,14 @@ uso, los puntos de entrada del código y los ficheros de código bajo `codeRoot`
   es `complete`.
 - No se cuentan las pruebas, la documentación, los ejemplos, las dependencias ni las carpetas
   de compilación.
-- Las funciones exportadas de una [biblioteca](use-case-discovery.md#libraries) no cuentan aquí
-  como puntos de entrada. Para una biblioteca con muchas exportaciones y pocos ficheros se
-  propone `essential`; elige tú `complete` si es demasiado poco.
+- Las funciones y clases exportadas de una [biblioteca](use-case-discovery.md#libraries) se
+  nombran en el motivo pero no cuentan para el tamaño. Para una biblioteca con muchas
+  exportaciones y pocos ficheros se propone `essential`; elige tú `complete` si es demasiado
+  poco.
+- A un proyecto configurado con Mermaid no se le propone `essential`, porque los diagramas de
+  una ficha de un solo fichero son PlantUML; el motivo lo dice. Pedir `essential` funciona y
+  avisa.
+- Una biblioteca nueva recibe `interface: api`, porque no tiene pantallas.
 
 El informe dice por qué:
 
@@ -49,7 +54,8 @@ RUP init
 
 ```text
 == init ==
-profile: essential (0 use cases, 0 entry points and 3 source files found); change "profile" in rup.config.json to choose another
+profile: essential (0 use cases, 0 entry points, 3 exported functions and classes and 3 source files found); "migrate --profile <name>" changes it
+interface: api (a library has no screens)
 ```
 
 `RUP scan` da la misma propuesta en `proposedProfile`, sin escribir nada. Para elegirlo tú,
@@ -121,27 +127,31 @@ A un proyecto sin `profile`, creado antes de Pro 2.0, no se le pide nada de esto
 
 ## Cambiar de perfil { #change-the-profile }
 
-Edita `profile` en `rup.config.json`. A partir de entonces `check` pide lo de ese perfil y
-`new use-case` escribe su tipo de ficha.
-
-Para crecer desde `essential`:
+Usa `migrate`, no edites la clave: fija `profile` y adapta los ficheros. Sin `--write` solo
+lista lo que haría.
 
 ```console
+RUP migrate --profile complete
 RUP migrate --profile complete --write
-RUP init
 ```
 
-`migrate` fija la clave y añade los documentos que pide el perfil. Después, `init` escribe el
-esqueleto que falta de análisis, diseño e implementación, y no toca los ficheros que ya
-existen. Las fichas de un solo fichero se quedan como están: no se dividen en cuatro.
+**A un perfil mayor** (`complete` o `large`), un solo comando añade lo que falta:
 
-Pasar de `complete` a `essential` pone cada caso de uso en un fichero; consulta
-[Pasar de 1.x a 2.0](migration.md), que usa el mismo comando.
+- las carpetas de análisis, diseño e implementación, el resto de ficheros del esqueleto y los
+  documentos del perfil;
+- los tres `README.md` de la raíz, del modelo de dominio y de los requisitos, sustituidos por
+  los del perfil mayor cuando siguen siendo la plantilla. El que hayas cambiado se conserva y
+  aparece en `left for you` con lo que le falta.
 
-!!! note "`init --profile` en un proyecto que ya existe"
+Las fichas de un solo fichero se quedan como están: no se dividen en cuatro.
 
-    Cuando `rup.config.json` ya existe, `init --profile` escribe los ficheros de ese perfil pero
-    no cambia la clave. Cámbiala en el fichero o usa `migrate --write`.
+**A `essential`**, cada caso de uso pasa a un fichero, como en
+[Pasar de 1.x a 2.0](migration.md). Las carpetas de análisis, diseño e implementación del
+conjunto no se eliminan.
+
+`init --profile` no cambia el perfil. En un proyecto cuyo `rup.config.json` tiene otro perfil,
+o ninguno, no escribe nada, sale con el código `1` y remite a `migrate --profile`. Si todavía no
+hay carpeta de documentación, indica que fijes `profile` en el fichero y ejecutes `init`.
 
 ## Relacionado { #related }
 

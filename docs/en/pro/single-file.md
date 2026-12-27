@@ -26,7 +26,7 @@ each.
 A diagram is written in a fenced block named after it: `plantuml specification`, `wireframes`,
 `collaboration` or `sequence`. `render` draws each block as `<name>.svg` beside the card, and
 `check` reports a block that has no drawing. To change a diagram, edit the block and run
-`render`. These cards use PlantUML, also in a project set to Mermaid.
+`render`. These cards use PlantUML, so a project set to Mermaid is not proposed `essential`.
 
 The [explorer](explorer.md) lists these diagrams with the others, and the
 [alternative flows](flow-tracing.md) are followed through the sections of the card: write the
@@ -36,7 +36,7 @@ implementation columns to those sections.
 ## An example
 
 A small invented library that lends seed packets to the members of a club. It has no screens,
-so `interface` is `api` in `rup.config.json`. Then:
+so `init` sets `interface` to `api`. Then:
 
 ```console
 RUP new use-case lendPacket --title "Lend a packet" --actor Member --package Lending --goal "Take seeds home and be recorded as their borrower"

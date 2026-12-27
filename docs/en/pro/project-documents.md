@@ -77,7 +77,8 @@ The iterations that settle the highest architecture risks come first. `check` as
 - there is at least one iteration;
 - every use case is in some iteration, and the use cases and risks named exist;
 - every `high` architecture risk is in some iteration;
-- an iteration does not settle a higher architecture risk than the one right before it.
+- an iteration does not settle a higher architecture risk than an earlier one; iterations that
+  settle no architecture risk are left out of this comparison.
 
 ## Decision log
 

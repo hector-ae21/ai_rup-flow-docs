@@ -40,7 +40,7 @@ terminan con el código `1`.
 | `coverage` | <span class="rup-pro-tag">Pro</span> | Puntos de entrada cubiertos por un caso de uso, excluidos y sin cubrir. Desde Pro 1.4. |
 | `new use-cases --from <csv>` | <span class="rup-pro-tag">Pro</span> | Crea los casos de uso de una tabla. Desde Pro 1.6. |
 | `status` | <span class="rup-pro-tag">Pro</span> | Escribe el panel de estado: hasta dónde ha llegado cada caso de uso. Desde Pro 1.6. |
-| `migrate` | <span class="rup-pro-tag">Pro</span> | Lleva un proyecto de 1.x a 2.0; sin `--write`, solo simula. Desde Pro 2.0. |
+| `migrate` | <span class="rup-pro-tag">Pro</span> | Lleva un proyecto de 1.x a 2.0, o cambia su perfil; sin `--write`, solo simula. Desde Pro 2.0. |
 
 `new`, `index`, `render`, `check` y los comandos de Pro que trabajan sobre un proyecto se detienen si no
 hay `rup.config.json`: ejecuta antes `init` en la raíz del proyecto o indica `--root`.
@@ -87,7 +87,9 @@ disponibles en Pro.
 <span class="rup-pro-tag">Pro</span> Desde Pro 2.0 escribe el esqueleto de un [perfil](../pro/profiles.md): el de
 `--profile`, el de la configuración o, en un proyecto nuevo, el propuesto según su tamaño, con
 el motivo. Un proyecto creado sin perfil sigue sin él. Cuando `rup.config.json` ya existe,
-`--profile` escribe los ficheros de ese perfil pero no cambia la clave.
+`--profile` con un perfil distinto del suyo, o cuando no tiene ninguno, no escribe nada, sale
+con el código `1` y remite a `migrate --profile`. Una biblioteca nueva recibe
+`interface: api`.
 
 ## `new use-case`
 
@@ -174,9 +176,11 @@ RUP migrate
 RUP migrate --write
 ```
 
-Lista lo que cambiaría en un proyecto documentado con 1.x y, con `--write`, lo hace. Fija el
-perfil, añade los documentos que pide y, con `essential`, pone cada caso de uso en un fichero.
-Los identificadores no cambian. `--profile` elige el perfil. Consulta
+Lista lo que cambiaría en un proyecto documentado con 1.x, o al cambiar de perfil, y con
+`--write` lo hace. Fija el perfil y añade los documentos que pide; al pasar a un perfil mayor
+añade el esqueleto que falta, y con `essential` pone cada caso de uso en un fichero. Los
+identificadores no cambian. `--profile` elige el perfil. Consulta
+[Cambiar de perfil](../pro/profiles.md#change-the-profile) y
 [Pasar de 1.x a 2.0](../pro/migration.md).
 
 ## `explore` <span class="rup-pro-tag">Pro</span>

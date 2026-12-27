@@ -40,7 +40,7 @@ code `1`.
 | `coverage` | <span class="rup-pro-tag">Pro</span> | Entry points covered by a use case, excluded and uncovered. Since Pro 1.4. |
 | `new use-cases --from <csv>` | <span class="rup-pro-tag">Pro</span> | Create the use cases of a table. Since Pro 1.6. |
 | `status` | <span class="rup-pro-tag">Pro</span> | Write the status panel: how far each use case has come. Since Pro 1.6. |
-| `migrate` | <span class="rup-pro-tag">Pro</span> | Bring a project of 1.x to 2.0; a dry run without `--write`. Since Pro 2.0. |
+| `migrate` | <span class="rup-pro-tag">Pro</span> | Bring a project of 1.x to 2.0, or change its profile; a dry run without `--write`. Since Pro 2.0. |
 
 `new`, `index`, `render`, `check` and the Pro commands that work on a project stop when there is no
 `rup.config.json`: run `init` at the project root first, or pass `--root`.
@@ -87,7 +87,8 @@ available in Pro.
 <span class="rup-pro-tag">Pro</span> Since Pro 2.0 it writes the skeleton of a [profile](../pro/profiles.md): the one of
 `--profile`, of the configuration or, on a new project, the one proposed from its size, with the
 reason. A project set up without a profile keeps none. When `rup.config.json` already exists,
-`--profile` writes the files of that profile but does not change the key.
+`--profile` with another profile than its own, or when it has none, writes nothing, exits with
+code `1` and points to `migrate --profile`. A new library gets `interface: api`.
 
 ## `new use-case`
 
@@ -173,9 +174,11 @@ RUP migrate
 RUP migrate --write
 ```
 
-Lists what would change in a project documented with 1.x, and with `--write` does it. It
-sets the profile, adds the documents it asks for and, for `essential`, puts each use case in
-one file. Identifiers do not change. `--profile` chooses the profile. See
+Lists what would change in a project documented with 1.x, or on a change of profile, and with
+`--write` does it. It sets the profile and adds the documents it asks for; going to a larger
+profile it adds the missing skeleton, and for `essential` it puts each use case in one file.
+Identifiers do not change. `--profile` chooses the profile. See
+[Change the profile](../pro/profiles.md#change-the-profile) and
 [Move from 1.x to 2.0](../pro/migration.md).
 
 ## `explore` <span class="rup-pro-tag">Pro</span>

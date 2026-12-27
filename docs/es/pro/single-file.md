@@ -26,7 +26,8 @@ una.
 Cada diagrama se escribe en un bloque delimitado con su nombre: `plantuml specification`,
 `wireframes`, `collaboration` o `sequence`. `render` dibuja cada bloque como `<name>.svg` junto
 a la ficha, y `check` notifica un bloque sin dibujo. Para cambiar un diagrama, edita el bloque y
-ejecuta `render`. Estas fichas usan PlantUML, también en un proyecto configurado con Mermaid.
+ejecuta `render`. Estas fichas usan PlantUML, así que a un proyecto configurado con Mermaid no se le propone
+`essential`.
 
 El [explorador](explorer.md) lista estos diagramas con los demás, y los
 [flujos alternativos](flow-tracing.md) se siguen por las secciones de la ficha: escribe los
@@ -36,7 +37,7 @@ análisis, diseño e implementación con esas secciones.
 ## Un ejemplo { #an-example }
 
 Una pequeña biblioteca inventada que presta sobres de semillas a los socios de un club. No
-tiene pantallas, así que `interface` es `api` en `rup.config.json`. Después:
+tiene pantallas, así que `init` fija `interface` en `api`. Después:
 
 ```console
 RUP new use-case lendPacket --title "Lend a packet" --actor Member --package Lending --goal "Take seeds home and be recorded as their borrower"

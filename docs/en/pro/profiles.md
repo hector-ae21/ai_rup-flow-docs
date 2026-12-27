@@ -36,9 +36,12 @@ points of the code and the source files under `codeRoot`.
 - A project with no code and few cards gives no sign of being small, so the proposal is
   `complete`.
 - Tests, documentation, examples, dependencies and build folders are not counted.
-- The exported functions of a [library](use-case-discovery.md#libraries) do not count as entry
-  points here. A library with many exports and few files is proposed as `essential`; choose
-  `complete` yourself if that is too little.
+- The exported functions and classes of a [library](use-case-discovery.md#libraries) are named
+  in the reason but do not count toward the size. A library with many exports and few files is
+  proposed as `essential`; choose `complete` yourself if that is too little.
+- A project set to Mermaid is not proposed `essential`, because the diagrams of a single-file
+  card are PlantUML; the reason says so. Asking for `essential` works and warns.
+- A new library gets `interface: api`, since it has no screens.
 
 The report says why:
 
@@ -48,7 +51,8 @@ RUP init
 
 ```text
 == init ==
-profile: essential (0 use cases, 0 entry points and 3 source files found); change "profile" in rup.config.json to choose another
+profile: essential (0 use cases, 0 entry points, 3 exported functions and classes and 3 source files found); "migrate --profile <name>" changes it
+interface: api (a library has no screens)
 ```
 
 `RUP scan` gives the same proposal in `proposedProfile`, without writing anything. To choose
@@ -120,27 +124,31 @@ A project without a `profile`, set up before Pro 2.0, is not asked for any of th
 
 ## Change the profile
 
-Edit `profile` in `rup.config.json`. From then on `check` asks for that profile and
-`new use-case` writes its kind of card.
-
-To grow from `essential`:
+Use `migrate`, not an edit of the key: it sets `profile` and brings the files with it. Without
+`--write` it only lists what it would do.
 
 ```console
+RUP migrate --profile complete
 RUP migrate --profile complete --write
-RUP init
 ```
 
-`migrate` sets the key and adds the documents the profile asks for. `init` then writes the
-missing skeleton of analysis, design and implementation, and leaves existing files alone. The
-single-file cards stay as they are: they are not split into four.
+**To a larger profile** (`complete` or `large`), one command adds what is missing:
 
-Going from `complete` to `essential` puts each use case in one file; see
-[Move from 1.x to 2.0](migration.md), which uses the same command.
+- the analysis, design and implementation folders, the other skeleton files and the documents of
+  the profile;
+- the three `README.md` of the root, the domain model and the requirements, replaced by those of
+  the larger profile when they still are the template. One that you changed is kept, and listed
+  under `left for you` with what it is missing.
 
-!!! note "`init --profile` on an existing project"
+Single-file cards stay as they are: they are not split into four.
 
-    When `rup.config.json` already exists, `init --profile` writes the files of that profile but
-    does not change the key. Change the key in the file, or use `migrate --write`.
+**To `essential`**, each use case is put in one file, as in
+[Move from 1.x to 2.0](migration.md). The project-wide folders of analysis, design and
+implementation are not removed.
+
+`init --profile` does not change a profile. On a project whose `rup.config.json` has another
+profile, or none, it writes nothing, exits with code `1` and points to `migrate --profile`. If
+there is no documentation folder yet, it says to set `profile` in the file and run `init`.
 
 ## Related
 

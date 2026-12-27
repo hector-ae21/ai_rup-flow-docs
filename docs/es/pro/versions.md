@@ -45,13 +45,13 @@ Construida sobre rup-flow free 1.4.0. Para llevar a ella un proyecto de 1.x, con
 
 | Cambio | Qué hacer |
 | --- | --- |
-| `init` propone un [perfil](profiles.md) según el tamaño del proyecto, y uno pequeño recibe el esqueleto `essential`: un fichero por caso de uso y sin carpetas de análisis, diseño ni implementación. | Indica `--profile complete` para tener las cuatro fichas por caso de uso, o cambia `profile` en `rup.config.json` antes de crear casos de uso. |
+| `init` propone un [perfil](profiles.md) según el tamaño del proyecto, y uno pequeño recibe el esqueleto `essential`: un fichero por caso de uso y sin carpetas de análisis, diseño ni implementación. | Indica `--profile complete` para tener las cuatro fichas por caso de uso o, en un proyecto ya creado, `migrate --profile <name> --write`; `init` rechaza un perfil distinto del configurado. |
 | Algunas referencias de la skill se unen y cambian de nombre: `methodology`, `domain-model` y `analysis-design` pasan a `requirements-to-docs`; `code-to-rup` a `code-to-docs`; `rup-to-code` y `modular-design` a `docs-to-code`. | Actualiza tus propias instrucciones que las nombren. Vuelve a copiar los subagentes de `agents/`. |
 | Con un perfil, `check` pide sus documentos; con `--strict`, sus avisos hacen fallar el comando. | Rellénalos, o cita una pregunta abierta donde no se sepa la respuesta. Un proyecto sin perfil se comprueba como antes. |
 
 #### Añadido { #added }
 
-- [Perfiles](profiles.md) `essential`, `complete` y `large`: `profile` en la configuración, `init --profile`; `scan` dice cuál encaja.
+- [Perfiles](profiles.md) `essential`, `complete` y `large`: `profile` en la configuración, `init --profile`; `scan` dice cuál encaja. Una biblioteca recibe `interface: api`, y a un proyecto con Mermaid no se le propone `essential`, cuyas fichas son PlantUML.
 - [Glosario, visión, riesgos, plan de iteraciones y registro de decisiones](project-documents.md) e ideas descartadas, cada uno con su comprobación; los requisitos no funcionales necesitan una cifra y cómo se mide.
 - [Casos de uso en un solo fichero](single-file.md), con sus diagramas escritos dentro y dibujados junto a la ficha.
 - [`migrate`](migration.md), con simulación previa.

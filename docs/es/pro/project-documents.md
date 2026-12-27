@@ -79,7 +79,8 @@ que:
 - haya al menos una iteración;
 - todos los casos de uso estén en alguna, y existan los casos de uso y los riesgos nombrados;
 - todo riesgo de arquitectura `high` esté en alguna iteración;
-- una iteración no resuelva un riesgo de arquitectura más alto que la inmediatamente anterior.
+- una iteración no resuelva un riesgo de arquitectura más alto que una anterior; las que no
+  resuelven ninguno de arquitectura quedan fuera de la comparación.
 
 ## Registro de decisiones { #decision-log }
 

@@ -39,7 +39,7 @@ optional because the defaults below apply.
 | `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Language of the documents. File names, IDs, front-matter keys and PlantUML identifiers stay in English |
 | `codeRoot` | `.`; `init` writes `src` when it exists | <span class="rup-pro-tag">Pro</span> | Where the code lives; read by `scan` and by code generation |
 | `includeTooling` | `false` | <span class="rup-pro-tag">Pro</span> | Also scan the `tools/`, `scripts/` and benchmark folders for entry points. Since Pro 1.4 |
-| `profile` | none; `init` sets it on a new project | <span class="rup-pro-tag">Pro</span> | `essential`, `complete` or `large`: what is written and what `check` asks for. See [Profiles](../pro/profiles.md). Since Pro 2.0 |
+| `profile` | none; `init` sets it on a new project | <span class="rup-pro-tag">Pro</span> | `essential`, `complete` or `large`: what is written and what `check` asks for. Change it with `migrate --profile`, which also adapts the files. See [Profiles](../pro/profiles.md). Since Pro 2.0 |
 | `interface` | `screens` | <span class="rup-pro-tag">Pro</span> | How the system is reached: `screens`, `api`, `commands`, comma separated. A card overrides it. Since Pro 1.6 |
 | `language.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Technical words that belong to the domain, so `check` does not advise on them. Since Pro 1.6 |
 | `privacy.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Values that `check` accepts in the documentation. Since Pro 1.6 |
