@@ -102,6 +102,7 @@ Since Pro 2.0 the tree above is that of the `complete` and `large`
 │   ├── requirements.md
 │   └── use-cases/<name>/README.md     one file per use case
 └── 05-quality/
+    ├── code-inventory.json            from `scan --write`
     ├── traceability.csv
     └── open-questions.md
 ```

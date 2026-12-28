@@ -2,7 +2,7 @@
 title: Versiones
 description: Elige la documentación de rup-flow que corresponde, entiende cómo se relacionan las versiones Free y Pro y localiza las publicaciones inmutables.
 application_line: "1.4"
-validated_application_version: "1.4.0"
+validated_application_version: "1.4.1"
 ---
 
 # Versiones

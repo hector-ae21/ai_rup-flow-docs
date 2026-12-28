@@ -29,7 +29,8 @@ Pro dibuja la especificación con los caminos coloreados por el tema: `-[bold]->
 
 - Los actores quedan fuera del límite del sistema; los paquetes agrupan dentro de él los casos de uso relacionados.
 - Las relaciones `include` y `extend` salen del front matter de las fichas. `include` es solo para el comportamiento que se ejecuta siempre; el comportamiento opcional o condicional es `extend`, declarado por la ficha que extiende.
-- Un actor solo se enlaza con los casos de uso que ningún otro caso de uso de ese actor incluye.
+- Un actor no se une a un caso de uso al que llega a través de otro de los suyos: uno que otro
+  incluye, o uno que extiende a otro. Todo actor conserva al menos un enlace. Desde Pro 2.0.1.
 - `RUP index` lo vuelve a generar a partir de las fichas: no lo edites nunca a mano.
 
 ## Conjuntos grandes { #large-sets }

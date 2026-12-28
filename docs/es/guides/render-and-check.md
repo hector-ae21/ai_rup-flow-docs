@@ -17,6 +17,8 @@ node scripts/rup.mjs health --root .
 `health` renderiza un diagrama de prueba y muestra `OK` cuando el servidor se puede usar. Detén
 el servidor con `server down`.
 
+Desde 1.4.1, `server health` hace lo mismo que `health`.
+
 El contenedor publica su puerto solo en `127.0.0.1` y se ejecuta con el perfil de
 seguridad `SANDBOX`, que bloquea el acceso a ficheros y URL desde los diagramas.
 
@@ -64,6 +66,7 @@ node scripts/rup.mjs check --root .
 | `advice` <span class="rup-pro-tag">Pro</span> | Un diagrama dibujado cuesta de leer; nunca hace fallar la comprobación | Consulta [Revisión del dibujo](../pro/drawing-review.md) |
 | `flow`, `branch`, `field` <span class="rup-pro-tag">Pro</span> | Un flujo alternativo o un campo de un wireframe se pierde por el camino | Consulta [Ramas y campos](../pro/flow-tracing.md) |
 | `the status panel is out of date` <span class="rup-pro-tag">Pro</span> | La documentación ha cambiado desde que `status` escribió el panel | Ejecuta `status` |
+| `cites ...` <span class="rup-pro-tag">Pro</span> | Una cita `path:line` nombra un fichero o una línea que no existe | Corrige la cita |
 
 Desde Pro 2.0, en un proyecto con [perfil](../pro/profiles.md) se comprueban además sus
 [documentos del proyecto](../pro/project-documents.md).
@@ -84,6 +87,9 @@ Desde Pro 2.0, en un proyecto con [perfil](../pro/profiles.md) se comprueban ade
 - **Lenguaje.** Requisitos y análisis dicen qué, no cómo. Los protocolos, almacenes de datos,
   frameworks y nombres de fichero que aparezcan en ellos son un consejo; pon en `language.ignore`
   las palabras que pertenezcan a tu dominio.
+- **Citas.** Desde Pro 2.0.1, cada cita `path:line` o `path:line-line` se busca desde la raíz del
+  código, el proyecto y el repositorio del código. Un fichero o una línea que faltan son un
+  consejo, y un error con `--strict`. No se verifica nada cuando la raíz del código no está.
 - **Versión.** `init` e `index` registran la edición y la versión en `writtenBy`. La documentación
   escrita por una versión anterior recibe el consejo de ejecutar `index`.
 - **Diagramas.** Un estado de contexto con más de dos transiciones de vuelta a sí mismo, y una

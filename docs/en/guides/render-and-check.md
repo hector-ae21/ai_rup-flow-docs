@@ -17,6 +17,8 @@ node scripts/rup.mjs health --root .
 `health` renders a test diagram and prints `OK` when the server is usable. Stop
 the server with `server down`.
 
+Since 1.4.1, `server health` does the same as `health`.
+
 The container publishes its port on `127.0.0.1` only and runs with the `SANDBOX`
 security profile, which blocks file and URL access from diagrams.
 
@@ -64,6 +66,7 @@ node scripts/rup.mjs check --root .
 | `advice` <span class="rup-pro-tag">Pro</span> | A rendered diagram is hard to read; it never fails the check | See [Drawing review](../pro/drawing-review.md) |
 | `flow`, `branch`, `field` <span class="rup-pro-tag">Pro</span> | An alternative flow or a wireframe input gets lost on the way | See [Branches and fields](../pro/flow-tracing.md) |
 | `the status panel is out of date` <span class="rup-pro-tag">Pro</span> | The documentation changed since `status` wrote the panel | Run `status` |
+| `cites ...` <span class="rup-pro-tag">Pro</span> | A `path:line` citation names a file or a line that is not there | Correct the citation |
 
 Since Pro 2.0 a project with a [profile](../pro/profiles.md) is also checked for its
 [project documents](../pro/project-documents.md).
@@ -82,6 +85,9 @@ Since Pro 2.0 a project with a [profile](../pro/profiles.md) is also checked for
   addresses are accepted. List the values that may stay in `privacy.ignore`.
 - **Language.** Requirements and analysis say what, not how. Protocols, data stores, frameworks and
   file names in them are advice; list the words that belong to your domain in `language.ignore`.
+- **Citations.** Since Pro 2.0.1, each `path:line` or `path:line-line` citation is looked up from
+  the code root, the project and the repository of the code. A missing file or line is advice, and
+  an error with `--strict`. Nothing is verified when the code root is not there.
 - **Version.** `init` and `index` record the edition and version in `writtenBy`. Documentation
   written by an older version gets the advice to run `index`.
 - **Diagrams.** A context state with more than two transitions back to itself, and a collaboration

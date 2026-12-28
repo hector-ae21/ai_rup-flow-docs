@@ -88,6 +88,18 @@ exports, from the modules named in `exports`, `main`, `module` or `types` of its
 `package.json`; a built file is traced back to its source. A package marked `private` is not a
 library, and exported types are left out.
 
+Since Pro 2.0.1 an export of a subpath of the package is an entry point of its own, named
+`subpath/name`; an export of the root keeps its bare name. Exported objects and computed
+constants count too, literal strings and numbers do not. A claim by the bare name still works
+when only one export has it, and `*/name` claims the export `name` of every module:
+
+```yaml
+entryPoints: "*/errorHandler"
+```
+
+Quote a value that starts with `*`. When several exports share a bare name, `check` asks for one
+of them or for `*/name`.
+
 Link each entry point to its use case in one of two places:
 
 - the `entryPoints` key in the front matter of the requirements card, for example

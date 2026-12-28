@@ -38,6 +38,7 @@ impide dibujar un diagrama.
 | Texto cortado | Un texto se sale de la imagen | Acortarlo o partir la línea |
 | Etiqueta sobre un título | La etiqueta de una relación se dibuja sobre el título de un paquete o contenedor | Añadir una línea vacía bajo el título, o cambiar la dirección |
 | Textos superpuestos | Dos textos se dibujan uno encima del otro | Acortar una etiqueta, cambiar su dirección o añadir espacio |
+| Etiqueta ausente | La etiqueta de una relación de la fuente no está en la imagen; desde Pro 2.0.1 | Volver a renderizar o, si sigue sin salir, cambiar la dirección de su relación |
 
 En las secuencias no se mira la proporción. El texto solo se mide en la salida de PlantUML,
 y los wireframes no se revisan.

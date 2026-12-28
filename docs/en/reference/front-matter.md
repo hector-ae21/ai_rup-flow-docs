@@ -33,8 +33,8 @@ extends:
 | `actor` | names, comma separated | Primary actors |
 | `package` | text | Group of related use cases |
 | `status` | `draft`, `reviewed`, `approved` | Review state; never promoted by the agent |
-| `origin` | `requirements`; <span class="rup-pro-tag">Pro</span> also `code` and `diagram` | Where the content came from |
-| `sourceOfTruth` | `model`; <span class="rup-pro-tag">Pro</span> also `code` | `model`: the model leads and code, if any, must follow it. `code`: the model describes the code |
+| `origin` | `requirements`, `code`, `diagram` | Where the content came from; `new use-case --origin` writes it. Since 1.4.1 |
+| `sourceOfTruth` | `model`, `code` | `model`: the model leads and code, if any, must follow it. `code`: the model describes the code |
 | `requirement` | `RF-001` | Requirement the use case serves; empty until one is given |
 | `includes`, `extends` | use-case names | Relations drawn in use-case diagrams |
 | `entryPoints` | entry points, comma separated | <span class="rup-pro-tag">Pro</span> Entry points of the code that the use case covers. Since Pro 1.4 |

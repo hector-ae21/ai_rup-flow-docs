@@ -9,6 +9,18 @@ Changes of the free skill. The format follows [Keep a Changelog](https://keepach
 
 ## Unreleased
 
+## 1.4.1
+
+### Added
+
+- `new use-case` takes `--origin requirements|code|diagram`, or `origin` from the config; a use case that comes from code has it as its source of truth.
+
+### Fixed
+
+- `server health` started the server: `server up`, `down` and `health` do what they say and anything else is rejected. `health` still works.
+- `init` writes an absolute `--code-root` as a path relative to the project, and warns when it cannot.
+- `render` writes a PNG preview that is missing although the SVG is up to date.
+
 ## 1.4.0
 
 ### Added

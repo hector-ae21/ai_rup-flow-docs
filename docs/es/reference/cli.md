@@ -29,7 +29,7 @@ terminan con el código `1`.
 | `editions` | <span class="rup-free-tag">Free</span> | Muestra el catálogo y lo que incluye la instalación. |
 | `version` | <span class="rup-free-tag">Free</span> | Muestra la edición y la versión; con `--json`, para máquinas. |
 | `instructions --target <t>` | <span class="rup-free-tag">Free</span> | Añade o actualiza el bloque de rup-flow en un fichero de instrucciones de agente. |
-| `server up` / `server down` | <span class="rup-free-tag">Free</span> | Arranca o detiene el contenedor de PlantUML. |
+| `server up` / `server down` / `server health` | <span class="rup-free-tag">Free</span> | Arranca o detiene el contenedor de PlantUML, o verifica que renderiza. |
 | `health` | <span class="rup-free-tag">Free</span> | Verifica que el servidor PlantUML renderiza. |
 | `config` | <span class="rup-free-tag">Free</span> | Muestra la configuración resuelta. |
 | `explore` | <span class="rup-pro-tag">Pro</span> | Genera `explorer.html`, el visor interactivo de todos los diagramas. |
@@ -80,6 +80,10 @@ RUP init --out docs/rup --lang es --project shop
 
 Sin `--code-root`, `codeRoot` es `src` cuando esa carpeta existe.
 
+Un `--code-root` absoluto se escribe como una ruta relativa al proyecto, para que la
+configuración se pueda compartir. Cuando no es posible, porque el código está en otra
+unidad, `init` avisa. Desde 1.4.1.
+
 Crea la configuración y el esqueleto. Los ficheros que ya existen se omiten. El informe
 enumera lo que se ha creado; en la edición gratuita indica además cuántos artefactos hay
 disponibles en Pro.
@@ -90,6 +94,10 @@ el motivo. Un proyecto creado sin perfil sigue sin él. Cuando `rup.config.json`
 `--profile` con un perfil distinto del suyo, o cuando no tiene ninguno, no escribe nada, sale
 con el código `1` y remite a `migrate --profile`. Una biblioteca nueva recibe
 `interface: api`.
+
+<span class="rup-pro-tag">Pro</span> Desde Pro 2.0.1, en un proyecto nuevo en el que encuentra ficheros de código, `init`
+fija `origin: code` salvo que se indique otro origen. Usa `--origin requirements` cuando
+los requisitos van primero.
 
 ## `new use-case`
 
@@ -107,6 +115,7 @@ RUP new use-case createOrder --title "Create order" --actor Customer --package O
 | `--interface <kinds>` <span class="rup-pro-tag">Pro</span> | Cómo se accede al caso de uso: `screens`, `api`, `commands`. Desde Pro 1.6. |
 | `--includes <names>`, `--extends <names>` | Nombres de casos de uso relacionados. |
 | `--id <UC-xxx>` | Fuerza el identificador en lugar del siguiente libre. |
+| `--origin <origin>` | `requirements`, `code` o `diagram`. Por defecto, el `origin` de la configuración o `requirements`. Con `code`, el código es la fuente de verdad. Desde 1.4.1. |
 | `--discipline <list>` <span class="rup-pro-tag">Pro</span> | Qué fichas crear: `requirements,analysis,design,implementation`. |
 
 El nombre debe estar en camelCase y formado por letras y dígitos. En caso contrario, el
@@ -138,6 +147,8 @@ RUP render --path docs/rup/00-domain-model --force
 Un cambio de paleta vuelve a dibujar todo automáticamente. El código de salida es `1`
 cuando falla algún diagrama.
 
+<span class="rup-pro-tag">Pro</span> Desde Pro 2.0.1, una vista PNG que falta se escribe aunque su SVG esté al día.
+
 ## `check`
 
 `--strict` hace que las advertencias provoquen el fallo del comando. Sin esa opción, solo
@@ -155,6 +166,10 @@ cuesta leer se imprime como `advice`, que nunca hace fallar el comando, ni siqui
 [flujos alternativos y los campos de los wireframes](../pro/flow-tracing.md) y comprueba
 [lo que dicen los documentos](../guides/render-and-check.md#what-the-documents-say). Un proyecto
 que pasaba `check --strict` puede fallar después de actualizar.
+
+<span class="rup-pro-tag">Pro</span> Desde Pro 2.0.1 verifica además las
+[citas `path:line`](../guides/render-and-check.md#what-the-documents-say) de los documentos
+e informa de las etiquetas de relación que un [dibujo](../pro/drawing-review.md) ha perdido.
 
 ## `status` <span class="rup-pro-tag">Pro</span> { #status }
 
@@ -195,7 +210,8 @@ funciones están en [El explorador interactivo](../pro/explorer.md).
 RUP scan --code-root src --write
 ```
 
-Muestra, o con `--write` guarda como `04-implementation/code-inventory.json`, las
+Muestra, o con `--write` guarda como `04-implementation/code-inventory.json`
+(`05-quality/code-inventory.json` con el perfil `essential`, desde Pro 2.0.1), las
 extensiones, los manifiestos y las entidades, puntos de entrada, servicios, persistencia,
 tests y contratos candidatos del código. `--limit <n>` limita cada muestra (60 por
 defecto). Desde Pro 2.0 dice además en `proposedProfile` qué [perfil](../pro/profiles.md)
@@ -228,6 +244,9 @@ RUP coverage --json
 Compara los puntos de entrada del código con los casos de uso. `--write` añade una fila a
 `05-quality/entry-points.csv` por cada uno sin cubrir. Consulta
 [Cobertura de puntos de entrada](../pro/use-case-discovery.md#entry-point-coverage).
+
+Desde Pro 2.0.1, `*/name` reclama la exportación `name` de todos los módulos de una
+[biblioteca](../pro/use-case-discovery.md#libraries).
 
 ## `template` <span class="rup-pro-tag">Pro</span> { #template }
 
@@ -266,14 +285,22 @@ RUP version
 RUP editions --json
 ```
 
-`version` muestra `rup-flow free 1.4.0` o, en Pro, `rup-flow Pro 2.0.0 (built on
-rup-flow free 1.4.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
+`version` muestra `rup-flow free 1.4.1` o, en Pro, `rup-flow Pro 2.0.1 (built on
+rup-flow free 1.4.1)`. Con `--json`, muestra la edición y las versiones en formato JSON.
 `editions` muestra el catálogo como una lista de comprobación de lo que incluye la
 instalación.
 
 ## `server`
 
 Necesita Docker con Compose. El puerto sale de `plantuml.url`.
+
+```console
+RUP server up
+RUP server health
+RUP server down
+```
+
+`server health` es la misma comprobación que `health`, y cualquier otra acción se rechaza. Desde 1.4.1.
 
 ## Códigos de salida { #exit-codes }
 

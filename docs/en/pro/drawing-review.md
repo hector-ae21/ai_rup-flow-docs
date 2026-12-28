@@ -38,6 +38,7 @@ diagram from being drawn.
 | Text cut off | A text reaches outside the image | Shorten it or break the line |
 | Label over a title | A relation label is drawn over the title of a package or container | Add an empty line under the title, or change the direction |
 | Texts overlapping | Two texts are drawn on top of each other | Shorten a label, change its direction or add spacing |
+| Label left out | A relation label of the source is not in the image; since Pro 2.0.1 | Render again or, if it stays out, change the direction of its relation |
 
 Sequences are not checked for proportion. Text is measured only in PlantUML output, and
 wireframes are not reviewed.
