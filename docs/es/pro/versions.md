@@ -12,13 +12,14 @@ skill gratuita e indica cuál:
 
 ```console
 RUP version
-rup-flow Pro 2.2.0 (built on rup-flow free 1.6.0)
+rup-flow Pro 2.2.1 (built on rup-flow free 1.6.1)
 ```
 
 ## Compatibilidad { #compatibility }
 
 | Pro | Contiene la gratuita | Línea de documentación |
 | --- | --- | --- |
+| 2.2.1 | 1.6.1 | 1.6 |
 | 2.2.0 | 1.6.0 | 1.6 |
 | 2.1.0 | 1.5.0 | 1.5 |
 | 2.0.1 | 1.4.1 | 1.4 |
@@ -39,6 +40,20 @@ documenta en la línea de la versión gratuita que contiene. Las páginas y fila
 después de Pro 1.0.
 
 ## Registro de cambios de Pro { #pro-changelog }
+
+### 2.2.1
+
+Construida sobre rup-flow free 1.6.1.
+
+#### Añadido { #added-2-2-1 }
+
+- `check` y `render` avisan de dos líneas de relación que [van una sobre otra](../guides/render-and-check.md) en un diagrama dibujado.
+
+#### Corregido { #fixed-2-2-1 }
+
+- `check` decía que un mensaje de colaboración que enumera valores, como `id / total(uuid)`, no está en camelCase.
+- `migrate` conserva como ficheros propios las vistas de un diagrama dividido, como `collaboration-<view>.puml`, y ya no pasa por alto las imágenes numeradas de una fuente con varios diagramas.
+- Los modelos del dominio de las bibliotecas `helpdesk` y `project-management` dibujaban dos líneas de relación una sobre otra.
 
 ### 2.2.0
 

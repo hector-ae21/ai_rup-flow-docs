@@ -94,8 +94,8 @@ case for a small library, every discipline for a product or a system of several 
 
 ## How Pro is versioned
 
-Pro has its own version, `2.2.0` today, and always states the free version it
-contains: `rup.mjs version` prints `rup-flow Pro 2.2.0 (built on rup-flow free 1.6.0)`.
+Pro has its own version, `2.2.1` today, and always states the free version it
+contains: `rup.mjs version` prints `rup-flow Pro 2.2.1 (built on rup-flow free 1.6.1)`.
 Pages and rows of this site marked <span class="rup-pro-tag">Pro</span> say since
 which Pro version they apply. See [Pro versions and compatibility](versions.md).
 

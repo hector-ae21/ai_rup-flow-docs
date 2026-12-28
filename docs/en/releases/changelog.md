@@ -9,6 +9,13 @@ Changes of the free skill. The format follows [Keep a Changelog](https://keepach
 
 ## Unreleased
 
+## 1.6.1
+
+### Fixed { #fixed-1-6-1 }
+
+- With `languages`, `check` asked to translate a list of values separated by `/`, such as `code / name / id(uuid)`.
+- For extension modules, `check` reported as not rendered a diagram written inside a document with several `@start` blocks, whose pictures are numbered.
+
 ## 1.6.0
 
 ### Added

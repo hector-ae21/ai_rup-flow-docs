@@ -83,6 +83,7 @@ node scripts/rup.mjs check --root .
 | `the status panel is out of date` <span class="rup-pro-tag">Pro</span> | The documentation changed since `status` wrote the panel | Run `status` |
 | `cites ...` <span class="rup-pro-tag">Pro</span> | A `path:line` citation names a file or a line that is not there | Correct the citation |
 | `is not in the rendered SVG`, `run into each other`, `is crossed by` <span class="rup-pro-tag">Pro</span> | The drawing [loses something](../pro/drawing-review.md#what-a-drawing-loses) its source says | Change the source and render again |
+| `run over each other` <span class="rup-pro-tag">Pro</span> | Two relation lines of a drawing cannot be told apart. Since Pro 2.2.1 | Change the direction of one of the relations and render again |
 | `no entry point recognized` <span class="rup-pro-tag">Pro</span> | The project has code and [no entry point was found](../pro/use-case-discovery.md#entry-point-coverage) | Add rows to `entry-points.csv` or correct `codeRoot` |
 
 Since Pro 2.0 a project with a [profile](../pro/profiles.md) is also checked for its

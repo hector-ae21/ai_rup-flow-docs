@@ -2,7 +2,7 @@
 title: Releases
 description: Choose the correct rup-flow documentation, understand how the free and Pro versions map and trace immutable releases.
 application_line: "1.6"
-validated_application_version: "1.6.0"
+validated_application_version: "1.6.1"
 ---
 
 # Releases
