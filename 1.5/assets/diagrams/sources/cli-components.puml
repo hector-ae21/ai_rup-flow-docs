@@ -1,0 +1,35 @@
+@startuml cli-components
+!include _theme.iuml
+
+package "scripts/rup.mjs" as Main {
+  rectangle "Argument parser" as Args
+  rectangle "Configuration loader\ndefaults, file, flags" as Config
+  rectangle "Commands\ninit, new, index, render, check,\neditions, version, instructions, server" as Commands
+}
+
+package "scripts/lib" as Lib {
+  rectangle "edition.mjs\nedition loader and Pro notices" as Edition
+  rectangle "usecases.mjs\ncards, index, navigation" as UseCases
+  rectangle "language.mjs\nwords of each language" as Language
+  rectangle "trees.mjs\nlanguage trees and base" as Trees
+  rectangle "plantuml.mjs\nserver client" as Client
+  rectangle "svgfonts.mjs\nfont stacks of the SVG" as Fonts
+  rectangle "instructions.mjs\nagent instruction blocks" as Instructions
+}
+
+package "scripts/pro (Pro only)" as Pro {
+  rectangle "themes, mermaid, explorer,\nuse-case diagrams, scan" as Extension
+}
+
+Args --> Config
+Config --> Commands
+Commands --> Edition
+Commands --> UseCases
+Commands --> Language
+Commands --> Trees
+Commands --> Client
+Commands --> Fonts
+Commands --> Instructions
+Edition ..> Extension : loads when\nscripts/pro/index.mjs exists
+Commands ..> Extension : calls its hooks
+@enduml
