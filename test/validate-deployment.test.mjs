@@ -57,6 +57,8 @@ test('rejects symbolic-link aliases', async (context) => {
 });
 
 async function supersede({ publishedDirectory, version }) {
+  await mkdir(resolve(publishedDirectory, '0.3.1'), { recursive: true });
+  await writeFile(resolve(publishedDirectory, '0.3.1', '404.html'), 'error page');
   await mkdir(resolve(publishedDirectory, 'latest'), { recursive: true });
   await writeFile(resolve(publishedDirectory, 'latest', 'index.html'), '../0.3.1/');
   await writeFile(
@@ -100,6 +102,9 @@ async function createFixture(
     await writeFile(resolve(publishedDirectory, alias, 'index.html'), `../${version}/`);
   }
   await writeFile(resolve(publishedDirectory, 'index.html'), 'latest/');
+  for (const directory of [builtDirectory, resolve(publishedDirectory, version), publishedDirectory]) {
+    await writeFile(resolve(directory, '404.html'), 'error page');
+  }
   await writeVersions(publishedDirectory, version, aliases);
   return { builtDirectory, publishedDirectory, version, aliases };
 }

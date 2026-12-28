@@ -1,4 +1,5 @@
 import { setTimeout as delay } from 'node:timers/promises';
+import { verifyErrorPage } from './error-page.mjs';
 import { parseReleaseLine } from './release-version.mjs';
 
 const [baseUrlInput, version, ...aliases] = process.argv.slice(2);
@@ -14,6 +15,7 @@ for (const alias of aliases) {
   await verifyText(new URL(`${alias}/`, baseUrl), [`../${version}/`]);
 }
 await verifyText(baseUrl, ['latest/']);
+await verifyErrorPage({ baseUrl: baseUrl.href });
 console.log(`Verified documentation ${version} and aliases over HTTPS.`);
 
 async function request(url) {
