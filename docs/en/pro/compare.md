@@ -87,6 +87,8 @@ The free edition is a working sample of the workflow: it gives you the first dis
 | --- | :---: | :---: | --- |
 | CLI: init, new use-case, index, render, check, instructions | Included | Included | [Read](../reference/cli.md) |
 | PlantUML rendering through a local Docker server | Included | Included | [Read](../guides/render-and-check.md) |
+| Documentation in English and Spanish, one project with a tree per language | Included | Included | [Read](../guides/languages-and-lines.md#languages) |
+| Product lines that inherit the documentation of a base | Included | Included | [Read](../guides/languages-and-lines.md#lines) |
 | Eight palettes, custom colors and fonts | — | Included | [Read](themes.md) |
 | Mermaid as a second diagram language | — | Included | [Read](mermaid.md) |
 | PNG previews | — | Included | [Read](mermaid.md) |

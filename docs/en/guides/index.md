@@ -39,6 +39,16 @@ Start the PlantUML server, render, and read the `check` output.
 
 <div class="site-card site-card--linked" markdown>
 
+## Languages and product lines
+
+One tree per language, or only what a product line changes.
+
+[Read the guide](languages-and-lines.md)
+
+</div>
+
+<div class="site-card site-card--linked" markdown>
+
 ## Use another agent
 
 Codex, Gemini, Cursor, Copilot, Windsurf, Cline and more.

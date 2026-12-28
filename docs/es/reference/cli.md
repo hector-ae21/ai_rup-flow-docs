@@ -46,14 +46,15 @@ terminan con el código `1`.
 hay `rup.config.json`: ejecuta antes `init` en la raíz del proyecto o indica `--root`.
 
 Sin un comando, la CLI muestra su modo de uso.
+Desde 1.5.0, `<command> --help` muestra el modo de uso y no ejecuta nada.
 
 ## Opciones comunes { #common-flags }
 
 | Opción | Significado |
 | --- | --- |
 | `--root <dir>` | Raíz del proyecto. Por defecto, el directorio más cercano con `rup.config.json`, desde el actual hacia arriba. |
-| `--out <dir>` | Directorio de la documentación, relativo a la raíz (sobrescribe `outDir`). |
-| `--lang <code>` | Idioma de los documentos (sobrescribe `docLanguage`). |
+| `--out <dir>` | Directorio de la documentación, relativo a la raíz (sobrescribe `outDir`). Con `languages`, solo esa carpeta. |
+| `--lang <code>` | Idioma de los documentos (sobrescribe `docLanguage`). Con [`languages`](../guides/languages-and-lines.md#languages), solo el árbol de ese idioma. |
 | `--project <name>` | Nombre del proyecto que aparece en los títulos. |
 | `--code-root <dir>` | Dónde está el código (sobrescribe `codeRoot`). |
 | `--plantuml-url <url>` | Dirección del servidor PlantUML. |
@@ -71,6 +72,7 @@ Sin un comando, la CLI muestra su modo de uso.
 | `--preview-png` | Añade vistas PNG a las salidas. |
 | `--profile essential\|complete\|large` | Tamaño de la documentación, en `init` y `migrate`. Desde Pro 2.0. |
 | `--include-tooling` | Analiza también las carpetas `tools/`, `scripts/` y de benchmarks, en `scan`, `coverage` y `check`. Desde Pro 1.4. |
+| `--keep-names` | Registra en `naming.existing` los nombres fuera del esquema de nombres, en `migrate`. Desde Pro 2.1.0. |
 
 ## `init`
 
@@ -155,6 +157,9 @@ cuando falla algún diagrama.
 lo provocan los errores. Lo que informa se enumera en
 [Dibujar y revisar diagramas](../guides/render-and-check.md).
 
+Desde 1.5.0, con [`languages`](../guides/languages-and-lines.md#what-check-compares) comprueba todos los árboles y los
+compara, y con [`base`](../guides/languages-and-lines.md#lines) comprueba la línea junto con lo que hereda.
+
 <span class="rup-pro-tag">Pro</span> Un tipo de hallazgo con más de diez casos se imprime una vez, con su número y
 algunos ejemplos; `--all` los enumera todos. Desde Pro 1.4.
 
@@ -170,6 +175,9 @@ que pasaba `check --strict` puede fallar después de actualizar.
 <span class="rup-pro-tag">Pro</span> Desde Pro 2.0.1 verifica además las
 [citas `path:line`](../guides/render-and-check.md#what-the-documents-say) de los documentos
 e informa de las etiquetas de relación que un [dibujo](../pro/drawing-review.md) ha perdido.
+
+<span class="rup-pro-tag">Pro</span> Desde Pro 2.1.0, `check` y `render` avisan de
+[lo que pierde un dibujo](../pro/drawing-review.md#what-a-drawing-loses).
 
 ## `status` <span class="rup-pro-tag">Pro</span> { #status }
 
@@ -197,6 +205,9 @@ añade el esqueleto que falta, y con `essential` pone cada caso de uso en un fic
 identificadores no cambian. `--profile` elige el perfil. Consulta
 [Cambiar de perfil](../pro/profiles.md#change-the-profile) y
 [Pasar de 1.x a 2.0](../pro/migration.md).
+
+Desde Pro 2.1.0, `migrate` lista además los nombres fuera del esquema de nombres, y `--keep-names` los
+registra. Consulta [Nombres que el proyecto ya tenía](../pro/naming.md#existing).
 
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
@@ -268,6 +279,8 @@ juntas en un `TEMPLATES.md`. Este comando devuelve exactamente una.
 | `--out <file>` | En su lugar, la escribe en un fichero, relativo a la raíz. Nunca sobrescribe uno existente: el comando se detiene con el código `1`. |
 | `--list [prefix]` | Lista las rutas, todas o las que empiezan por el prefijo. |
 
+Desde Pro 2.1.0, una ruta puede omitir la carpeta `templates/`.
+
 ## `instructions`
 
 ```console
@@ -285,8 +298,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` muestra `rup-flow free 1.4.1` o, en Pro, `rup-flow Pro 2.0.1 (built on
-rup-flow free 1.4.1)`. Con `--json`, muestra la edición y las versiones en formato JSON.
+`version` muestra `rup-flow free 1.5.0` o, en Pro, `rup-flow Pro 2.1.0 (built on
+rup-flow free 1.5.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
 `editions` muestra el catálogo como una lista de comprobación de lo que incluye la
 instalación.
 

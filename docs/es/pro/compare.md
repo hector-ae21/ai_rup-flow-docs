@@ -87,6 +87,8 @@ La edición gratuita es una muestra funcional del flujo de trabajo: te da las pr
 | --- | :---: | :---: | --- |
 | CLI: init, new use-case, index, render, check, instructions | Incluido | Incluido | [Leer](../reference/cli.md) |
 | Renderizado de PlantUML mediante un servidor Docker local | Incluido | Incluido | [Leer](../guides/render-and-check.md) |
+| Documentación en inglés y español, un proyecto con un árbol por idioma | Incluido | Incluido | [Leer](../guides/languages-and-lines.md#languages) |
+| Líneas de producto que heredan la documentación de una base | Incluido | Incluido | [Leer](../guides/languages-and-lines.md#lines) |
 | Ocho paletas, colores y fuentes personalizados | — | Incluido | [Leer](themes.md) |
 | Mermaid como segundo lenguaje de diagramas | — | Incluido | [Leer](mermaid.md) |
 | Vistas PNG | — | Incluido | [Leer](mermaid.md) |

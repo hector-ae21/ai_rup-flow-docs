@@ -9,6 +9,28 @@ Changes of the free skill. The format follows [Keep a Changelog](https://keepach
 
 ## Unreleased
 
+## 1.5.0
+
+### Added
+
+- Spanish: with `docLanguage` `es`, templates, the index and generated text are written in Spanish, and translated headings and columns are read. See [Languages and product lines](../guides/languages-and-lines.md).
+- `languages` keeps [one documentation tree per language](../guides/languages-and-lines.md#languages) in one project; plain commands cover all of them and `check` compares documents, ids, diagrams and rows of tables.
+- `base`, a git ref or a folder, lets a [product line](../guides/languages-and-lines.md#lines) hold only the documents that differ from another.
+- For extension modules, `check` results take an `accepted` list: findings that are reported and do not fail `--strict`.
+- `"notes": false` leaves the notes about other editions out of the documents.
+- For extension modules, a `rendered` hook with warnings about the diagrams `render` drew.
+
+### Changed
+
+- Generated documents no longer name the tool: the index markers are `use-cases:start` and `use-cases:end`, and the root page no longer says what generated it. The old ones are read and replaced by `index`.
+- Rendered SVG files end every font in a generic family and use installed fonts as wide as the ones PlantUML measured, so letters are no longer spread apart when the diagram is shown as an image. A font the PlantUML server does not have is left out, and `render` says so.
+
+### Fixed
+
+- `<command> --help` ran the command.
+- A failed diagram made the next `render` draw every diagram again.
+- The line of a diagram error now counts in the file you wrote, not in the themed source.
+
 ## 1.4.1
 
 ### Added

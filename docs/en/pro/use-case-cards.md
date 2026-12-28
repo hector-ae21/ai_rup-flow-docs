@@ -68,7 +68,7 @@ is generated; do not retype it.
 
 ## The index
 
-The requirements README holds, between `rup-flow:use-cases` markers, a generated table
+The requirements README holds, between `use-cases:start` / `use-cases:end` markers, a generated table
 with the identifier, use case, actors, package, requirement, links to the three
 realization cards and the status. Below it are the use-case diagrams: one general
 diagram, and one per actor when there are several. Since Pro 1.4 it also links each actor

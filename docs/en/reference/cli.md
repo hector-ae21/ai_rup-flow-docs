@@ -46,14 +46,15 @@ code `1`.
 `rup.config.json`: run `init` at the project root first, or pass `--root`.
 
 Without a command the CLI prints its usage.
+Since 1.5.0, `<command> --help` prints the usage and runs nothing.
 
 ## Common flags
 
 | Flag | Meaning |
 | --- | --- |
 | `--root <dir>` | Project root. Defaults to the nearest directory with `rup.config.json`, from the current one upwards. |
-| `--out <dir>` | Documentation directory, relative to the root (overrides `outDir`). |
-| `--lang <code>` | Language of the documents (overrides `docLanguage`). |
+| `--out <dir>` | Documentation directory, relative to the root (overrides `outDir`). With `languages`, only that folder. |
+| `--lang <code>` | Language of the documents (overrides `docLanguage`). With [`languages`](../guides/languages-and-lines.md#languages), only the tree of that language. |
 | `--project <name>` | Project name used in titles. |
 | `--code-root <dir>` | Where the code lives (overrides `codeRoot`). |
 | `--plantuml-url <url>` | Address of the PlantUML server. |
@@ -71,6 +72,7 @@ Without a command the CLI prints its usage.
 | `--preview-png` | Add PNG previews to the outputs. |
 | `--profile essential\|complete\|large` | Size of the documentation, in `init` and `migrate`. Since Pro 2.0. |
 | `--include-tooling` | Also scan the `tools/`, `scripts/` and benchmark folders, in `scan`, `coverage` and `check`. Since Pro 1.4. |
+| `--keep-names` | Record the names outside the naming scheme in `naming.existing`, in `migrate`. Since Pro 2.1.0. |
 
 ## `init`
 
@@ -153,6 +155,9 @@ diagram fails.
 `--strict` makes warnings fail the command. Without it, only errors do. What it
 reports is listed in [Render and check diagrams](../guides/render-and-check.md).
 
+Since 1.5.0, with [`languages`](../guides/languages-and-lines.md#what-check-compares) it checks every tree and compares
+them, and with [`base`](../guides/languages-and-lines.md#lines) it checks the line together with what it inherits.
+
 <span class="rup-pro-tag">Pro</span> A kind of finding with more than ten cases is printed once, with its count and
 some examples; `--all` lists every one. Since Pro 1.4.
 
@@ -168,6 +173,9 @@ passed `check --strict` may fail after the upgrade.
 <span class="rup-pro-tag">Pro</span> Since Pro 2.0.1 it also verifies the
 [`path:line` citations](../guides/render-and-check.md#what-the-documents-say) of the documents
 and reports the relation labels that a [drawing](../pro/drawing-review.md) lost.
+
+<span class="rup-pro-tag">Pro</span> Since Pro 2.1.0 `check` and `render` warn about
+[what a drawing loses](../pro/drawing-review.md#what-a-drawing-loses).
 
 ## `status` <span class="rup-pro-tag">Pro</span> { #status }
 
@@ -195,6 +203,9 @@ profile it adds the missing skeleton, and for `essential` it puts each use case 
 Identifiers do not change. `--profile` chooses the profile. See
 [Change the profile](../pro/profiles.md#change-the-profile) and
 [Move from 1.x to 2.0](../pro/migration.md).
+
+Since Pro 2.1.0 `migrate` also lists the names outside the naming scheme, and `--keep-names` records
+them. See [Names the project already had](../pro/naming.md#existing).
 
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
@@ -266,6 +277,8 @@ The templates of each [stack pack or ORM guide](../pro/packs.md),
 | `--out <file>` | Write it to a file, relative to the root, instead. An existing file is never overwritten: the command stops with code `1`. |
 | `--list [prefix]` | List the paths, all of them or those that start with the prefix. |
 
+Since Pro 2.1.0 a path may leave out the `templates/` folder.
+
 ## `instructions`
 
 ```console
@@ -282,8 +295,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` prints `rup-flow free 1.4.1`, or for Pro `rup-flow Pro 2.0.1 (built on
-rup-flow free 1.4.1)`. With `--json` it prints the edition and versions as JSON.
+`version` prints `rup-flow free 1.5.0`, or for Pro `rup-flow Pro 2.1.0 (built on
+rup-flow free 1.5.0)`. With `--json` it prints the edition and versions as JSON.
 `editions` prints the catalogue as a checklist of what the installation includes.
 
 ## `server`

@@ -32,7 +32,7 @@ object.
 ## Keep the index fresh
 
 The requirements `README.md` holds a generated table between the markers
-`rup-flow:use-cases`. After editing the front matter of a card, run:
+`use-cases:start` / `use-cases:end`. After editing the front matter of a card, run:
 
 ```console
 node scripts/rup.mjs index --root .

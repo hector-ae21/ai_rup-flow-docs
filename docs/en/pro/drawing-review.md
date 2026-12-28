@@ -48,6 +48,19 @@ solve it: a package too large for its view, to be split with `package`, or an ov
 cases all share one package. An overview without relations that says what it leaves out is not
 counted by its elements.
 
+## What a drawing loses { #what-a-drawing-loses }
+
+Since Pro 2.1.0, `check` and `render` also warn when the picture will not show what the source
+says. These are warnings, not advice, so `check --strict` fails on them.
+
+| Warning | Meaning |
+| --- | --- |
+| A label or a name is not in the SVG | A relation label, or the quoted name of an element, was not drawn as written |
+| Labels run into each other or are crossed by a box | They cannot be read apart |
+| One name for a package and a class | PlantUML mixes them up; rename one or give the package an alias with `as` |
+| `\t` or `\n` in a namespace | It is read as a tab or a line break |
+| Wireframe grid | Braces that do not match, rows of a grid with different numbers of columns, or a line read as the title |
+
 ## Views
 
 Draw a general diagram and one view per package, actor or part, such as

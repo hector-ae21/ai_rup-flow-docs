@@ -80,6 +80,9 @@ The iterations that settle the highest architecture risks come first. `check` as
 - an iteration does not settle a higher architecture risk than an earlier one; iterations that
   settle no architecture risk are left out of this comparison.
 
+Since Pro 2.1.0 the `Use cases` column of both tables accepts use-case identifiers, such as `UC-001`, as
+well as names.
+
 ## Decision log
 
 `decision-log.md` has two tables. `Decisions` holds `ID`, `Date`, `Decision` and `Why`.

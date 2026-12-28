@@ -108,6 +108,13 @@ escribe un árbol más corto:
     └── open-questions.md
 ```
 
+## Varios idiomas y líneas de producto { #several-languages-and-product-lines }
+
+Desde 1.5.0, con [`languages`](../guides/languages-and-lines.md#languages) cada idioma tiene su propia
+copia del árbol anterior, en la carpeta que nombra la configuración. Con
+[`base`](../guides/languages-and-lines.md#lines), las carpetas de una línea de producto contienen solo
+los documentos que difieren de la base.
+
 ## Para qué sirve cada carpeta { #what-each-folder-is-for }
 
 | Carpeta | Función |

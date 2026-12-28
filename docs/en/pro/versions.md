@@ -12,13 +12,14 @@ skill and states which one:
 
 ```console
 RUP version
-rup-flow Pro 2.0.1 (built on rup-flow free 1.4.1)
+rup-flow Pro 2.1.0 (built on rup-flow free 1.5.0)
 ```
 
 ## Compatibility
 
 | Pro | Contains free | Documentation line |
 | --- | --- | --- |
+| 2.1.0 | 1.5.0 | 1.5 |
 | 2.0.1 | 1.4.1 | 1.4 |
 | 2.0.0 | 1.4.0 | 1.4 |
 | 1.6.1 | 1.3.0 | 1.3 |
@@ -37,6 +38,37 @@ on the line of the free version it contains. Pages and rows marked
 after Pro 1.0.
 
 ## Pro changelog
+
+### 2.1.0
+
+Built on rup-flow free 1.5.0. Read [Update rup-flow](../releases/updating.md) before moving to it.
+
+#### Added
+
+- Every command, diagram, status panel and check also works in Spanish, and one project can hold [a tree per language](../guides/languages-and-lines.md#languages).
+- With `base`, a [product line](../guides/languages-and-lines.md#lines) takes from a git ref or a folder the documents it does not change. `check` lists the inherited ones that cite files the line lacks.
+- A row of `entry-points.csv` with an existing `file:line` counts as [an entry point added by hand](use-case-discovery.md#entry-point-coverage).
+- [`naming.existing`](naming.md#existing) keeps the names a project already had as findings that never fail; `migrate` lists them, `--keep-names` records them and `check` says how many findings it accepts.
+- `check` and `render` warn about [what a drawing loses](drawing-review.md#what-a-drawing-loses): missing or crowded labels and names, a package and a class with one name, tabs or line breaks read in a namespace, and broken wireframe grids.
+- `entry-points.csv` accepts synonyms of the kinds and reports the ones it does not know.
+- Risks and iterations accept use-case identifiers as well as names.
+- `template` accepts names without the `templates/` folder.
+
+#### Changed
+
+- A title must be a verb phrase; it no longer has to repeat the verb of the identifier.
+- Generated diagrams and pages no longer name the tool.
+- Transition labels of statecharts are wrapped, unless the source sets `maxMessageSize`.
+- The finding about `manage` says how to split the use case.
+
+#### Fixed
+
+- `coverage` and `check` passed without a word when no entry point was recognized in a project with code.
+- Options of a wireframe list, radio button or checkbox were read as input fields.
+- Relation labels that carry both a direction and a style, such as `-right[dashed]->`, were not looked for in the drawing.
+- Diagrams shown as images used a serif font with the letters spread apart.
+- Product names in a compatibility requirement were reported as design words.
+- `migrate` and `init` proposed the `complete` profile on zero entry points without saying that the scan had recognized none.
 
 ### 2.0.1
 

@@ -12,13 +12,14 @@ skill gratuita e indica cuál:
 
 ```console
 RUP version
-rup-flow Pro 2.0.1 (built on rup-flow free 1.4.1)
+rup-flow Pro 2.1.0 (built on rup-flow free 1.5.0)
 ```
 
 ## Compatibilidad { #compatibility }
 
 | Pro | Contiene la gratuita | Línea de documentación |
 | --- | --- | --- |
+| 2.1.0 | 1.5.0 | 1.5 |
 | 2.0.1 | 1.4.1 | 1.4 |
 | 2.0.0 | 1.4.0 | 1.4 |
 | 1.6.1 | 1.3.0 | 1.3 |
@@ -38,22 +39,53 @@ después de Pro 1.0.
 
 ## Registro de cambios de Pro { #pro-changelog }
 
+### 2.1.0
+
+Construida sobre rup-flow free 1.5.0. Lee [Actualizar rup-flow](../releases/updating.md) antes de pasar a ella.
+
+#### Añadido { #added }
+
+- Todos los comandos, diagramas, paneles de estado y comprobaciones funcionan también en español, y un proyecto puede tener [un árbol por idioma](../guides/languages-and-lines.md#languages).
+- Con `base`, una [línea de producto](../guides/languages-and-lines.md#lines) toma de una referencia de git o de una carpeta los documentos que no cambia. `check` lista los heredados que citan ficheros que la línea no tiene.
+- Una fila de `entry-points.csv` con un `file:line` que existe cuenta como [un punto de entrada añadido a mano](use-case-discovery.md#entry-point-coverage).
+- [`naming.existing`](naming.md#existing) mantiene los nombres que un proyecto ya tenía como hallazgos que nunca hacen fallar; `migrate` los lista, `--keep-names` los registra y `check` dice cuántos hallazgos acepta.
+- `check` y `render` avisan de [lo que pierde un dibujo](drawing-review.md#what-a-drawing-loses): etiquetas y nombres ausentes o amontonados, un paquete y una clase con el mismo nombre, tabuladores o saltos de línea leídos en un espacio de nombres y rejillas de wireframe rotas.
+- `entry-points.csv` admite sinónimos de los tipos e informa de los que no conoce.
+- Los riesgos y las iteraciones admiten identificadores de casos de uso además de nombres.
+- `template` admite nombres sin la carpeta `templates/`.
+
+#### Cambiado { #changed }
+
+- Un título tiene que ser una frase verbal; ya no tiene que repetir el verbo del identificador.
+- Los diagramas y las páginas generados ya no nombran la herramienta.
+- Las etiquetas de transición de los diagramas de estados se parten en líneas, salvo que la fuente fije `maxMessageSize`.
+- El hallazgo sobre `manage` dice cómo dividir el caso de uso.
+
+#### Corregido { #fixed }
+
+- `coverage` y `check` pasaban sin decir nada cuando no se reconocía ningún punto de entrada en un proyecto con código.
+- Las opciones de una lista, un botón de opción o una casilla de un wireframe se leían como campos de entrada.
+- Las etiquetas de las relaciones con dirección y estilo a la vez, como `-right[dashed]->`, no se buscaban en el dibujo.
+- Los diagramas mostrados como imágenes usaban una fuente con serifa y las letras separadas.
+- Los nombres de producto de un requisito de compatibilidad se señalaban como palabras de diseño.
+- `migrate` e `init` proponían el perfil `complete` con cero puntos de entrada sin decir que el análisis no había reconocido ninguno.
+
 ### 2.0.1
 
 Construida sobre rup-flow free 1.4.1.
 
-#### Añadido { #added }
+#### Añadido { #added_1 }
 
 - `--origin` para los casos de uso nuevos y `origin` en la configuración; `init` lo fija en `code` cuando encuentra ficheros de código.
 - `*/name` reclama una exportación de todos los módulos de una [biblioteca](use-case-discovery.md#libraries).
 - `check` informa de las [citas `path:line`](../guides/render-and-check.md#what-the-documents-say) que nombran un fichero o una línea que faltan, como errores con `--strict`.
 - `check` aconseja sobre las etiquetas de relación que PlantUML deja fuera de un [diagrama](drawing-review.md).
 
-#### Cambiado { #changed }
+#### Cambiado { #changed_1 }
 
 - Una exportación de un `subpath` de una biblioteca es un punto de entrada propio, `subpath/name`; los objetos y las constantes calculadas que se exportan cuentan. Una referencia por el nombre solo sigue valiendo cuando una única exportación lo tiene.
 
-#### Corregido { #fixed }
+#### Corregido { #fixed_1 }
 
 - Una biblioteca no se reconocía cuando la raíz del código estaba fuera del proyecto o por debajo de su `package.json`, y `scan` no listaba allí ningún manifiesto.
 - Una biblioteca que incluye un comando conserva sus exportaciones.
@@ -76,7 +108,7 @@ Construida sobre rup-flow free 1.4.0. Para llevar a ella un proyecto de 1.x, con
 | Algunas referencias de la skill se unen y cambian de nombre: `methodology`, `domain-model` y `analysis-design` pasan a `requirements-to-docs`; `code-to-rup` a `code-to-docs`; `rup-to-code` y `modular-design` a `docs-to-code`. | Actualiza tus propias instrucciones que las nombren. Vuelve a copiar los subagentes de `agents/`. |
 | Con un perfil, `check` pide sus documentos; con `--strict`, sus avisos hacen fallar el comando. | Rellénalos, o cita una pregunta abierta donde no se sepa la respuesta. Un proyecto sin perfil se comprueba como antes. |
 
-#### Añadido { #added_1 }
+#### Añadido { #added_2 }
 
 - [Perfiles](profiles.md) `essential`, `complete` y `large`: `profile` en la configuración, `init --profile`; `scan` dice cuál encaja. Una biblioteca recibe `interface: api`, y a un proyecto con Mermaid no se le propone `essential`, cuyas fichas son PlantUML.
 - [Glosario, visión, riesgos, plan de iteraciones y registro de decisiones](project-documents.md) e ideas descartadas, cada uno con su comprobación; los requisitos no funcionales necesitan una cifra y cómo se mide.
@@ -87,11 +119,11 @@ Construida sobre rup-flow free 1.4.0. Para llevar a ella un proyecto de 1.x, con
 - [Consejos](../guides/render-and-check.md#what-the-documents-say) sobre una especificación que sigue siendo la plantilla, y sobre especificaciones con la misma estructura al quitar sus nombres.
 - En un proyecto `large`, los paquetes se buscan entre los elementos que declara el diagrama de componentes.
 
-#### Cambiado { #changed_1 }
+#### Cambiado { #changed_2 }
 
 - La tabla de flujos de trabajo de la skill está ordenada por tarea.
 
-#### Corregido { #fixed_1 }
+#### Corregido { #fixed_2 }
 
 - La [revisión del dibujo](drawing-review.md) no contaba ningún elemento en la mayoría de los diagramas de estados.
 

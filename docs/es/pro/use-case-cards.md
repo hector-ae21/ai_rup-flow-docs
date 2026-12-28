@@ -68,7 +68,7 @@ tabla se genera sola; no la reescribas.
 
 ## El índice { #the-index }
 
-El README de requisitos contiene, entre marcadores `rup-flow:use-cases`, una tabla
+El README de requisitos contiene, entre marcadores `use-cases:start` / `use-cases:end`, una tabla
 generada con el identificador, el caso de uso, los actores, el paquete, el requisito, los
 enlaces a las tres fichas de realización y el estado. Debajo están los diagramas de casos
 de uso: uno general y, cuando hay varios actores, uno por actor. Desde Pro 1.4 enlaza

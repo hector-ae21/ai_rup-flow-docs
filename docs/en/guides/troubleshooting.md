@@ -36,6 +36,15 @@ address of the Pro page. See [Free and Pro compared](../pro/compare.md).
 
 `check` needs the structure first. Run `init`.
 
+## `base "..." is neither a folder nor a git ref`
+
+The [product line](languages-and-lines.md#lines) cannot read its base. Fetch the branch
+(`git fetch origin <branch>`) or correct `base` in `rup.config.json`.
+
+## `the tree of "es" does not exist`
+
+A language of [`languages`](languages-and-lines.md#languages) has no folder yet. Run `init`.
+
 ## The agent invents things
 
 Remind it of the rules: mark every statement as confirmed, assumed or open, and

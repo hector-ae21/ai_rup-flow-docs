@@ -107,6 +107,13 @@ Since Pro 2.0 the tree above is that of the `complete` and `large`
     └── open-questions.md
 ```
 
+## Several languages and product lines
+
+Since 1.5.0, with [`languages`](../guides/languages-and-lines.md#languages) each language has its own
+copy of the tree above, in the folder the configuration names. With
+[`base`](../guides/languages-and-lines.md#lines) the folders of a product line hold only the documents
+that differ from the base.
+
 ## What each folder is for
 
 | Folder | Purpose |

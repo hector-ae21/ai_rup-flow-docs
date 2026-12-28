@@ -37,6 +37,15 @@ dirección de la página de Pro. Consulta la [Comparativa de Free y Pro](../pro/
 
 `check` necesita primero la estructura. Ejecuta `init`.
 
+## `base "..." is neither a folder nor a git ref`
+
+La [línea de producto](languages-and-lines.md#lines) no puede leer su base. Trae la rama
+(`git fetch origin <branch>`) o corrige `base` en `rup.config.json`.
+
+## `the tree of "es" does not exist`
+
+Un idioma de [`languages`](languages-and-lines.md#languages) todavía no tiene carpeta. Ejecuta `init`.
+
 ## El agente se inventa cosas { #the-agent-invents-things }
 
 Recuérdale las reglas: marcar cada afirmación como confirmada, asumida o abierta, y

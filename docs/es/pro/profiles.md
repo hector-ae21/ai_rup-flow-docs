@@ -58,6 +58,10 @@ profile: essential (0 use cases, 0 entry points, 3 exported functions and classe
 interface: api (a library has no screens)
 ```
 
+Desde Pro 2.1.0, cuando hay código y no se ha reconocido ningún punto de entrada, `init` y `migrate`
+dicen que su número no dice nada del tamaño del proyecto. Elige el perfil con `--profile` si la
+propuesta no encaja.
+
 `RUP scan` da la misma propuesta en `proposedProfile`, sin escribir nada. Para elegirlo tú,
 indica el perfil:
 

@@ -9,6 +9,28 @@ Cambios de la skill gratuita. El formato sigue [Keep a Changelog](https://keepac
 
 ## Sin publicar { #unreleased }
 
+## 1.5.0
+
+### Añadido
+
+- Español: con `docLanguage` `es`, las plantillas, el índice y el texto generado se escriben en español, y se leen los encabezados y columnas traducidos. Consulta [Idiomas y líneas de producto](../guides/languages-and-lines.md).
+- `languages` mantiene [un árbol de documentación por idioma](../guides/languages-and-lines.md#languages) en un proyecto; los comandos sin más los cubren todos y `check` compara documentos, identificadores, diagramas y filas de tablas.
+- `base`, una referencia de git o una carpeta, permite que una [línea de producto](../guides/languages-and-lines.md#lines) contenga solo los documentos que difieren de otra.
+- Para los módulos de extensión, los resultados de `check` admiten una lista `accepted`: hallazgos que se informan y no hacen fallar `--strict`.
+- `"notes": false` deja fuera de los documentos las notas sobre otras ediciones.
+- Para los módulos de extensión, un punto `rendered` con avisos sobre los diagramas que `render` ha dibujado.
+
+### Cambiado
+
+- Los documentos generados ya no nombran la herramienta: los marcadores del índice son `use-cases:start` y `use-cases:end`, y la página raíz ya no dice qué la generó. Los antiguos se leen y `index` los sustituye.
+- Los SVG dibujados terminan cada fuente en una familia genérica y usan fuentes instaladas tan anchas como las que midió PlantUML, así que las letras ya no salen separadas cuando el diagrama se muestra como imagen. Una fuente que el servidor PlantUML no tiene se deja fuera, y `render` lo dice.
+
+### Corregido
+
+- `<command> --help` ejecutaba el comando.
+- Un diagrama fallido hacía que el siguiente `render` dibujara todos otra vez.
+- La línea de un error de diagrama se cuenta ahora en el fichero que escribiste, no en la fuente con el tema aplicado.
+
 ## 1.4.1
 
 ### Añadido
