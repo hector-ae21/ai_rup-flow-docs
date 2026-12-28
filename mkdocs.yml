@@ -73,6 +73,7 @@ plugins:
             "Document a system": "Documentar un sistema"
             "Add and change use cases": "Añadir y cambiar casos de uso"
             "Render and check diagrams": "Dibujar y revisar diagramas"
+            "Languages and product lines": "Idiomas y líneas de producto"
             "Troubleshooting": "Resolución de problemas"
             "Reference": "Referencia"
             "Reference overview": "Introducción a la referencia"
@@ -225,6 +226,7 @@ nav:
       - Document a system: guides/document-a-system.md
       - Add and change use cases: guides/use-cases.md
       - Render and check diagrams: guides/render-and-check.md
+      - Languages and product lines: guides/languages-and-lines.md
       - Troubleshooting: guides/troubleshooting.md
   - Reference:
       - Reference overview: reference/index.md

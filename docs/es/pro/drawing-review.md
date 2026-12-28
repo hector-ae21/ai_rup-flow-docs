@@ -48,6 +48,19 @@ pueden resolverlo: un paquete demasiado grande para su vista, que se divide con 
 vista general cuyos casos de uso comparten un único paquete. Una vista general sin relaciones que
 dice lo que deja fuera no se cuenta por sus elementos.
 
+## Lo que pierde un dibujo { #what-a-drawing-loses }
+
+Desde Pro 2.1.0, `check` y `render` avisan además cuando la imagen no va a mostrar lo que dice la
+fuente. Son avisos, no consejos, así que `check --strict` falla con ellos.
+
+| Aviso | Significado |
+| --- | --- |
+| Una etiqueta o un nombre no está en el SVG | La etiqueta de una relación, o el nombre entre comillas de un elemento, no se ha dibujado como está escrito |
+| Etiquetas que se juntan o que cruza una caja | No se pueden leer por separado |
+| Un mismo nombre para un paquete y una clase | PlantUML los confunde; renombra uno o da un alias al paquete con `as` |
+| `\t` o `\n` en un espacio de nombres | Se lee como un tabulador o un salto de línea |
+| Rejilla de un wireframe | Llaves que no cuadran, filas de una rejilla con distinto número de columnas o una línea leída como título |
+
 ## Vistas { #views }
 
 Dibuja un diagrama general y una vista por paquete, actor o parte, como

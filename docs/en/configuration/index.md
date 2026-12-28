@@ -36,7 +36,10 @@ optional because the defaults below apply.
 | --- | --- | --- | --- |
 | `project` | folder name | <span class="rup-free-tag">Free</span> | Name used in titles |
 | `outDir` | `docs/rup` | <span class="rup-free-tag">Free</span> | Root of the documentation, relative to the project root |
-| `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Language of the documents. File names, IDs, front-matter keys and PlantUML identifiers stay in English |
+| `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Language of the documents: `en`, or `es` since 1.5.0; other codes get the English headings and generated text. File names, IDs, front-matter keys and PlantUML identifiers stay in English |
+| `languages` | none | <span class="rup-free-tag">Free</span> | One documentation tree per language, such as `{ "en": "docs/en", "es": "docs/es" }`. See [Languages and product lines](../guides/languages-and-lines.md#languages). Since 1.5.0 |
+| `base` | none | <span class="rup-free-tag">Free</span> | A git ref or a folder that the documents this product line does not change are read from. See [Product lines](../guides/languages-and-lines.md#lines). Since 1.5.0 |
+| `notes` | `true` | <span class="rup-free-tag">Free</span> | `false` leaves the notes about other editions out of new documents; `index` removes those already written. Since 1.5.0 |
 | `origin` | `requirements` | <span class="rup-free-tag">Free</span> | Origin of the new use cases: `requirements`, `code` or `diagram`. <span class="rup-pro-tag">Pro</span>: `init` sets `code` when it finds source files. Since 1.4.1 |
 | `codeRoot` | `.`; `init` writes `src` when it exists | <span class="rup-pro-tag">Pro</span> | Where the code lives; read by `scan` and by code generation |
 | `includeTooling` | `false` | <span class="rup-pro-tag">Pro</span> | Also scan the `tools/`, `scripts/` and benchmark folders for entry points. Since Pro 1.4 |
@@ -45,6 +48,7 @@ optional because the defaults below apply.
 | `language.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Technical words that belong to the domain, so `check` does not advise on them. Since Pro 1.6 |
 | `privacy.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Values that `check` accepts in the documentation. Since Pro 1.6 |
 | `writtenBy` | set by the CLI | <span class="rup-pro-tag">Pro</span> | Edition and version that last wrote the documentation; `init` and `index` set it. Since Pro 1.6 |
+| `naming.existing` | none | <span class="rup-pro-tag">Pro</span> | Names the project already had. Their findings never fail. See [Names](../pro/naming.md#existing). Since Pro 2.1.0 |
 | `paths.*` | numbered folders | <span class="rup-free-tag">Free</span> | Folder name of each discipline under `outDir` |
 | `useCaseDir` | `use-cases` | <span class="rup-free-tag">Free</span> | Subfolder that holds one folder per use case |
 | `plantuml.url` | `http://127.0.0.1:8085` | <span class="rup-free-tag">Free</span> | Address of the PlantUML server |

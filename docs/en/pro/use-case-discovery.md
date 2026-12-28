@@ -118,6 +118,18 @@ RUP coverage --json
 for each uncovered one. An uncovered entry point is a missing use case, a variant of one,
 or an exclusion that needs a reason.
 
+Since Pro 2.1.0:
+
+- A row of `entry-points.csv` whose `location` is an existing `file:line` counts as an entry point added
+  by hand, for one the scan missed.
+- `kind` accepts synonyms of the kinds, and a kind that is not one of them is reported.
+- When a project has code and no entry point is recognized, `coverage` and `check` say that nothing is
+  compared:
+
+```text
+warning: no entry point recognized in the code of src, which has 1 source file(s): nothing is compared; add a row with its file:line to entry-points.csv for each, or correct "codeRoot"
+```
+
 ## What check reports
 
 `RUP check` reports context transitions without a use case, use cases in no context

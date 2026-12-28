@@ -82,6 +82,9 @@ que:
 - una iteración no resuelva un riesgo de arquitectura más alto que una anterior; las que no
   resuelven ninguno de arquitectura quedan fuera de la comparación.
 
+Desde Pro 2.1.0, la columna `Use cases` de las dos tablas admite identificadores de casos de uso, como
+`UC-001`, además de nombres.
+
 ## Registro de decisiones { #decision-log }
 
 `decision-log.md` tiene dos tablas. `Decisions` contiene `ID`, `Date`, `Decision` y `Why`.

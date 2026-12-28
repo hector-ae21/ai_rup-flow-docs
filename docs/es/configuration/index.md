@@ -36,7 +36,10 @@ opcionales porque se aplican los valores por defecto que se indican más abajo.
 | --- | --- | --- | --- |
 | `project` | nombre de la carpeta | <span class="rup-free-tag">Free</span> | Nombre usado en los títulos |
 | `outDir` | `docs/rup` | <span class="rup-free-tag">Free</span> | Raíz de la documentación, relativa a la raíz del proyecto |
-| `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Idioma de los documentos. Los nombres de fichero, los ID, las claves del front matter y los identificadores de PlantUML se quedan en inglés |
+| `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Idioma de los documentos: `en`, o `es` desde 1.5.0; los demás códigos reciben los encabezados y el texto generado en inglés. Los nombres de fichero, los ID, las claves del front matter y los identificadores de PlantUML se quedan en inglés |
+| `languages` | ninguno | <span class="rup-free-tag">Free</span> | Un árbol de documentación por idioma, como `{ "en": "docs/en", "es": "docs/es" }`. Consulta [Idiomas y líneas de producto](../guides/languages-and-lines.md#languages). Desde 1.5.0 |
+| `base` | ninguno | <span class="rup-free-tag">Free</span> | Referencia de git o carpeta de la que se leen los documentos que esta línea de producto no cambia. Consulta [Líneas de producto](../guides/languages-and-lines.md#lines). Desde 1.5.0 |
+| `notes` | `true` | <span class="rup-free-tag">Free</span> | `false` deja fuera de los documentos nuevos las notas sobre otras ediciones; `index` quita las ya escritas. Desde 1.5.0 |
 | `origin` | `requirements` | <span class="rup-free-tag">Free</span> | Origen de los casos de uso nuevos: `requirements`, `code` o `diagram`. <span class="rup-pro-tag">Pro</span>: `init` fija `code` cuando encuentra ficheros de código. Desde 1.4.1 |
 | `codeRoot` | `.`; `init` escribe `src` cuando existe | <span class="rup-pro-tag">Pro</span> | Dónde está el código; lo leen `scan` y la generación de código |
 | `includeTooling` | `false` | <span class="rup-pro-tag">Pro</span> | Busca puntos de entrada también en las carpetas `tools/`, `scripts/` y de benchmarks. Desde Pro 1.4 |
@@ -45,6 +48,7 @@ opcionales porque se aplican los valores por defecto que se indican más abajo.
 | `language.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Palabras técnicas que pertenecen al dominio, para que `check` no aconseje sobre ellas. Desde Pro 1.6 |
 | `privacy.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Valores que `check` admite en la documentación. Desde Pro 1.6 |
 | `writtenBy` | lo fija la CLI | <span class="rup-pro-tag">Pro</span> | Edición y versión que escribieron por última vez la documentación; lo fijan `init` e `index`. Desde Pro 1.6 |
+| `naming.existing` | ninguno | <span class="rup-pro-tag">Pro</span> | Nombres que el proyecto ya tenía. Sus hallazgos nunca hacen fallar. Consulta [Nombres](../pro/naming.md#existing). Desde Pro 2.1.0 |
 | `paths.*` | carpetas numeradas | <span class="rup-free-tag">Free</span> | Nombre de la carpeta de cada disciplina dentro de `outDir` |
 | `useCaseDir` | `use-cases` | <span class="rup-free-tag">Free</span> | Subcarpeta que contiene una carpeta por caso de uso |
 | `plantuml.url` | `http://127.0.0.1:8085` | <span class="rup-free-tag">Free</span> | Dirección del servidor PlantUML |

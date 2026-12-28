@@ -17,7 +17,7 @@ folder name in every discipline.
 | Verbs | `open`, `create`, `edit`, `delete`, `assign` / `unassign` to link (not `remove`); a domain verb when it says more | `approveOrder`, `retryPayment` |
 | Not allowed | `manage`, `handle`, `process`, `do`, or a noun alone | not `manageOrders`, not `orders` |
 | Use case in prose | With parentheses; folders, files and diagram identifiers without them | `createOrder()` |
-| Title | The same phrase in the document language | `Create order` |
+| Title | A verb phrase in the document language that says what the actor does. Since Pro 2.1.0 it need not repeat the verb of the identifier | `Change dashboard` |
 | Actor | Singular noun in PascalCase, not the job name of a real person | `Customer`, `Warehouse` |
 | Context state | UPPER_SNAKE_CASE, object and situation, never a verb; a plural noun for a list, a singular one for an item | `ORDERS_OPEN`, `ORDER_OPEN` |
 | Ends of a session, when the actor signs in | Fixed names | `SESSION_CLOSED`, `SYSTEM_AVAILABLE` |
@@ -32,8 +32,48 @@ folder name in every discipline.
 | Files | kebab-case, except use-case folders | `context-customer.puml` |
 | Diagram titles | `<Artifact> - <subject>` | `Context - Customer` |
 
-In an existing project, names already in use stay. `check` reports them as warnings, and
-renaming is a separate, explicit step.
+A use case named with `manage` says nothing: since Pro 2.1.0 the finding says to split it, one use
+case for each thing the actor does, such as `createOrder`, `editOrder` and `deleteOrder`.
+
+## Names the project already had { #existing }
+
+Since Pro 2.1.0, the names listed in `naming.existing` of `rup.config.json` are accepted: their
+findings are still printed among the warnings, and never fail, not even with `--strict`. Renaming
+stays a separate, explicit step.
+
+```json title="rup.config.json"
+{ "naming": { "existing": ["manageOrders"] } }
+```
+
+For a project that has no list yet and was not written by Pro 2.1.0 or later, [`migrate`](migration.md)
+lists the names outside the scheme and, with `--keep-names`, records them:
+
+```console
+RUP migrate
+RUP migrate --keep-names --write
+```
+
+The lines of the dry run that concern names:
+
+```text
+names outside the naming scheme, not recorded: rename them, or add --keep-names to accept them as they are: 1
+  - manageOrders
+```
+
+!!! warning "Before `index`"
+
+    `init` and `index` record the version that wrote the documentation. Once Pro 2.1.0 has done so,
+    `migrate` no longer offers the names: run `migrate --keep-names --write` first, or write
+    `naming.existing` by hand.
+
+`check` then says how many findings it accepts:
+
+```text
+advice: 2
+  - naming.existing in rup.config.json: 2 finding(s) accepted because of its 1 name(s); they never fail, so remove a name once it is renamed or to see it fail again
+```
+
+Remove a name once it is renamed.
 
 ## Related
 

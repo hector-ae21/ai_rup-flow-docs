@@ -120,6 +120,18 @@ RUP coverage --json
 añade una fila por cada uno sin cubrir. Un punto de entrada sin cubrir es un caso de uso
 que falta, una variante de otro o una exclusión que necesita un motivo.
 
+Desde Pro 2.1.0:
+
+- Una fila de `entry-points.csv` cuyo `location` es un `file:line` que existe cuenta como un punto de
+  entrada añadido a mano, para uno que el análisis no vio.
+- `kind` admite sinónimos de los tipos, y se informa de un tipo que no sea ninguno de ellos.
+- Cuando un proyecto tiene código y no se reconoce ningún punto de entrada, `coverage` y `check` dicen
+  que no se compara nada:
+
+```text
+warning: no entry point recognized in the code of src, which has 1 source file(s): nothing is compared; add a row with its file:line to entry-points.csv for each, or correct "codeRoot"
+```
+
 ## Qué informa check { #what-check-reports }
 
 `RUP check` informa de las transiciones de contexto sin caso de uso, los casos de uso que

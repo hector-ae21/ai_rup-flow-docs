@@ -16,6 +16,8 @@
       "language": "es,en,en-GB",
       "words": [
         "Arráncalo",
+        "serifa",
+        "spanish",
         "consérvalos",
         "redibujado",
         "subgrafo",
@@ -102,6 +104,7 @@
   ],
   "words": [
     "scrollwrap",
+    "svgfonts",
     "endmacro",
     "equalto",
     "labelledby",

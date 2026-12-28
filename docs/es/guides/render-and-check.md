@@ -32,6 +32,15 @@ Cada `name.puml` se convierte en un `name.svg` a su lado. Los diagramas que ya e
 usa `--force` para redibujarlo todo, o `--path <dir>` para renderizar una carpeta. Un
 fichero con varios bloques `@start…/@end…` genera `name-01.svg`, `name-02.svg`.
 
+Desde 1.5.0, cada fuente de un SVG termina en una familia genérica, con fuentes instaladas tan anchas
+como las que midió PlantUML, así que el texto conserva su forma cuando el diagrama se muestra como
+imagen. Una fuente que el servidor PlantUML no tiene se deja fuera, y `render` lo dice:
+
+```text
+warnings: 1
+  - the PlantUML server does not have the font "Inter": diagrams are measured with its default one and shown with Verdana or DejaVu Sans
+```
+
 ## Comprueba { #check }
 
 ```console
@@ -44,6 +53,8 @@ node scripts/rup.mjs check --root .
 | `unbalanced @start/@end` | La fuente de un diagrama está cortada | Completa la fuente |
 | `no rendered SVG` | Una fuente aún no tiene imagen | Ejecuta `render` |
 | `use-case index is stale` | Una ficha ha cambiado desde que se generó el índice | Ejecuta `index` |
+| `missing, ... has it`, `differ from` | Los árboles de dos [idiomas](languages-and-lines.md#what-check-compares) no coinciden | Pon al día el otro árbol |
+| `inherited from the base, cites` | Un [documento heredado](languages-and-lines.md#lines) cita un fichero que a esta línea le falta; es un consejo | Escribe ese documento en la línea |
 | `unresolved template placeholder` | Queda un `{{name}}` en un documento | Rellénalo |
 | `diagram not rendered yet` | Un documento enlaza la imagen de una fuente que no la tiene | Ejecuta `render` |
 | `not a recognised Mermaid diagram type` <span class="rup-pro-tag">Pro</span> | Una fuente `.mmd` no empieza por un tipo de diagrama | Corrige la primera línea |
@@ -67,6 +78,8 @@ node scripts/rup.mjs check --root .
 | `flow`, `branch`, `field` <span class="rup-pro-tag">Pro</span> | Un flujo alternativo o un campo de un wireframe se pierde por el camino | Consulta [Ramas y campos](../pro/flow-tracing.md) |
 | `the status panel is out of date` <span class="rup-pro-tag">Pro</span> | La documentación ha cambiado desde que `status` escribió el panel | Ejecuta `status` |
 | `cites ...` <span class="rup-pro-tag">Pro</span> | Una cita `path:line` nombra un fichero o una línea que no existe | Corrige la cita |
+| `is not in the rendered SVG`, `run into each other`, `is crossed by` <span class="rup-pro-tag">Pro</span> | El dibujo [pierde algo](../pro/drawing-review.md#what-a-drawing-loses) de lo que dice su fuente | Cambia la fuente y vuelve a dibujar |
+| `no entry point recognized` <span class="rup-pro-tag">Pro</span> | El proyecto tiene código y [no se ha encontrado ningún punto de entrada](../pro/use-case-discovery.md#entry-point-coverage) | Añade filas a `entry-points.csv` o corrige `codeRoot` |
 
 Desde Pro 2.0, en un proyecto con [perfil](../pro/profiles.md) se comprueban además sus
 [documentos del proyecto](../pro/project-documents.md).

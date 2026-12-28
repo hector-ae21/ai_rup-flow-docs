@@ -39,6 +39,16 @@ Arranca el servidor PlantUML, renderiza y lee la salida de `check`.
 
 <div class="site-card site-card--linked" markdown>
 
+## Idiomas y líneas de producto { #languages-and-product-lines }
+
+Un árbol por idioma, o solo lo que cambia una línea de producto.
+
+[Lee la guía](languages-and-lines.md)
+
+</div>
+
+<div class="site-card site-card--linked" markdown>
+
 ## Usar otro agente { #use-another-agent }
 
 Codex, Gemini, Cursor, Copilot, Windsurf, Cline y más.

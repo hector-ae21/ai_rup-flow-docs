@@ -17,7 +17,7 @@ conserva el mismo nombre de carpeta en todas las disciplinas.
 | Verbos | `open`, `create`, `edit`, `delete`, `assign` / `unassign` para vincular (no `remove`); un verbo del dominio cuando dice más | `approveOrder`, `retryPayment` |
 | No permitido | `manage`, `handle`, `process`, `do` o un sustantivo solo | ni `manageOrders` ni `orders` |
 | Caso de uso en prosa | Con paréntesis; las carpetas, los ficheros y los identificadores de diagramas, sin ellos | `createOrder()` |
-| Título | La misma frase en el idioma de los documentos | `Create order` |
+| Título | Una frase verbal en el idioma de los documentos que dice qué hace el actor. Desde Pro 2.1.0 no tiene que repetir el verbo del identificador | `Change dashboard` |
 | Actor | Sustantivo singular en PascalCase, no el nombre del puesto de una persona real | `Customer`, `Warehouse` |
 | Estado de contexto | UPPER_SNAKE_CASE, objeto y situación, nunca un verbo; sustantivo en plural para una lista y en singular para un elemento | `ORDERS_OPEN`, `ORDER_OPEN` |
 | Extremos de una sesión, cuando el actor se identifica | Nombres fijos | `SESSION_CLOSED`, `SYSTEM_AVAILABLE` |
@@ -32,8 +32,48 @@ conserva el mismo nombre de carpeta en todas las disciplinas.
 | Ficheros | kebab-case, salvo las carpetas de casos de uso | `context-customer.puml` |
 | Títulos de diagramas | `<Artifact> - <subject>` | `Context - Customer` |
 
-En un proyecto existente, los nombres que ya se usan se quedan. `check` los señala como
-avisos, y renombrar es un paso aparte y explícito.
+Un caso de uso nombrado con `manage` no dice nada: desde Pro 2.1.0 el hallazgo indica que se divida,
+un caso de uso por cada cosa que hace el actor, como `createOrder`, `editOrder` y `deleteOrder`.
+
+## Nombres que el proyecto ya tenía { #existing }
+
+Desde Pro 2.1.0, los nombres listados en `naming.existing` de `rup.config.json` se aceptan: sus
+hallazgos siguen apareciendo entre los avisos y nunca hacen fallar, ni siquiera con `--strict`.
+Renombrar sigue siendo un paso aparte y explícito.
+
+```json title="rup.config.json"
+{ "naming": { "existing": ["manageOrders"] } }
+```
+
+En un proyecto que todavía no tiene lista y que no lo ha escrito Pro 2.1.0 o posterior,
+[`migrate`](migration.md) lista los nombres fuera del esquema y, con `--keep-names`, los registra:
+
+```console
+RUP migrate
+RUP migrate --keep-names --write
+```
+
+Las líneas de la simulación que tratan de los nombres:
+
+```text
+names outside the naming scheme, not recorded: rename them, or add --keep-names to accept them as they are: 1
+  - manageOrders
+```
+
+!!! warning "Antes de `index`"
+
+    `init` e `index` registran la versión que escribió la documentación. Cuando Pro 2.1.0 ya lo ha
+    hecho, `migrate` deja de ofrecer los nombres: ejecuta antes `migrate --keep-names --write`, o
+    escribe `naming.existing` a mano.
+
+Después, `check` dice cuántos hallazgos acepta:
+
+```text
+advice: 2
+  - naming.existing in rup.config.json: 2 finding(s) accepted because of its 1 name(s); they never fail, so remove a name once it is renamed or to see it fail again
+```
+
+Quita un nombre cuando ya esté renombrado.
 
 ## Relacionado { #related }
 

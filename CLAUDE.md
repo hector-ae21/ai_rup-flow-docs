@@ -65,7 +65,7 @@ How the command is put together:
 ## Branches and pull requests
 
 - Never commit or push to `v0.x` or `gh-pages` directly (a push to `v0.x` publishes the site).
-- Documentation of a skill release goes on one branch with the same name as the skill's release branch (`release/pro-<version>`, created from `v0.x`). It gets one pull request, opened when the release is complete, linked to the skill's pull request.
+- Documentation of a skill release goes on one branch created from `v0.x`, `release/pro-<version>` (the skill's own branch may be named differently). It gets one pull request, opened when the release is complete, linked to the skill's pull request.
 - Claude creates and merges the pull request with `gh`, in the name of the owner, only when every check has passed.
 
 ## Scope

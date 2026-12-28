@@ -44,8 +44,8 @@ diagrams are skipped.
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML diagram of the components of the CLI" tabindex="0" markdown>
 
-![The argument parser feeds the configuration loader, which feeds the commands; the commands use the edition loader, the use-case module, the PlantUML client and the instruction writer; the edition loader loads the Pro extension when it exists](../../assets/diagrams/light/cli-components.svg#only-light)
-![The argument parser feeds the configuration loader, which feeds the commands; the commands use the edition loader, the use-case module, the PlantUML client and the instruction writer; the edition loader loads the Pro extension when it exists](../../assets/diagrams/dark/cli-components.svg#only-dark)
+![The argument parser feeds the configuration loader, which feeds the commands; the commands use the edition loader, the use-case, language and tree modules, the PlantUML client, the font stacks and the instruction writer; the edition loader loads the Pro extension when it exists](../../assets/diagrams/light/cli-components.svg#only-light)
+![The argument parser feeds the configuration loader, which feeds the commands; the commands use the edition loader, the use-case, language and tree modules, the PlantUML client, the font stacks and the instruction writer; the edition loader loads the Pro extension when it exists](../../assets/diagrams/dark/cli-components.svg#only-dark)
 
 </div>
 
@@ -56,7 +56,10 @@ diagrams are skipped.
 | Commands | One function per command | A command can change without touching the others |
 | `edition.mjs` | Detects the edition, loads the extension, prints Pro notices | The single point where the two editions differ |
 | `usecases.mjs` | Reads the use-case cards and builds the index and the navigation | Shared by `new use-case`, `index` and `check` |
+| `language.mjs` | The words of the documents in each language, written and read | Keeps the commands independent of the language |
+| `trees.mjs` | The trees of each language, their comparison and the view of a line with a base | Only place that knows a project may span several folders |
 | `plantuml.mjs` | Sends a source to the server and checks that an SVG came back | The only code that speaks HTTP |
+| `svgfonts.mjs` | Ends every font of a drawn SVG in a generic family | An image cannot load web fonts |
 | `instructions.mjs` | Writes the block that agents without skills read | Isolates the list of agent targets |
 | `scripts/pro` | Themes, Mermaid, explorer, use-case diagrams and code scan | Exists only in the Pro package |
 

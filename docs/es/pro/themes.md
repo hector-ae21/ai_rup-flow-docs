@@ -121,6 +121,11 @@ detiene el renderizado con un mensaje.
 | `theme.fontSize` | `--font-size` | `14` |
 | `theme.roundCorner` | ninguno | `6` |
 
+Desde 1.5.0, el SVG termina cada fuente tipográfica en una familia genérica, y una que el servidor
+PlantUML no tiene se deja fuera con un aviso; consulta
+[Renderiza](../guides/render-and-check.md#render). Desde Pro 2.1.0, las etiquetas de transición de los
+diagramas de estados se parten en líneas, salvo que la fuente fije `maxMessageSize`.
+
 ## Reglas para el código fuente { #rules-for-sources }
 
 - Nunca escribas en un diagrama colores, líneas de color `skinparam`, bloques init ni

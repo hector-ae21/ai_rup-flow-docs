@@ -32,6 +32,15 @@ Each `name.puml` becomes `name.svg` next to it. Up-to-date diagrams are skipped;
 use `--force` to redraw everything, or `--path <dir>` to render one folder. A
 file with several `@start…/@end…` blocks produces `name-01.svg`, `name-02.svg`.
 
+Since 1.5.0 every font of an SVG ends in a generic family, with installed fonts as wide as the ones
+PlantUML measured, so the text keeps its shape when the diagram is shown as an image. A font the
+PlantUML server does not have is left out, and `render` says so:
+
+```text
+warnings: 1
+  - the PlantUML server does not have the font "Inter": diagrams are measured with its default one and shown with Verdana or DejaVu Sans
+```
+
 ## Check
 
 ```console
@@ -44,6 +53,8 @@ node scripts/rup.mjs check --root .
 | `unbalanced @start/@end` | A diagram source is cut off | Complete the source |
 | `no rendered SVG` | A source has no image yet | Run `render` |
 | `use-case index is stale` | A card changed since the index was generated | Run `index` |
+| `missing, ... has it`, `differ from` | The trees of two [languages](languages-and-lines.md#what-check-compares) do not match | Bring the other tree up to date |
+| `inherited from the base, cites` | An [inherited document](languages-and-lines.md#lines) cites a file this line lacks; advice | Write that document in the line |
 | `unresolved template placeholder` | A `{{name}}` is still in a document | Fill it in |
 | `diagram not rendered yet` | A document links the image of a source that has none | Run `render` |
 | `not a recognised Mermaid diagram type` <span class="rup-pro-tag">Pro</span> | A `.mmd` source does not start with a diagram type | Fix the first line |
@@ -67,6 +78,8 @@ node scripts/rup.mjs check --root .
 | `flow`, `branch`, `field` <span class="rup-pro-tag">Pro</span> | An alternative flow or a wireframe input gets lost on the way | See [Branches and fields](../pro/flow-tracing.md) |
 | `the status panel is out of date` <span class="rup-pro-tag">Pro</span> | The documentation changed since `status` wrote the panel | Run `status` |
 | `cites ...` <span class="rup-pro-tag">Pro</span> | A `path:line` citation names a file or a line that is not there | Correct the citation |
+| `is not in the rendered SVG`, `run into each other`, `is crossed by` <span class="rup-pro-tag">Pro</span> | The drawing [loses something](../pro/drawing-review.md#what-a-drawing-loses) its source says | Change the source and render again |
+| `no entry point recognized` <span class="rup-pro-tag">Pro</span> | The project has code and [no entry point was found](../pro/use-case-discovery.md#entry-point-coverage) | Add rows to `entry-points.csv` or correct `codeRoot` |
 
 Since Pro 2.0 a project with a [profile](../pro/profiles.md) is also checked for its
 [project documents](../pro/project-documents.md).

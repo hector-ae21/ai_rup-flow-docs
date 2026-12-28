@@ -32,7 +32,7 @@ o condicional es `extends`, declarado por la ficha que extiende.
 ## Mantén el índice al día { #keep-the-index-fresh }
 
 El `README.md` de requisitos contiene una tabla generada entre los marcadores
-`rup-flow:use-cases`. Después de editar el front matter de una ficha, ejecuta:
+`use-cases:start` / `use-cases:end`. Después de editar el front matter de una ficha, ejecuta:
 
 ```console
 node scripts/rup.mjs index --root .

@@ -84,6 +84,10 @@ RUP check
 - Files that rup-flow did not write, which stay in their folder and are listed.
 - Mermaid diagrams, which stay in their own file.
 
+Since Pro 2.1.0, names outside the [naming scheme](naming.md) are listed and not changed.
+`--keep-names` records them in `naming.existing`, so that they never fail `check`; see
+[Names the project already had](naming.md#existing).
+
 ## What is left for you
 
 The report lists it under `left for you`:

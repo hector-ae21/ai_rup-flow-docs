@@ -21,6 +21,17 @@ carpeta, así que actualizarla nunca reescribe tus documentos.
 
 En Claude en la web, sube el ZIP nuevo en **Customize → Skills**.
 
+!!! warning "Pasar a rup-flow 1.5 y Pro 2.1"
+
+    El primer `render` vuelve a dibujar todos los diagramas, con las fuentes nuevas. Los documentos
+    generados ya no nombran la herramienta: los marcadores antiguos del índice se leen, e `index` los
+    sustituye.
+
+    <span class="rup-pro-tag">Pro</span> Para conservar los nombres que ya tiene tu proyecto, ejecuta
+    `migrate --keep-names --write` **antes** de `index`; consulta
+    [Nombres que el proyecto ya tenía](../pro/naming.md#existing). `check --strict` puede fallar hasta que
+    se resuelvan los nuevos [avisos de dibujo](../pro/drawing-review.md#what-a-drawing-loses).
+
 !!! warning "Pasar a Pro 2.0"
 
     <span class="rup-pro-tag">Pro</span> Un proyecto documentado con 1.x sigue funcionando. Algunas referencias de

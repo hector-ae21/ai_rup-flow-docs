@@ -85,6 +85,10 @@ RUP check
 - Los ficheros que rup-flow no escribió, que se quedan en su carpeta y se listan.
 - Los diagramas de Mermaid, que siguen en su propio fichero.
 
+Desde Pro 2.1.0, los nombres fuera del [esquema de nombres](naming.md) se listan y no se cambian.
+`--keep-names` los registra en `naming.existing`, para que nunca hagan fallar `check`; consulta
+[Nombres que el proyecto ya tenía](naming.md#existing).
+
 ## Qué queda para ti { #what-is-left-for-you }
 
 El informe lo lista en `left for you`:

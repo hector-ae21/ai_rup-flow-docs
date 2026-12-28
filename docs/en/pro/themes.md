@@ -121,6 +121,10 @@ with a message.
 | `theme.fontSize` | `--font-size` | `14` |
 | `theme.roundCorner` | none | `6` |
 
+Since 1.5.0 the SVG ends each font in a generic family, and a font the PlantUML server does not have is
+left out with a warning; see [Render](../guides/render-and-check.md#render). Since Pro 2.1.0 the
+transition labels of statecharts are wrapped, unless the source sets `maxMessageSize`.
+
 ## Rules for sources
 
 - Never write colors, `skinparam` color lines, init blocks or `classDef` colors into a

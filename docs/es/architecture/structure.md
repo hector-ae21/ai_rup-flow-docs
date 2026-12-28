@@ -44,8 +44,8 @@ para omitir los diagramas que no han cambiado.
 
 <div class="site-diagram" role="region" aria-label="Diagrama UML desplazable de los componentes de la CLI" tabindex="0" markdown>
 
-![El analizador de argumentos alimenta al cargador de configuración, que alimenta a los comandos; los comandos usan el cargador de ediciones, el módulo de casos de uso, el cliente de PlantUML y el escritor de instrucciones; el cargador de ediciones carga la extensión Pro cuando existe](../../assets/diagrams/light/cli-components.svg#only-light)
-![El analizador de argumentos alimenta al cargador de configuración, que alimenta a los comandos; los comandos usan el cargador de ediciones, el módulo de casos de uso, el cliente de PlantUML y el escritor de instrucciones; el cargador de ediciones carga la extensión Pro cuando existe](../../assets/diagrams/dark/cli-components.svg#only-dark)
+![El analizador de argumentos alimenta al cargador de configuración, que alimenta a los comandos; los comandos usan el cargador de ediciones, los módulos de casos de uso, de idiomas y de árboles, el cliente de PlantUML, las pilas de fuentes y el escritor de instrucciones; el cargador de ediciones carga la extensión Pro cuando existe](../../assets/diagrams/light/cli-components.svg#only-light)
+![El analizador de argumentos alimenta al cargador de configuración, que alimenta a los comandos; los comandos usan el cargador de ediciones, los módulos de casos de uso, de idiomas y de árboles, el cliente de PlantUML, las pilas de fuentes y el escritor de instrucciones; el cargador de ediciones carga la extensión Pro cuando existe](../../assets/diagrams/dark/cli-components.svg#only-dark)
 
 </div>
 
@@ -56,7 +56,10 @@ para omitir los diagramas que no han cambiado.
 | Comandos | Una función por comando | Un comando puede cambiar sin tocar los demás |
 | `edition.mjs` | Detecta la edición, carga la extensión e imprime los avisos de Pro | El único punto en el que difieren las dos ediciones |
 | `usecases.mjs` | Lee las fichas de casos de uso y construye el índice y la navegación | Lo comparten `new use-case`, `index` y `check` |
+| `language.mjs` | Las palabras de los documentos en cada idioma, al escribir y al leer | Mantiene los comandos independientes del idioma |
+| `trees.mjs` | Los árboles de cada idioma, su comparación y la vista de una línea con base | El único sitio que sabe que un proyecto puede ocupar varias carpetas |
 | `plantuml.mjs` | Envía un fuente al servidor y comprueba que ha vuelto un SVG | El único código que habla HTTP |
+| `svgfonts.mjs` | Termina cada fuente de un SVG dibujado en una familia genérica | Una imagen no puede cargar fuentes web |
 | `instructions.mjs` | Escribe el bloque que leen los agentes sin skills | Aísla la lista de agentes de destino |
 | `scripts/pro` | Temas, Mermaid, explorador, diagramas de casos de uso y análisis del código | Solo existe en el paquete Pro |
 
