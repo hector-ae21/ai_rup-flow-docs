@@ -85,8 +85,8 @@ after a card's front matter changes, and `check` warns when it is stale.
 | `package` | Groups related use cases inside the boundary |
 | `includes`, `extends` | Drawn as `<<include>>` and `<<extend>>` relations |
 
-An actor is linked only to the use cases that no other use case of that actor includes,
-as is usual in use-case diagrams.
+An actor is not linked to a use case it reaches through another of its own: one that another
+includes, or one that extends another. Every actor keeps at least one link. Since Pro 2.0.1.
 
 ## Checklist before marking `reviewed`
 

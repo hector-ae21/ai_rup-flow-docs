@@ -9,6 +9,18 @@ Cambios de la skill gratuita. El formato sigue [Keep a Changelog](https://keepac
 
 ## Sin publicar { #unreleased }
 
+## 1.4.1
+
+### Añadido
+
+- `new use-case` admite `--origin requirements|code|diagram`, o `origin` de la configuración; un caso de uso que sale del código lo tiene como fuente de verdad.
+
+### Corregido
+
+- `server health` arrancaba el servidor: `server up`, `down` y `health` hacen lo que dicen y cualquier otra acción se rechaza. `health` sigue funcionando.
+- `init` escribe un `--code-root` absoluto como una ruta relativa al proyecto, y avisa cuando no puede.
+- `render` escribe una vista PNG que falta aunque el SVG esté al día.
+
 ## 1.4.0
 
 ### Añadido

@@ -37,6 +37,7 @@ optional because the defaults below apply.
 | `project` | folder name | <span class="rup-free-tag">Free</span> | Name used in titles |
 | `outDir` | `docs/rup` | <span class="rup-free-tag">Free</span> | Root of the documentation, relative to the project root |
 | `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Language of the documents. File names, IDs, front-matter keys and PlantUML identifiers stay in English |
+| `origin` | `requirements` | <span class="rup-free-tag">Free</span> | Origin of the new use cases: `requirements`, `code` or `diagram`. <span class="rup-pro-tag">Pro</span>: `init` sets `code` when it finds source files. Since 1.4.1 |
 | `codeRoot` | `.`; `init` writes `src` when it exists | <span class="rup-pro-tag">Pro</span> | Where the code lives; read by `scan` and by code generation |
 | `includeTooling` | `false` | <span class="rup-pro-tag">Pro</span> | Also scan the `tools/`, `scripts/` and benchmark folders for entry points. Since Pro 1.4 |
 | `profile` | none; `init` sets it on a new project | <span class="rup-pro-tag">Pro</span> | `essential`, `complete` or `large`: what is written and what `check` asks for. Change it with `migrate --profile`, which also adapts the files. See [Profiles](../pro/profiles.md). Since Pro 2.0 |

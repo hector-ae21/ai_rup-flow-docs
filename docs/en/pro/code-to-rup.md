@@ -50,7 +50,8 @@ Use rup-flow-pro to reverse engineer src/ into docs/rup, in English.
   rule exists, is a question.
 - Dead code, TODOs and inconsistent behaviour are findings in the audit, not silent fixes
   in the model.
-- It cites `path:line` instead of pasting code.
+- It cites `path:line` instead of pasting code. Since Pro 2.0.1, `check` verifies that the file
+  and the line exist.
 - It reads files fully before describing them; it never describes from names alone.
 - On large code bases it works module by module and keeps a coverage list of what was and
   was not read.

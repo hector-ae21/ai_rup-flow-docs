@@ -12,13 +12,14 @@ skill and states which one:
 
 ```console
 RUP version
-rup-flow Pro 2.0.0 (built on rup-flow free 1.4.0)
+rup-flow Pro 2.0.1 (built on rup-flow free 1.4.1)
 ```
 
 ## Compatibility
 
 | Pro | Contains free | Documentation line |
 | --- | --- | --- |
+| 2.0.1 | 1.4.1 | 1.4 |
 | 2.0.0 | 1.4.0 | 1.4 |
 | 1.6.1 | 1.3.0 | 1.3 |
 | 1.6.0 | 1.3.0 | 1.3 |
@@ -36,6 +37,32 @@ on the line of the free version it contains. Pages and rows marked
 after Pro 1.0.
 
 ## Pro changelog
+
+### 2.0.1
+
+Built on rup-flow free 1.4.1.
+
+#### Added
+
+- `--origin` for new use cases and `origin` in the config; `init` sets it to `code` when it finds source files.
+- `*/name` claims an export of every module of a [library](use-case-discovery.md#libraries).
+- `check` reports the [`path:line` citations](../guides/render-and-check.md#what-the-documents-say) that name a missing file or line, as errors with `--strict`.
+- `check` advises on the relation labels that PlantUML leaves out of a [diagram](drawing-review.md).
+
+#### Changed
+
+- An export of a library subpath is an entry point of its own, named `subpath/name`; exported objects and computed constants count. A claim by the bare name still works when only one export has it.
+
+#### Fixed
+
+- A library was not recognized when the code root was outside the project or below its `package.json`, and `scan` listed no manifest there.
+- A library that ships a command keeps its exports.
+- A command table with a type annotation or with commands of several words was missed.
+- Use-case diagrams could leave an actor without any link, and linked an actor to the extending use case instead of its base.
+- The drawing review missed texts that partly cover each other.
+- `render --outputs svg,png` wrote no PNG when the SVG was up to date.
+- With the `essential` profile, `scan --write` no longer creates `04-implementation/`, and the agent no longer asks for documents the profile lacks.
+- `server health` started the server.
 
 ### 2.0.0
 

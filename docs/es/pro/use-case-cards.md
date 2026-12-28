@@ -87,8 +87,8 @@ desactualizado.
 | `package` | Agrupa los casos de uso relacionados dentro de la frontera |
 | `includes`, `extends` | Se dibujan como relaciones `<<include>>` y `<<extend>>` |
 
-Un actor solo se une a los casos de uso que ningún otro caso de uso de ese actor incluye,
-como es habitual en los diagramas de casos de uso.
+Un actor no se une a un caso de uso al que llega a través de otro de los suyos: uno que otro
+incluye, o uno que extiende a otro. Todo actor conserva al menos un enlace. Desde Pro 2.0.1.
 
 ## Lista de comprobación antes de marcar `reviewed` { #checklist-before-marking-reviewed }
 

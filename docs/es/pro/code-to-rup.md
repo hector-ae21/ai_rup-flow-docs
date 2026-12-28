@@ -53,7 +53,8 @@ Use rup-flow-pro to reverse engineer src/ into docs/rup, in English.
   qué existe una regla, es una pregunta.
 - El código muerto, los TODO y el comportamiento incoherente son hallazgos de la auditoría, no
   correcciones silenciosas en el modelo.
-- Cita `path:line` en lugar de pegar código.
+- Cita `path:line` en lugar de pegar código. Desde Pro 2.0.1, `check` verifica que el fichero y
+  la línea existen.
 - Lee los ficheros enteros antes de describirlos; nunca describe solo a partir de los nombres.
 - En bases de código grandes trabaja módulo a módulo y mantiene una lista de cobertura de lo
   que se ha leído y lo que no.

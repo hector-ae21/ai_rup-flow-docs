@@ -37,6 +37,7 @@ opcionales porque se aplican los valores por defecto que se indican más abajo.
 | `project` | nombre de la carpeta | <span class="rup-free-tag">Free</span> | Nombre usado en los títulos |
 | `outDir` | `docs/rup` | <span class="rup-free-tag">Free</span> | Raíz de la documentación, relativa a la raíz del proyecto |
 | `docLanguage` | `en` | <span class="rup-free-tag">Free</span> | Idioma de los documentos. Los nombres de fichero, los ID, las claves del front matter y los identificadores de PlantUML se quedan en inglés |
+| `origin` | `requirements` | <span class="rup-free-tag">Free</span> | Origen de los casos de uso nuevos: `requirements`, `code` o `diagram`. <span class="rup-pro-tag">Pro</span>: `init` fija `code` cuando encuentra ficheros de código. Desde 1.4.1 |
 | `codeRoot` | `.`; `init` escribe `src` cuando existe | <span class="rup-pro-tag">Pro</span> | Dónde está el código; lo leen `scan` y la generación de código |
 | `includeTooling` | `false` | <span class="rup-pro-tag">Pro</span> | Busca puntos de entrada también en las carpetas `tools/`, `scripts/` y de benchmarks. Desde Pro 1.4 |
 | `profile` | ninguno; `init` lo fija en un proyecto nuevo | <span class="rup-pro-tag">Pro</span> | `essential`, `complete` o `large`: qué se escribe y qué pide `check`. Cámbialo con `migrate --profile`, que además adapta los ficheros. Consulta [Perfiles](../pro/profiles.md). Desde Pro 2.0 |

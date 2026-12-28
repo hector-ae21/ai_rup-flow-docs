@@ -89,6 +89,19 @@ biblioteca de JavaScript o TypeScript desde los módulos nombrados en `exports`,
 `module` o `types` de su `package.json`; un fichero compilado se relaciona con su código. Un
 paquete marcado como `private` no es una biblioteca, y los tipos exportados quedan fuera.
 
+Desde Pro 2.0.1, una exportación de un `subpath` del paquete es un punto de entrada propio, con el
+nombre `subpath/name`; una exportación de la raíz conserva su nombre solo. Los objetos y las
+constantes calculadas que se exportan también cuentan; las cadenas y los números literales, no.
+Una referencia por el nombre solo sigue valiendo cuando una única exportación lo tiene, y
+`*/name` reclama la exportación `name` de todos los módulos:
+
+```yaml
+entryPoints: "*/errorHandler"
+```
+
+Pon entre comillas un valor que empiece por `*`. Cuando varias exportaciones comparten un nombre,
+`check` pide una de ellas o `*/name`.
+
 Enlaza cada punto de entrada con su caso de uso en uno de dos sitios:
 
 - la clave `entryPoints` del front matter de la ficha de requisitos, por ejemplo
