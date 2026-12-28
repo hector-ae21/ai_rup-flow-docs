@@ -45,6 +45,10 @@ with the same path in `docs/es/`, with the same code blocks; a test checks it.
 The navigation titles are translated in `mkdocs.yml` and the texts of the
 templates in `overrides/partials/strings.html`.
 
+An English address opens the Spanish page for a browser that prefers Spanish; a
+choice made in the language menu wins and holds for every site under
+`hector-ae21.github.io`.
+
 ## Rules
 
 - Document released behaviour of both editions, in detail.
