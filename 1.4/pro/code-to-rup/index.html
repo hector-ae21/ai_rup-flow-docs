@@ -3525,7 +3525,8 @@ documentation set as for a new system, but every statement describes what the co
   rule exists, is a question.</li>
 <li>Dead code, TODOs and inconsistent behaviour are findings in the audit, not silent fixes
   in the model.</li>
-<li>It cites <code>path:line</code> instead of pasting code.</li>
+<li>It cites <code>path:line</code> instead of pasting code. Since Pro 2.0.1, <code>check</code> verifies that the file
+  and the line exist.</li>
 <li>It reads files fully before describing them; it never describes from names alone.</li>
 <li>On large code bases it works module by module and keeps a coverage list of what was and
   was not read.</li>

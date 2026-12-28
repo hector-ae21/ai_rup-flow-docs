@@ -3626,6 +3626,15 @@ otro punto de entrada, <code>scan</code> y <code>coverage</code> toman las funci
 biblioteca de JavaScript o TypeScript desde los módulos nombrados en <code>exports</code>, <code>main</code>,
 <code>module</code> o <code>types</code> de su <code>package.json</code>; un fichero compilado se relaciona con su código. Un
 paquete marcado como <code>private</code> no es una biblioteca, y los tipos exportados quedan fuera.</p>
+<p>Desde Pro 2.0.1, una exportación de un <code>subpath</code> del paquete es un punto de entrada propio, con el
+nombre <code>subpath/name</code>; una exportación de la raíz conserva su nombre solo. Los objetos y las
+constantes calculadas que se exportan también cuentan; las cadenas y los números literales, no.
+Una referencia por el nombre solo sigue valiendo cuando una única exportación lo tiene, y
+<code>*/name</code> reclama la exportación <code>name</code> de todos los módulos:</p>
+<div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">entryPoints</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;*/errorHandler&quot;</span>
+</span></code></pre></div>
+<p>Pon entre comillas un valor que empiece por <code>*</code>. Cuando varias exportaciones comparten un nombre,
+<code>check</code> pide una de ellas o <code>*/name</code>.</p>
 <p>Enlaza cada punto de entrada con su caso de uso en uno de dos sitios:</p>
 <ul>
 <li>la clave <code>entryPoints</code> del front matter de la ficha de requisitos, por ejemplo
@@ -3634,9 +3643,9 @@ paquete marcado como <code>private</code> no es una biblioteca, y los tipos expo
   <code>entry_point,kind,location,use_case,reason</code>. Un punto de entrada excluido, como una
   comprobación de salud, tiene un motivo y ningún caso de uso.</li>
 </ul>
-<div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="go">RUP coverage</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="go">RUP coverage --write</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="go">RUP coverage --json</span>
+<div class="highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="go">RUP coverage</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="go">RUP coverage --write</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="go">RUP coverage --json</span>
 </span></code></pre></div>
 <p><code>coverage</code> muestra los puntos de entrada cubiertos, excluidos y sin cubrir. <code>--write</code>
 añade una fila por cada uno sin cubrir. Un punto de entrada sin cubrir es un caso de uso

@@ -3543,7 +3543,8 @@
 <ul>
 <li>Los actores quedan fuera del límite del sistema; los paquetes agrupan dentro de él los casos de uso relacionados.</li>
 <li>Las relaciones <code>include</code> y <code>extend</code> salen del front matter de las fichas. <code>include</code> es solo para el comportamiento que se ejecuta siempre; el comportamiento opcional o condicional es <code>extend</code>, declarado por la ficha que extiende.</li>
-<li>Un actor solo se enlaza con los casos de uso que ningún otro caso de uso de ese actor incluye.</li>
+<li>Un actor no se une a un caso de uso al que llega a través de otro de los suyos: uno que otro
+  incluye, o uno que extiende a otro. Todo actor conserva al menos un enlace. Desde Pro 2.0.1.</li>
 <li><code>RUP index</code> lo vuelve a generar a partir de las fichas: no lo edites nunca a mano.</li>
 </ul>
 <h2 id="large-sets">Conjuntos grandes<a class="headerlink" href="#large-sets" title="Permanent link">&para;</a></h2>

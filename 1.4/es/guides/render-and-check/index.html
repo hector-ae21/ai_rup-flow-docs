@@ -3501,6 +3501,7 @@
 </span></code></pre></div>
 <p><code>health</code> renderiza un diagrama de prueba y muestra <code>OK</code> cuando el servidor se puede usar. Detén
 el servidor con <code>server down</code>.</p>
+<p>Desde 1.4.1, <code>server health</code> hace lo mismo que <code>health</code>.</p>
 <p>El contenedor publica su puerto solo en <code>127.0.0.1</code> y se ejecuta con el perfil de
 seguridad <code>SANDBOX</code>, que bloquea el acceso a ficheros y URL desde los diagramas.</p>
 <h2 id="render">Renderiza<a class="headerlink" href="#render" title="Permanent link">&para;</a></h2>
@@ -3651,6 +3652,11 @@ fichero con varios bloques <code>@start…/@end…</code> genera <code>name-01.s
 <td>La documentación ha cambiado desde que <code>status</code> escribió el panel</td>
 <td>Ejecuta <code>status</code></td>
 </tr>
+<tr>
+<td><code>cites ...</code> <span class="rup-pro-tag">Pro</span></td>
+<td>Una cita <code>path:line</code> nombra un fichero o una línea que no existe</td>
+<td>Corrige la cita</td>
+</tr>
 </tbody>
 </table>
 <p>Desde Pro 2.0, en un proyecto con <a href="../../pro/profiles/">perfil</a> se comprueban además sus
@@ -3669,6 +3675,9 @@ fichero con varios bloques <code>@start…/@end…</code> genera <code>name-01.s
 <li><strong>Lenguaje.</strong> Requisitos y análisis dicen qué, no cómo. Los protocolos, almacenes de datos,
   frameworks y nombres de fichero que aparezcan en ellos son un consejo; pon en <code>language.ignore</code>
   las palabras que pertenezcan a tu dominio.</li>
+<li><strong>Citas.</strong> Desde Pro 2.0.1, cada cita <code>path:line</code> o <code>path:line-line</code> se busca desde la raíz del
+  código, el proyecto y el repositorio del código. Un fichero o una línea que faltan son un
+  consejo, y un error con <code>--strict</code>. No se verifica nada cuando la raíz del código no está.</li>
 <li><strong>Versión.</strong> <code>init</code> e <code>index</code> registran la edición y la versión en <code>writtenBy</code>. La documentación
   escrita por una versión anterior recibe el consejo de ejecutar <code>index</code>.</li>
 <li><strong>Diagramas.</strong> Un estado de contexto con más de dos transiciones de vuelta a sí mismo, y una

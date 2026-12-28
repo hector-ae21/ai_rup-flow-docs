@@ -3625,6 +3625,14 @@ for dispatch built at run time and route prefixes set elsewhere. The <code>tools
 exports, from the modules named in <code>exports</code>, <code>main</code>, <code>module</code> or <code>types</code> of its
 <code>package.json</code>; a built file is traced back to its source. A package marked <code>private</code> is not a
 library, and exported types are left out.</p>
+<p>Since Pro 2.0.1 an export of a subpath of the package is an entry point of its own, named
+<code>subpath/name</code>; an export of the root keeps its bare name. Exported objects and computed
+constants count too, literal strings and numbers do not. A claim by the bare name still works
+when only one export has it, and <code>*/name</code> claims the export <code>name</code> of every module:</p>
+<div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">entryPoints</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;*/errorHandler&quot;</span>
+</span></code></pre></div>
+<p>Quote a value that starts with <code>*</code>. When several exports share a bare name, <code>check</code> asks for one
+of them or for <code>*/name</code>.</p>
 <p>Link each entry point to its use case in one of two places:</p>
 <ul>
 <li>the <code>entryPoints</code> key in the front matter of the requirements card, for example
@@ -3633,9 +3641,9 @@ library, and exported types are left out.</p>
   <code>entry_point,kind,location,use_case,reason</code>. An entry point left out, such as a health
   check, has a reason and no use case.</li>
 </ul>
-<div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="go">RUP coverage</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="go">RUP coverage --write</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="go">RUP coverage --json</span>
+<div class="highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="go">RUP coverage</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="go">RUP coverage --write</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="go">RUP coverage --json</span>
 </span></code></pre></div>
 <p><code>coverage</code> shows the covered, excluded and uncovered entry points. <code>--write</code> adds a row
 for each uncovered one. An uncovered entry point is a missing use case, a variant of one,

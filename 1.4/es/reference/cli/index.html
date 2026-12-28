@@ -3861,9 +3861,9 @@ terminan con el código <code>1</code>.</p>
 <td>Añade o actualiza el bloque de rup-flow en un fichero de instrucciones de agente.</td>
 </tr>
 <tr>
-<td><code>server up</code> / <code>server down</code></td>
+<td><code>server up</code> / <code>server down</code> / <code>server health</code></td>
 <td><span class="rup-free-tag">Free</span></td>
-<td>Arranca o detiene el contenedor de PlantUML.</td>
+<td>Arranca o detiene el contenedor de PlantUML, o verifica que renderiza.</td>
 </tr>
 <tr>
 <td><code>health</code></td>
@@ -4011,6 +4011,9 @@ hay <code>rup.config.json</code>: ejecuta antes <code>init</code> en la raíz de
 <div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="go">RUP init --out docs/rup --lang es --project shop</span>
 </span></code></pre></div>
 <p>Sin <code>--code-root</code>, <code>codeRoot</code> es <code>src</code> cuando esa carpeta existe.</p>
+<p>Un <code>--code-root</code> absoluto se escribe como una ruta relativa al proyecto, para que la
+configuración se pueda compartir. Cuando no es posible, porque el código está en otra
+unidad, <code>init</code> avisa. Desde 1.4.1.</p>
 <p>Crea la configuración y el esqueleto. Los ficheros que ya existen se omiten. El informe
 enumera lo que se ha creado; en la edición gratuita indica además cuántos artefactos hay
 disponibles en Pro.</p>
@@ -4020,6 +4023,9 @@ el motivo. Un proyecto creado sin perfil sigue sin él. Cuando <code>rup.config.
 <code>--profile</code> con un perfil distinto del suyo, o cuando no tiene ninguno, no escribe nada, sale
 con el código <code>1</code> y remite a <code>migrate --profile</code>. Una biblioteca nueva recibe
 <code>interface: api</code>.</p>
+<p><span class="rup-pro-tag">Pro</span> Desde Pro 2.0.1, en un proyecto nuevo en el que encuentra ficheros de código, <code>init</code>
+fija <code>origin: code</code> salvo que se indique otro origen. Usa <code>--origin requirements</code> cuando
+los requisitos van primero.</p>
 <h2 id="new-use-case"><code>new use-case</code><a class="headerlink" href="#new-use-case" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="go">RUP new use-case createOrder --title &quot;Create order&quot; --actor Customer --package Ordering --goal &quot;Place an order&quot;</span>
 </span></code></pre></div>
@@ -4064,6 +4070,10 @@ con el código <code>1</code> y remite a <code>migrate --profile</code>. Una bib
 <td>Fuerza el identificador en lugar del siguiente libre.</td>
 </tr>
 <tr>
+<td><code>--origin &lt;origin&gt;</code></td>
+<td><code>requirements</code>, <code>code</code> o <code>diagram</code>. Por defecto, el <code>origin</code> de la configuración o <code>requirements</code>. Con <code>code</code>, el código es la fuente de verdad. Desde 1.4.1.</td>
+</tr>
+<tr>
 <td><code>--discipline &lt;list&gt;</code> <span class="rup-pro-tag">Pro</span></td>
 <td>Qué fichas crear: <code>requirements,analysis,design,implementation</code>.</td>
 </tr>
@@ -4101,6 +4111,7 @@ a la tabla de trazabilidad.</p>
 </table>
 <p>Un cambio de paleta vuelve a dibujar todo automáticamente. El código de salida es <code>1</code>
 cuando falla algún diagrama.</p>
+<p><span class="rup-pro-tag">Pro</span> Desde Pro 2.0.1, una vista PNG que falta se escribe aunque su SVG esté al día.</p>
 <h2 id="check"><code>check</code><a class="headerlink" href="#check" title="Permanent link">&para;</a></h2>
 <p><code>--strict</code> hace que las advertencias provoquen el fallo del comando. Sin esa opción, solo
 lo provocan los errores. Lo que informa se enumera en
@@ -4114,6 +4125,9 @@ cuesta leer se imprime como <code>advice</code>, que nunca hace fallar el comand
 <a href="../../pro/flow-tracing/">flujos alternativos y los campos de los wireframes</a> y comprueba
 <a href="../../guides/render-and-check/#what-the-documents-say">lo que dicen los documentos</a>. Un proyecto
 que pasaba <code>check --strict</code> puede fallar después de actualizar.</p>
+<p><span class="rup-pro-tag">Pro</span> Desde Pro 2.0.1 verifica además las
+<a href="../../guides/render-and-check/#what-the-documents-say">citas <code>path:line</code></a> de los documentos
+e informa de las etiquetas de relación que un <a href="../../pro/drawing-review/">dibujo</a> ha perdido.</p>
 <h2 id="status"><code>status</code> <span class="rup-pro-tag">Pro</span><a class="headerlink" href="#status" title="Permanent link">&para;</a></h2>
 <p>Desde Pro 1.6.</p>
 <div class="highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="go">RUP status</span>
@@ -4138,7 +4152,8 @@ funciones están en <a href="../../pro/explorer/">El explorador interactivo</a>.
 <h2 id="scan-pro"><code>scan</code> <span class="rup-pro-tag">Pro</span><a class="headerlink" href="#scan-pro" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="go">RUP scan --code-root src --write</span>
 </span></code></pre></div>
-<p>Muestra, o con <code>--write</code> guarda como <code>04-implementation/code-inventory.json</code>, las
+<p>Muestra, o con <code>--write</code> guarda como <code>04-implementation/code-inventory.json</code>
+(<code>05-quality/code-inventory.json</code> con el perfil <code>essential</code>, desde Pro 2.0.1), las
 extensiones, los manifiestos y las entidades, puntos de entrada, servicios, persistencia,
 tests y contratos candidatos del código. <code>--limit &lt;n&gt;</code> limita cada muestra (60 por
 defecto). Desde Pro 2.0 dice además en <code>proposedProfile</code> qué <a href="../../pro/profiles/">perfil</a>
@@ -4161,6 +4176,8 @@ como <code>prisma</code>, <code>migrations</code>, <code>contracts</code> o <cod
 <p>Compara los puntos de entrada del código con los casos de uso. <code>--write</code> añade una fila a
 <code>05-quality/entry-points.csv</code> por cada uno sin cubrir. Consulta
 <a href="../../pro/use-case-discovery/#entry-point-coverage">Cobertura de puntos de entrada</a>.</p>
+<p>Desde Pro 2.0.1, <code>*/name</code> reclama la exportación <code>name</code> de todos los módulos de una
+<a href="../../pro/use-case-discovery/#libraries">biblioteca</a>.</p>
 <h2 id="template"><code>template</code> <span class="rup-pro-tag">Pro</span><a class="headerlink" href="#template" title="Permanent link">&para;</a></h2>
 <p>Desde Pro 1.3.</p>
 <div class="highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="go">RUP template packs/nestjs/module.ts</span>
@@ -4202,12 +4219,17 @@ está la skill. Todos los destinos están en
 <div class="highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="go">RUP version</span>
 </span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="go">RUP editions --json</span>
 </span></code></pre></div>
-<p><code>version</code> muestra <code>rup-flow free 1.4.0</code> o, en Pro, <code>rup-flow Pro 2.0.0 (built on
-rup-flow free 1.4.0)</code>. Con <code>--json</code>, muestra la edición y las versiones en formato JSON.
+<p><code>version</code> muestra <code>rup-flow free 1.4.1</code> o, en Pro, <code>rup-flow Pro 2.0.1 (built on
+rup-flow free 1.4.1)</code>. Con <code>--json</code>, muestra la edición y las versiones en formato JSON.
 <code>editions</code> muestra el catálogo como una lista de comprobación de lo que incluye la
 instalación.</p>
 <h2 id="server"><code>server</code><a class="headerlink" href="#server" title="Permanent link">&para;</a></h2>
 <p>Necesita Docker con Compose. El puerto sale de <code>plantuml.url</code>.</p>
+<div class="highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="go">RUP server up</span>
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="go">RUP server health</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="go">RUP server down</span>
+</span></code></pre></div>
+<p><code>server health</code> es la misma comprobación que <code>health</code>, y cualquier otra acción se rechaza. Desde 1.4.1.</p>
 <h2 id="exit-codes">Códigos de salida<a class="headerlink" href="#exit-codes" title="Permanent link">&para;</a></h2>
 <table>
 <thead>

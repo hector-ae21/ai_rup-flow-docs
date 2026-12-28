@@ -3861,9 +3861,9 @@ code <code>1</code>.</p>
 <td>Add or refresh the rup-flow block in an agent instruction file.</td>
 </tr>
 <tr>
-<td><code>server up</code> / <code>server down</code></td>
+<td><code>server up</code> / <code>server down</code> / <code>server health</code></td>
 <td><span class="rup-free-tag">Free</span></td>
-<td>Start or stop the PlantUML container.</td>
+<td>Start or stop the PlantUML container, or verify that it renders.</td>
 </tr>
 <tr>
 <td><code>health</code></td>
@@ -4011,6 +4011,9 @@ code <code>1</code>.</p>
 <div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="go">RUP init --out docs/rup --lang es --project shop</span>
 </span></code></pre></div>
 <p>Without <code>--code-root</code>, <code>codeRoot</code> is <code>src</code> when that folder exists.</p>
+<p>An absolute <code>--code-root</code> is written as a path relative to the project, so that the
+configuration can be shared. When it cannot be, because the code is on another drive,
+<code>init</code> warns. Since 1.4.1.</p>
 <p>Creates the configuration and the skeleton. Files that exist are skipped. The report
 lists what was created; in the free edition it also says how many artifacts are
 available in Pro.</p>
@@ -4019,6 +4022,9 @@ available in Pro.</p>
 reason. A project set up without a profile keeps none. When <code>rup.config.json</code> already exists,
 <code>--profile</code> with another profile than its own, or when it has none, writes nothing, exits with
 code <code>1</code> and points to <code>migrate --profile</code>. A new library gets <code>interface: api</code>.</p>
+<p><span class="rup-pro-tag">Pro</span> Since Pro 2.0.1, on a new project where it finds source files, <code>init</code> sets
+<code>origin: code</code> unless an origin is given. Pass <code>--origin requirements</code> when the
+requirements come first.</p>
 <h2 id="new-use-case"><code>new use-case</code><a class="headerlink" href="#new-use-case" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="go">RUP new use-case createOrder --title &quot;Create order&quot; --actor Customer --package Ordering --goal &quot;Place an order&quot;</span>
 </span></code></pre></div>
@@ -4063,6 +4069,10 @@ code <code>1</code> and points to <code>migrate --profile</code>. A new library 
 <td>Force the identifier instead of the next free one.</td>
 </tr>
 <tr>
+<td><code>--origin &lt;origin&gt;</code></td>
+<td><code>requirements</code>, <code>code</code> or <code>diagram</code>. Defaults to <code>origin</code> of the configuration, or <code>requirements</code>. With <code>code</code>, the code is the source of truth. Since 1.4.1.</td>
+</tr>
+<tr>
 <td><code>--discipline &lt;list&gt;</code> <span class="rup-pro-tag">Pro</span></td>
 <td>Which cards to create: <code>requirements,analysis,design,implementation</code>.</td>
 </tr>
@@ -4100,6 +4110,7 @@ traceability table.</p>
 </table>
 <p>A change of palette redraws everything automatically. The exit code is <code>1</code> when any
 diagram fails.</p>
+<p><span class="rup-pro-tag">Pro</span> Since Pro 2.0.1 a PNG preview that is missing is written even when its SVG is up to date.</p>
 <h2 id="check"><code>check</code><a class="headerlink" href="#check" title="Permanent link">&para;</a></h2>
 <p><code>--strict</code> makes warnings fail the command. Without it, only errors do. What it
 reports is listed in <a href="../../guides/render-and-check/">Render and check diagrams</a>.</p>
@@ -4112,6 +4123,9 @@ hard to read is printed as <code>advice</code>, which never fails the command, n
 <a href="../../pro/flow-tracing/">alternative flows and wireframe fields</a> and checks
 <a href="../../guides/render-and-check/#what-the-documents-say">what the documents say</a>. A project that
 passed <code>check --strict</code> may fail after the upgrade.</p>
+<p><span class="rup-pro-tag">Pro</span> Since Pro 2.0.1 it also verifies the
+<a href="../../guides/render-and-check/#what-the-documents-say"><code>path:line</code> citations</a> of the documents
+and reports the relation labels that a <a href="../../pro/drawing-review/">drawing</a> lost.</p>
 <h2 id="status"><code>status</code> <span class="rup-pro-tag">Pro</span><a class="headerlink" href="#status" title="Permanent link">&para;</a></h2>
 <p>Since Pro 1.6.</p>
 <div class="highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="go">RUP status</span>
@@ -4136,7 +4150,8 @@ in <a href="../../pro/explorer/">The interactive explorer</a>.</p>
 <h2 id="scan-pro"><code>scan</code> <span class="rup-pro-tag">Pro</span><a class="headerlink" href="#scan-pro" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="go">RUP scan --code-root src --write</span>
 </span></code></pre></div>
-<p>Prints, or with <code>--write</code> saves as <code>04-implementation/code-inventory.json</code>, the
+<p>Prints, or with <code>--write</code> saves as <code>04-implementation/code-inventory.json</code>
+(<code>05-quality/code-inventory.json</code> with the <code>essential</code> profile, since Pro 2.0.1), the
 extensions, manifests and the candidate entities, entry points, services,
 persistence, tests and contracts of the code. <code>--limit &lt;n&gt;</code> caps each sample (60 by
 default). Since Pro 2.0 it also says in <code>proposedProfile</code> which <a href="../../pro/profiles/">profile</a>
@@ -4159,6 +4174,8 @@ index. See <a href="../../pro/use-case-discovery/#context-diagrams">Use-case dis
 <p>Compares the entry points of the code with the use cases. <code>--write</code> adds a row to
 <code>05-quality/entry-points.csv</code> for each uncovered one. See
 <a href="../../pro/use-case-discovery/#entry-point-coverage">Entry-point coverage</a>.</p>
+<p>Since Pro 2.0.1, <code>*/name</code> claims the export <code>name</code> of every module of a
+<a href="../../pro/use-case-discovery/#libraries">library</a>.</p>
 <h2 id="template"><code>template</code> <span class="rup-pro-tag">Pro</span><a class="headerlink" href="#template" title="Permanent link">&para;</a></h2>
 <p>Since Pro 1.3.</p>
 <div class="highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="go">RUP template packs/nestjs/module.ts</span>
@@ -4199,11 +4216,16 @@ says the skill lives. All targets are in <a href="../../getting-started/compatib
 <div class="highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="go">RUP version</span>
 </span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="go">RUP editions --json</span>
 </span></code></pre></div>
-<p><code>version</code> prints <code>rup-flow free 1.4.0</code>, or for Pro <code>rup-flow Pro 2.0.0 (built on
-rup-flow free 1.4.0)</code>. With <code>--json</code> it prints the edition and versions as JSON.
+<p><code>version</code> prints <code>rup-flow free 1.4.1</code>, or for Pro <code>rup-flow Pro 2.0.1 (built on
+rup-flow free 1.4.1)</code>. With <code>--json</code> it prints the edition and versions as JSON.
 <code>editions</code> prints the catalogue as a checklist of what the installation includes.</p>
 <h2 id="server"><code>server</code><a class="headerlink" href="#server" title="Permanent link">&para;</a></h2>
 <p>Needs Docker with Compose. The port comes from <code>plantuml.url</code>.</p>
+<div class="highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="go">RUP server up</span>
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="go">RUP server health</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="go">RUP server down</span>
+</span></code></pre></div>
+<p><code>server health</code> is the same check as <code>health</code>, and any other action is rejected. Since 1.4.1.</p>
 <h2 id="exit-codes">Exit codes<a class="headerlink" href="#exit-codes" title="Permanent link">&para;</a></h2>
 <table>
 <thead>

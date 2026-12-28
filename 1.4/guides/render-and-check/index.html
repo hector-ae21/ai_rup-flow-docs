@@ -3501,6 +3501,7 @@
 </span></code></pre></div>
 <p><code>health</code> renders a test diagram and prints <code>OK</code> when the server is usable. Stop
 the server with <code>server down</code>.</p>
+<p>Since 1.4.1, <code>server health</code> does the same as <code>health</code>.</p>
 <p>The container publishes its port on <code>127.0.0.1</code> only and runs with the <code>SANDBOX</code>
 security profile, which blocks file and URL access from diagrams.</p>
 <h2 id="render">Render<a class="headerlink" href="#render" title="Permanent link">&para;</a></h2>
@@ -3651,6 +3652,11 @@ file with several <code>@start…/@end…</code> blocks produces <code>name-01.s
 <td>The documentation changed since <code>status</code> wrote the panel</td>
 <td>Run <code>status</code></td>
 </tr>
+<tr>
+<td><code>cites ...</code> <span class="rup-pro-tag">Pro</span></td>
+<td>A <code>path:line</code> citation names a file or a line that is not there</td>
+<td>Correct the citation</td>
+</tr>
 </tbody>
 </table>
 <p>Since Pro 2.0 a project with a <a href="../../pro/profiles/">profile</a> is also checked for its
@@ -3667,6 +3673,9 @@ file with several <code>@start…/@end…</code> blocks produces <code>name-01.s
   addresses are accepted. List the values that may stay in <code>privacy.ignore</code>.</li>
 <li><strong>Language.</strong> Requirements and analysis say what, not how. Protocols, data stores, frameworks and
   file names in them are advice; list the words that belong to your domain in <code>language.ignore</code>.</li>
+<li><strong>Citations.</strong> Since Pro 2.0.1, each <code>path:line</code> or <code>path:line-line</code> citation is looked up from
+  the code root, the project and the repository of the code. A missing file or line is advice, and
+  an error with <code>--strict</code>. Nothing is verified when the code root is not there.</li>
 <li><strong>Version.</strong> <code>init</code> and <code>index</code> record the edition and version in <code>writtenBy</code>. Documentation
   written by an older version gets the advice to run <code>index</code>.</li>
 <li><strong>Diagrams.</strong> A context state with more than two transitions back to itself, and a collaboration
