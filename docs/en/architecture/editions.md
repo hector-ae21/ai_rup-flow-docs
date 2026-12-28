@@ -43,7 +43,7 @@ The extension is a module that the CLI calls at defined points:
 | After rendering | Nothing | The extension returns warnings about the diagrams `render` drew. Since 1.5.0 |
 | Use-case index | A table | A table and the use-case diagrams |
 | Commands | The free commands | Plus `themes`, `explore`, `scan`, `template`, `context`, `coverage`, `status`, `new use-cases` and `migrate`, listed in the usage text |
-| Checks | Structure, links and diagrams | Plus the checks the extension registers. A check can add errors, warnings and advice; advice is printed and never fails, not even with `--strict` . It can also add `accepted` findings, printed among the warnings, which never fail. Since 1.5.0 |
+| Checks | Structure, links and diagrams | Plus the checks the extension registers. A check can add errors, warnings and advice; advice is printed and never fails, not even with `--strict`. It can also add `accepted` findings, which never fail (since 1.5.0): `check` prints their number and `--all` lists them (since 1.6.0) |
 | `init` | The free files | The extension can change the files written and add settings and report lines |
 | Diagrams inside documents | Not read | The extension lists them; `render` draws them beside the document and `check` expects the drawing |
 | After writing | Nothing | The extension is called after `init` or the index has written the documentation |

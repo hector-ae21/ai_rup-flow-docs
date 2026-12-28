@@ -28,7 +28,7 @@ En Claude en la web, sube el ZIP nuevo en **Customize → Skills**.
     sustituye.
 
     <span class="rup-pro-tag">Pro</span> Para conservar los nombres que ya tiene tu proyecto, ejecuta
-    `migrate --keep-names --write` **antes** de `index`; consulta
+    `migrate --keep-names --write`; consulta
     [Nombres que el proyecto ya tenía](../pro/naming.md#existing). `check --strict` puede fallar hasta que
     se resuelvan los nuevos [avisos de dibujo](../pro/drawing-review.md#what-a-drawing-loses).
 

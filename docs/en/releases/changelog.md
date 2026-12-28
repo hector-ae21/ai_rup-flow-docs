@@ -9,6 +9,26 @@ Changes of the free skill. The format follows [Keep a Changelog](https://keepach
 
 ## Unreleased
 
+## 1.6.0
+
+### Added
+
+- `check` warns about the elements a diagram draws without a name, such as `state " " as Waiting`.
+- With `languages`, `check` lists for each file the [labels of two or more words](../guides/languages-and-lines.md#what-check-compares) that a tree keeps as the primary one writes them, code left out.
+- `check` fails on front matter that is not valid YAML, with its file and line. See [Front matter](../reference/front-matter.md#valid-yaml).
+- `check` warns about rendered files whose diagram source is gone.
+
+### Changed
+
+- The information table of a card can give an actor [a readable name](../reference/front-matter.md#actor-names) in every language, English included, which the index and the diagrams then show; run `index` after upgrading a project that already does.
+- For extension modules, `accepted` findings are no longer printed among the warnings: `check` prints their number, and lists them with `--all`. Each entry counts as one.
+
+### Fixed
+
+- `index` left behind the pictures of the use-case views it removed.
+- `new use-case` wrote front matter that is not valid YAML for values such as a title with a colon and a space, a leading `{` or a space before `#`; they are now written in double quotes and read back as typed.
+- The reference of the use cases named index markers that are no longer written, and that of languages said `outDir` chooses the primary tree, which `docLanguage` does.
+
 ## 1.5.0
 
 ### Added

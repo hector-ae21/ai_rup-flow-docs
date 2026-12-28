@@ -26,7 +26,7 @@ On Claude on the web, upload the new ZIP in **Customize → Skills**.
     name the tool: the old index markers are read, and `index` replaces them.
 
     <span class="rup-pro-tag">Pro</span> To keep the names your project already has, run
-    `migrate --keep-names --write` **before** `index`; see
+    `migrate --keep-names --write`; see
     [Names the project already had](../pro/naming.md#existing). `check --strict` may fail until the new
     [drawing warnings](../pro/drawing-review.md#what-a-drawing-loses) are solved.
 

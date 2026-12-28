@@ -79,8 +79,9 @@ se escribe tal cual en todos.
 | Identificadores, como `UC-001` o `RF-001` | Un documento nombra otros distintos |
 | Diagramas | El número de relaciones difiere, en un fichero fuente o en un diagrama dentro de un documento |
 | Tablas | Una tabla de un documento tiene un número de filas distinto |
+| Etiquetas de dos o más palabras | Un diagrama o una tabla de un documento deja una como la escribe el árbol principal, sin contar el código. Desde 1.6.0 |
 
-Las palabras son traducciones y no se comparan. Un fichero `.csv` se compara por su número de
+Las palabras son traducciones, así que no se espera que los textos de dos árboles coincidan. Un fichero `.csv` se compara por su número de
 líneas; `entry-points.csv` <span class="rup-pro-tag">Pro</span> solo se pide al árbol principal.
 
 Un requisito añadido solo al catálogo en inglés:
@@ -96,6 +97,12 @@ warnings: 2
 Los números son las filas de cada tabla del documento, en orden: primero las del árbol que
 nombra el principio de la línea y después de `there`, las del principal. Son avisos, así que
 `check --strict` falla.
+
+Una etiqueta de un diagrama que se ha quedado en inglés en el árbol en español:
+
+```text
+  - docs/es/00-domain-model/y.puml: 2 label(s) of two or more words are the same as in docs/en, such as "Open order list", "open the list": write them in the language of the tree
+```
 
 ## Líneas de producto { #lines }
 

@@ -17,19 +17,20 @@ Cuatro números responden a cuatro preguntas distintas:
 
 ```console
 RUP version
-rup-flow free 1.5.0
+rup-flow free 1.6.0
 
 RUP version
-rup-flow Pro 2.1.0 (built on rup-flow free 1.5.0)
+rup-flow Pro 2.2.0 (built on rup-flow free 1.6.0)
 ```
 
-El mismo número está en el nombre del paquete, `rup-flow-free-1.5.0.zip` o
-`rup-flow-pro-2.1.0.zip`, y en `metadata.version` de `SKILL.md`.
+El mismo número está en el nombre del paquete, `rup-flow-free-1.6.0.zip` o
+`rup-flow-pro-2.2.0.zip`, y en `metadata.version` de `SKILL.md`.
 
 ## Cómo se corresponden las ediciones { #how-the-editions-map }
 
 | Pro | Contiene Free | Lee la documentación de la línea |
 | --- | --- | --- |
+| 2.2.x | 1.6.x | 1.6 |
 | 2.1.x | 1.5.x | 1.5 |
 | 2.0.x | 1.4.x | 1.4 |
 | 1.6.x | 1.3.x | 1.3 |
@@ -48,10 +49,10 @@ gratuita. Los parches compatibles actualizan la misma línea en lugar de crear u
 nueva del sitio.
 
 ```text
-Edition line:      1.5.x
-Validated version: 1.5.0
-Version selector:  1.5
-Canonical path:    /ai_rup-flow-docs/1.5/
+Edition line:      1.6.x
+Validated version: 1.6.0
+Version selector:  1.6
+Canonical path:    /ai_rup-flow-docs/1.6/
 ```
 
 ## Alias { #aliases }

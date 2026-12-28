@@ -60,6 +60,10 @@ node scripts/rup.mjs check --root .
 | `not a recognised Mermaid diagram type` <span class="rup-pro-tag">Pro</span> | Una fuente `.mmd` no empieza por un tipo de diagrama | Corrige la primera línea |
 | `missing README.md` | Una carpeta de caso de uso no tiene ficha | Crea la ficha |
 | `requirements README has no id in front matter` | A una ficha de caso de uso le falta su identificador | Añade `id` |
+| `front matter is not valid YAML` | El front matter de un documento no se puede leer como YAML; es un error. Desde 1.6.0 | Pon el valor entre [comillas dobles](../reference/front-matter.md#valid-yaml) |
+| `drawn without a name` | Un diagrama dibuja un elemento con el nombre vacío, como `state " " as Waiting`. Desde 1.6.0 | Escribe el nombre con el que lo llamaría un lector |
+| `are the same as in` | Un árbol de otro [idioma](languages-and-lines.md#what-check-compares) deja etiquetas del principal. Desde 1.6.0 | Escribe cada etiqueta en el idioma del árbol |
+| `rendered file without a diagram source` | Queda el dibujo de una fuente que ya no está. Desde 1.6.0 | Elimina el fichero o recupera la fuente |
 | `no analysis realization`, `no design realization` <span class="rup-pro-tag">Pro</span> | Un caso de uso aún no tiene realización | Escribe la ficha |
 | `not in traceability.csv` <span class="rup-pro-tag">Pro</span> | Un caso de uso no tiene fila de trazabilidad | Añade la fila |
 | `empty "code"`, `empty "test"` <span class="rup-pro-tag">Pro</span> | Una fila de trazabilidad tiene un hueco | Rellena la celda |

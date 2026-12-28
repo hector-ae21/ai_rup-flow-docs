@@ -9,7 +9,7 @@ hide:
 
 <div class="site-hero__copy" markdown>
 
-<p class="site-eyebrow">Skill de documentación RUP · rup-flow 1.5</p>
+<p class="site-eyebrow">Skill de documentación RUP · rup-flow 1.6</p>
 
 # Documenta tu sistema y constrúyelo <span>a partir de los mismos modelos</span> { #document-your-system-and-build-it-from-the-same-models }
 
@@ -247,7 +247,7 @@ Estructura, comportamiento, ediciones, confianza y entrega, con diagramas.
 
 ### Versiones { #releases }
 
-Free `1.5` y Pro `2.1`: qué ha cambiado y cómo se corresponden las versiones.
+Free `1.6` y Pro `2.2`: qué ha cambiado y cómo se corresponden las versiones.
 
 [Abre las versiones](releases/index.md)
 
@@ -257,8 +257,8 @@ Free `1.5` y Pro `2.1`: qué ha cambiado y cómo se corresponden las versiones.
 
 <div class="site-callout" markdown>
 
-**Documentación actual:** este sitio describe rup-flow `1.5` (gratuita) y rup-flow
-Pro `2.1.0`. Usa el selector de versiones cuando trabajes con otra línea de versiones, para
+**Documentación actual:** este sitio describe rup-flow `1.6` (gratuita) y rup-flow
+Pro `2.2.0`. Usa el selector de versiones cuando trabajes con otra línea de versiones, para
 que los comandos y la configuración coincidan con la skill que has instalado.
 [Cómo se corresponden las versiones](releases/versioning.md)
 

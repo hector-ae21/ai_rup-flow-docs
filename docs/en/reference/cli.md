@@ -158,6 +158,10 @@ reports is listed in [Render and check diagrams](../guides/render-and-check.md).
 Since 1.5.0, with [`languages`](../guides/languages-and-lines.md#what-check-compares) it checks every tree and compares
 them, and with [`base`](../guides/languages-and-lines.md#lines) it checks the line together with what it inherits.
 
+Since 1.6.0 it fails on [front matter that is not valid YAML](front-matter.md#valid-yaml) and warns about
+elements drawn without a name, about rendered files whose diagram source is gone and, with
+`languages`, about labels a tree keeps as the primary one writes them.
+
 <span class="rup-pro-tag">Pro</span> A kind of finding with more than ten cases is printed once, with its count and
 some examples; `--all` lists every one. Since Pro 1.4.
 
@@ -176,6 +180,9 @@ and reports the relation labels that a [drawing](../pro/drawing-review.md) lost.
 
 <span class="rup-pro-tag">Pro</span> Since Pro 2.1.0 `check` and `render` warn about
 [what a drawing loses](../pro/drawing-review.md#what-a-drawing-loses).
+
+<span class="rup-pro-tag">Pro</span> Since Pro 2.2.0 the findings that [`naming.existing`](../pro/naming.md#existing)
+accepts are not warnings: `check` prints `accepted: n`, and `--all` lists them.
 
 ## `status` <span class="rup-pro-tag">Pro</span> { #status }
 
@@ -205,7 +212,8 @@ Identifiers do not change. `--profile` chooses the profile. See
 [Move from 1.x to 2.0](../pro/migration.md).
 
 Since Pro 2.1.0 `migrate` also lists the names outside the naming scheme, and `--keep-names` records
-them. See [Names the project already had](../pro/naming.md#existing).
+them. Since Pro 2.2.0 it does so whichever version wrote the documentation. See
+[Names the project already had](../pro/naming.md#existing).
 
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
@@ -295,8 +303,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` prints `rup-flow free 1.5.0`, or for Pro `rup-flow Pro 2.1.0 (built on
-rup-flow free 1.5.0)`. With `--json` it prints the edition and versions as JSON.
+`version` prints `rup-flow free 1.6.0`, or for Pro `rup-flow Pro 2.2.0 (built on
+rup-flow free 1.6.0)`. With `--json` it prints the edition and versions as JSON.
 `editions` prints the catalogue as a checklist of what the installation includes.
 
 ## `server`

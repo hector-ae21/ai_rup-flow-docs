@@ -38,15 +38,16 @@ un caso de uso por cada cosa que hace el actor, como `createOrder`, `editOrder` 
 ## Nombres que el proyecto ya tenía { #existing }
 
 Desde Pro 2.1.0, los nombres listados en `naming.existing` de `rup.config.json` se aceptan: sus
-hallazgos siguen apareciendo entre los avisos y nunca hacen fallar, ni siquiera con `--strict`.
-Renombrar sigue siendo un paso aparte y explícito.
+hallazgos nunca hacen fallar, ni siquiera con `--strict`. Renombrar sigue siendo un paso aparte y
+explícito.
 
 ```json title="rup.config.json"
 { "naming": { "existing": ["manageOrders"] } }
 ```
 
-En un proyecto que todavía no tiene lista y que no lo ha escrito Pro 2.1.0 o posterior,
-[`migrate`](migration.md) lista los nombres fuera del esquema y, con `--keep-names`, los registra:
+[`migrate`](migration.md) lista los nombres fuera del esquema que aún no están registrados y, con
+`--keep-names`, los registra. Desde Pro 2.2.0 lo hace en cualquier momento, sea cual sea la versión
+que escribió la documentación.
 
 ```console
 RUP migrate
@@ -60,17 +61,19 @@ names outside the naming scheme, not recorded: rename them, or add --keep-names 
   - manageOrders
 ```
 
-!!! warning "Antes de `index`"
-
-    `init` e `index` registran la versión que escribió la documentación. Cuando Pro 2.1.0 ya lo ha
-    hecho, `migrate` deja de ofrecer los nombres: ejecuta antes `migrate --keep-names --write`, o
-    escribe `naming.existing` a mano.
-
-Después, `check` dice cuántos hallazgos acepta:
+Desde Pro 2.2.0 los hallazgos aceptados no se imprimen entre los avisos. `check` imprime cuántos son:
 
 ```text
-advice: 2
-  - naming.existing in rup.config.json: 2 finding(s) accepted because of its 1 name(s); they never fail, so remove a name once it is renamed or to see it fail again
+accepted: 1
+advice: 1
+  - naming.existing in rup.config.json: 1 finding(s) accepted because of its 1 name(s); they never fail, so remove a name once it is renamed or to see it fail again
+```
+
+`check --all` los lista:
+
+```text
+accepted: 1
+  - use case manageOrders: "manage" says nothing: split it into one use case for each thing the actor does, such as createOrder, editOrder and deleteOrder
 ```
 
 Quita un nombre cuando ya esté renombrado.

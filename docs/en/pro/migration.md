@@ -85,8 +85,8 @@ RUP check
 - Mermaid diagrams, which stay in their own file.
 
 Since Pro 2.1.0, names outside the [naming scheme](naming.md) are listed and not changed.
-`--keep-names` records them in `naming.existing`, so that they never fail `check`; see
-[Names the project already had](naming.md#existing).
+`--keep-names` records them in `naming.existing`, so that they never fail `check`. Since
+Pro 2.2.0 they can be recorded at any time; see [Names the project already had](naming.md#existing).
 
 ## What is left for you
 

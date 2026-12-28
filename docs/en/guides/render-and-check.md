@@ -60,6 +60,10 @@ node scripts/rup.mjs check --root .
 | `not a recognised Mermaid diagram type` <span class="rup-pro-tag">Pro</span> | A `.mmd` source does not start with a diagram type | Fix the first line |
 | `missing README.md` | A use-case folder has no card | Create the card |
 | `requirements README has no id in front matter` | A use-case card lacks its identifier | Add `id` |
+| `front matter is not valid YAML` | The front matter of a document cannot be read as YAML; an error. Since 1.6.0 | Put the value in [double quotes](../reference/front-matter.md#valid-yaml) |
+| `drawn without a name` | A diagram draws an element with an empty name, such as `state " " as Waiting`. Since 1.6.0 | Write the name a reader would call it |
+| `are the same as in` | A tree of another [language](languages-and-lines.md#what-check-compares) keeps labels of the primary one. Since 1.6.0 | Write them in the language of the tree |
+| `rendered file without a diagram source` | A drawing is left of a source that is gone. Since 1.6.0 | Delete it or restore the source |
 | `no analysis realization`, `no design realization` <span class="rup-pro-tag">Pro</span> | A use case is not realized yet | Write the card |
 | `not in traceability.csv` <span class="rup-pro-tag">Pro</span> | A use case has no traceability row | Add the row |
 | `empty "code"`, `empty "test"` <span class="rup-pro-tag">Pro</span> | A traceability row has a gap | Fill in the cell |

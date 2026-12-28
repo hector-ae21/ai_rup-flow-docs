@@ -160,6 +160,10 @@ lo provocan los errores. Lo que informa se enumera en
 Desde 1.5.0, con [`languages`](../guides/languages-and-lines.md#what-check-compares) comprueba todos los árboles y los
 compara, y con [`base`](../guides/languages-and-lines.md#lines) comprueba la línea junto con lo que hereda.
 
+Desde 1.6.0 falla ante un [front matter que no es YAML válido](front-matter.md#valid-yaml) y avisa de
+los elementos dibujados sin nombre, de los ficheros dibujados cuya fuente de diagrama ya no está y,
+con `languages`, de las etiquetas que un árbol deja como las escribe el principal.
+
 <span class="rup-pro-tag">Pro</span> Un tipo de hallazgo con más de diez casos se imprime una vez, con su número y
 algunos ejemplos; `--all` los enumera todos. Desde Pro 1.4.
 
@@ -178,6 +182,9 @@ e informa de las etiquetas de relación que un [dibujo](../pro/drawing-review.md
 
 <span class="rup-pro-tag">Pro</span> Desde Pro 2.1.0, `check` y `render` avisan de
 [lo que pierde un dibujo](../pro/drawing-review.md#what-a-drawing-loses).
+
+<span class="rup-pro-tag">Pro</span> Desde Pro 2.2.0 los hallazgos que acepta [`naming.existing`](../pro/naming.md#existing)
+no son avisos: `check` imprime `accepted: n`, y `--all` los lista.
 
 ## `status` <span class="rup-pro-tag">Pro</span> { #status }
 
@@ -207,7 +214,8 @@ identificadores no cambian. `--profile` elige el perfil. Consulta
 [Pasar de 1.x a 2.0](../pro/migration.md).
 
 Desde Pro 2.1.0, `migrate` lista además los nombres fuera del esquema de nombres, y `--keep-names` los
-registra. Consulta [Nombres que el proyecto ya tenía](../pro/naming.md#existing).
+registra. Desde Pro 2.2.0 lo hace sea cual sea la versión que escribió la documentación. Consulta
+[Nombres que el proyecto ya tenía](../pro/naming.md#existing).
 
 ## `explore` <span class="rup-pro-tag">Pro</span>
 
@@ -298,8 +306,8 @@ RUP version
 RUP editions --json
 ```
 
-`version` muestra `rup-flow free 1.5.0` o, en Pro, `rup-flow Pro 2.1.0 (built on
-rup-flow free 1.5.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
+`version` muestra `rup-flow free 1.6.0` o, en Pro, `rup-flow Pro 2.2.0 (built on
+rup-flow free 1.6.0)`. Con `--json`, muestra la edición y las versiones en formato JSON.
 `editions` muestra el catálogo como una lista de comprobación de lo que incluye la
 instalación.
 
