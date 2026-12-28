@@ -79,8 +79,9 @@ language, such as `[es]`. Then it compares each secondary tree with the primary 
 | Identifiers, such as `UC-001` or `RF-001` | A document names different ones |
 | Diagrams | The number of relations differs, in a source file or in a diagram inside a document |
 | Tables | A table of a document has a different number of rows |
+| Labels of two or more words | A diagram or a table of a document keeps one as the primary tree writes it, code left out. Since 1.6.0 |
 
-Words are translations and are not compared. A `.csv` file is compared by its number of lines;
+Words are translations, so the texts of two trees are not expected to match. A `.csv` file is compared by its number of lines;
 `entry-points.csv` <span class="rup-pro-tag">Pro</span> is only asked of the primary tree.
 
 A requirement added to the English catalogue only:
@@ -96,6 +97,12 @@ warnings: 2
 The numbers are the rows of each table of the document, in order: first those of the tree
 named at the start of the line, then, after `there`, those of the primary one. These are
 warnings, so `check --strict` fails.
+
+A label of a diagram left in English in the Spanish tree:
+
+```text
+  - docs/es/00-domain-model/y.puml: 2 label(s) of two or more words are the same as in docs/en, such as "Open order list", "open the list": write them in the language of the tree
+```
 
 ## Product lines { #lines }
 

@@ -44,6 +44,39 @@ extends:
 El índice de casos de uso y `check` leen `id`, `title`, `actor`, `package`, `status`,
 `requirement`, `includes` y `extends`.
 
+### Nombres de los actores { #actor-names }
+
+`actor` contiene identificadores. Desde 1.6.0 la fila `Actor` de la tabla de información de una ficha
+puede dar a cada uno un nombre legible, en cualquier idioma y en el mismo orden, que muestran entonces
+el índice de casos de uso y los diagramas. Ejecuta `index` después de actualizar un proyecto que ya lo
+haga.
+
+```markdown
+| Field | Value |
+| --- | --- |
+| Actor | File manager |
+```
+
+Aquí el front matter sigue diciendo `actor: FileManager`.
+
+### YAML válido { #valid-yaml }
+
+Desde 1.6.0 `check` falla ante un front matter que no es YAML válido, con su fichero y su línea:
+
+```text
+errors: 1
+  - docs/rup/01-requirements/use-cases/openFile/README.md:4: front matter is not valid YAML, an unquoted value holds ": ": put the value in double quotes
+```
+
+Pon entre comillas dobles un valor que contenga dos puntos seguidos de un espacio o empiece por `{` o
+`[`, y el que contenga un espacio antes de `#`, que un lector de YAML toma como el principio de un
+comentario. `new use-case` escribe esos
+valores entre comillas.
+
+```yaml
+title: "Order: confirm"
+```
+
 ## Otros documentos { #other-documents }
 
 | Documentos | Front matter |

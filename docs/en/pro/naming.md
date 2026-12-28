@@ -38,15 +38,15 @@ case for each thing the actor does, such as `createOrder`, `editOrder` and `dele
 ## Names the project already had { #existing }
 
 Since Pro 2.1.0, the names listed in `naming.existing` of `rup.config.json` are accepted: their
-findings are still printed among the warnings, and never fail, not even with `--strict`. Renaming
-stays a separate, explicit step.
+findings never fail, not even with `--strict`. Renaming stays a separate, explicit step.
 
 ```json title="rup.config.json"
 { "naming": { "existing": ["manageOrders"] } }
 ```
 
-For a project that has no list yet and was not written by Pro 2.1.0 or later, [`migrate`](migration.md)
-lists the names outside the scheme and, with `--keep-names`, records them:
+[`migrate`](migration.md) lists the names outside the scheme that are not recorded yet and, with
+`--keep-names`, records them. Since Pro 2.2.0 it does so at any time, whichever version wrote the
+documentation.
 
 ```console
 RUP migrate
@@ -60,17 +60,19 @@ names outside the naming scheme, not recorded: rename them, or add --keep-names 
   - manageOrders
 ```
 
-!!! warning "Before `index`"
-
-    `init` and `index` record the version that wrote the documentation. Once Pro 2.1.0 has done so,
-    `migrate` no longer offers the names: run `migrate --keep-names --write` first, or write
-    `naming.existing` by hand.
-
-`check` then says how many findings it accepts:
+Since Pro 2.2.0 the accepted findings are not printed among the warnings. `check` prints their number:
 
 ```text
-advice: 2
-  - naming.existing in rup.config.json: 2 finding(s) accepted because of its 1 name(s); they never fail, so remove a name once it is renamed or to see it fail again
+accepted: 1
+advice: 1
+  - naming.existing in rup.config.json: 1 finding(s) accepted because of its 1 name(s); they never fail, so remove a name once it is renamed or to see it fail again
+```
+
+`check --all` lists them:
+
+```text
+accepted: 1
+  - use case manageOrders: "manage" says nothing: split it into one use case for each thing the actor does, such as createOrder, editOrder and deleteOrder
 ```
 
 Remove a name once it is renamed.

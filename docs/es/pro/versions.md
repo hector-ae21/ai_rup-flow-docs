@@ -12,13 +12,14 @@ skill gratuita e indica cuál:
 
 ```console
 RUP version
-rup-flow Pro 2.1.0 (built on rup-flow free 1.5.0)
+rup-flow Pro 2.2.0 (built on rup-flow free 1.6.0)
 ```
 
 ## Compatibilidad { #compatibility }
 
 | Pro | Contiene la gratuita | Línea de documentación |
 | --- | --- | --- |
+| 2.2.0 | 1.6.0 | 1.6 |
 | 2.1.0 | 1.5.0 | 1.5 |
 | 2.0.1 | 1.4.1 | 1.4 |
 | 2.0.0 | 1.4.0 | 1.4 |
@@ -39,11 +40,34 @@ después de Pro 1.0.
 
 ## Registro de cambios de Pro { #pro-changelog }
 
+### 2.2.0
+
+Construida sobre rup-flow free 1.6.0. Lee [Actualizar rup-flow](../releases/updating.md) antes de pasar a ella.
+
+#### Añadido { #added }
+
+- `check` avisa de los elementos que un diagrama dibuja sin nombre, de las etiquetas de dos o más palabras que un [árbol de idioma](../guides/languages-and-lines.md#what-check-compares) deja como las escribe el principal y de los ficheros dibujados sin fuente, y falla ante un front matter que [no es YAML válido](../reference/front-matter.md#valid-yaml).
+
+#### Cambiado { #changed }
+
+- Los hallazgos aceptados por [`naming.existing`](naming.md#existing) ya no son avisos: `check` imprime `accepted: n` y los lista con `--all`.
+- La tabla de información de una ficha puede dar a un actor [un nombre legible](../reference/front-matter.md#actor-names) también en inglés, que se muestra en el índice y en los diagramas; ejecuta `index` en un proyecto que ya lo haga.
+- `migrate` ofrece `--keep-names` para cualquier nombre fuera del esquema que aún no esté registrado, sea cual sea la versión que escribió la documentación.
+
+#### Corregido { #fixed }
+
+- Una clase del dominio escrita como `class "Order (draft)" as Order` se leía por la primera palabra de su texto; el alias es su nombre en todas las comprobaciones.
+- Los nombres no se podían registrar una vez que `init` o `index` habían reescrito la versión de un proyecto anterior.
+- `index` y `status` dejaban las imágenes de los diagramas que eliminaban.
+- Las comprobaciones de nombres de las colaboraciones pasaban por alto `collaboration-*.puml`, y las de componentes, `components-*.puml`.
+- `new use-case`, `new use-cases` y `migrate` escribían un front matter que no es YAML válido para valores como un título con dos puntos y un espacio, una `{` inicial o un espacio antes de `#`; ahora se escriben entre comillas dobles y se leen tal como se teclearon.
+- La referencia de los casos de uso nombraba marcadores de índice que ya no se escriben, y la de idiomas decía que `outDir` elige el árbol principal, cosa que hace `docLanguage`.
+
 ### 2.1.0
 
 Construida sobre rup-flow free 1.5.0. Lee [Actualizar rup-flow](../releases/updating.md) antes de pasar a ella.
 
-#### Añadido { #added }
+#### Añadido { #added_1 }
 
 - Todos los comandos, diagramas, paneles de estado y comprobaciones funcionan también en español, y un proyecto puede tener [un árbol por idioma](../guides/languages-and-lines.md#languages).
 - Con `base`, una [línea de producto](../guides/languages-and-lines.md#lines) toma de una referencia de git o de una carpeta los documentos que no cambia. `check` lista los heredados que citan ficheros que la línea no tiene.
@@ -54,14 +78,14 @@ Construida sobre rup-flow free 1.5.0. Lee [Actualizar rup-flow](../releases/upda
 - Los riesgos y las iteraciones admiten identificadores de casos de uso además de nombres.
 - `template` admite nombres sin la carpeta `templates/`.
 
-#### Cambiado { #changed }
+#### Cambiado { #changed_1 }
 
 - Un título tiene que ser una frase verbal; ya no tiene que repetir el verbo del identificador.
 - Los diagramas y las páginas generados ya no nombran la herramienta.
 - Las etiquetas de transición de los diagramas de estados se parten en líneas, salvo que la fuente fije `maxMessageSize`.
 - El hallazgo sobre `manage` dice cómo dividir el caso de uso.
 
-#### Corregido { #fixed }
+#### Corregido { #fixed_1 }
 
 - `coverage` y `check` pasaban sin decir nada cuando no se reconocía ningún punto de entrada en un proyecto con código.
 - Las opciones de una lista, un botón de opción o una casilla de un wireframe se leían como campos de entrada.
@@ -74,18 +98,18 @@ Construida sobre rup-flow free 1.5.0. Lee [Actualizar rup-flow](../releases/upda
 
 Construida sobre rup-flow free 1.4.1.
 
-#### Añadido { #added_1 }
+#### Añadido { #added_2 }
 
 - `--origin` para los casos de uso nuevos y `origin` en la configuración; `init` lo fija en `code` cuando encuentra ficheros de código.
 - `*/name` reclama una exportación de todos los módulos de una [biblioteca](use-case-discovery.md#libraries).
 - `check` informa de las [citas `path:line`](../guides/render-and-check.md#what-the-documents-say) que nombran un fichero o una línea que faltan, como errores con `--strict`.
 - `check` aconseja sobre las etiquetas de relación que PlantUML deja fuera de un [diagrama](drawing-review.md).
 
-#### Cambiado { #changed_1 }
+#### Cambiado { #changed_2 }
 
 - Una exportación de un `subpath` de una biblioteca es un punto de entrada propio, `subpath/name`; los objetos y las constantes calculadas que se exportan cuentan. Una referencia por el nombre solo sigue valiendo cuando una única exportación lo tiene.
 
-#### Corregido { #fixed_1 }
+#### Corregido { #fixed_2 }
 
 - Una biblioteca no se reconocía cuando la raíz del código estaba fuera del proyecto o por debajo de su `package.json`, y `scan` no listaba allí ningún manifiesto.
 - Una biblioteca que incluye un comando conserva sus exportaciones.
@@ -108,7 +132,7 @@ Construida sobre rup-flow free 1.4.0. Para llevar a ella un proyecto de 1.x, con
 | Algunas referencias de la skill se unen y cambian de nombre: `methodology`, `domain-model` y `analysis-design` pasan a `requirements-to-docs`; `code-to-rup` a `code-to-docs`; `rup-to-code` y `modular-design` a `docs-to-code`. | Actualiza tus propias instrucciones que las nombren. Vuelve a copiar los subagentes de `agents/`. |
 | Con un perfil, `check` pide sus documentos; con `--strict`, sus avisos hacen fallar el comando. | Rellénalos, o cita una pregunta abierta donde no se sepa la respuesta. Un proyecto sin perfil se comprueba como antes. |
 
-#### Añadido { #added_2 }
+#### Añadido { #added_3 }
 
 - [Perfiles](profiles.md) `essential`, `complete` y `large`: `profile` en la configuración, `init --profile`; `scan` dice cuál encaja. Una biblioteca recibe `interface: api`, y a un proyecto con Mermaid no se le propone `essential`, cuyas fichas son PlantUML.
 - [Glosario, visión, riesgos, plan de iteraciones y registro de decisiones](project-documents.md) e ideas descartadas, cada uno con su comprobación; los requisitos no funcionales necesitan una cifra y cómo se mide.
@@ -119,11 +143,11 @@ Construida sobre rup-flow free 1.4.0. Para llevar a ella un proyecto de 1.x, con
 - [Consejos](../guides/render-and-check.md#what-the-documents-say) sobre una especificación que sigue siendo la plantilla, y sobre especificaciones con la misma estructura al quitar sus nombres.
 - En un proyecto `large`, los paquetes se buscan entre los elementos que declara el diagrama de componentes.
 
-#### Cambiado { #changed_2 }
+#### Cambiado { #changed_3 }
 
 - La tabla de flujos de trabajo de la skill está ordenada por tarea.
 
-#### Corregido { #fixed_2 }
+#### Corregido { #fixed_3 }
 
 - La [revisión del dibujo](drawing-review.md) no contaba ningún elemento en la mayoría de los diagramas de estados.
 

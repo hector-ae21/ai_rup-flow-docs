@@ -48,7 +48,7 @@ optional because the defaults below apply.
 | `language.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Technical words that belong to the domain, so `check` does not advise on them. Since Pro 1.6 |
 | `privacy.ignore` | `[]` | <span class="rup-pro-tag">Pro</span> | Values that `check` accepts in the documentation. Since Pro 1.6 |
 | `writtenBy` | set by the CLI | <span class="rup-pro-tag">Pro</span> | Edition and version that last wrote the documentation; `init` and `index` set it. Since Pro 1.6 |
-| `naming.existing` | none | <span class="rup-pro-tag">Pro</span> | Names the project already had. Their findings never fail. See [Names](../pro/naming.md#existing). Since Pro 2.1.0 |
+| `naming.existing` | none | <span class="rup-pro-tag">Pro</span> | Names the project already had. Their findings never fail and, since Pro 2.2.0, are counted apart from the warnings. See [Names](../pro/naming.md#existing). Since Pro 2.1.0 |
 | `paths.*` | numbered folders | <span class="rup-free-tag">Free</span> | Folder name of each discipline under `outDir` |
 | `useCaseDir` | `use-cases` | <span class="rup-free-tag">Free</span> | Subfolder that holds one folder per use case |
 | `plantuml.url` | `http://127.0.0.1:8085` | <span class="rup-free-tag">Free</span> | Address of the PlantUML server |

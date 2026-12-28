@@ -43,7 +43,7 @@ La extensión es un módulo al que la CLI llama en puntos definidos:
 | Después de renderizar | Nada | La extensión devuelve avisos sobre los diagramas que ha dibujado `render`. Desde 1.5.0 |
 | Índice de casos de uso | Una tabla | Una tabla y los diagramas de casos de uso |
 | Comandos | Los comandos gratuitos | Además, `themes`, `explore`, `scan`, `template`, `context`, `coverage`, `status`, `new use-cases` y `migrate`, incluidos en el texto de uso |
-| Comprobaciones | Estructura, enlaces y diagramas | Además, las que registra la extensión. Una comprobación puede añadir errores, avisos y consejos; los consejos se imprimen y nunca hacen fallar, ni siquiera con `--strict`. También puede añadir hallazgos `accepted`, que se imprimen entre los avisos y nunca hacen fallar. Desde 1.5.0 |
+| Comprobaciones | Estructura, enlaces y diagramas | Además, las que registra la extensión. Una comprobación puede añadir errores, avisos y consejos; los consejos se imprimen y nunca hacen fallar, ni siquiera con `--strict`. También puede añadir hallazgos `accepted`, que nunca hacen fallar (desde 1.5.0): `check` imprime cuántos son y `--all` los lista (desde 1.6.0) |
 | `init` | Los ficheros gratuitos | La extensión puede cambiar los ficheros escritos y añadir ajustes y líneas al informe |
 | Diagramas dentro de documentos | No se leen | La extensión los enumera; `render` los dibuja junto al documento y `check` espera el dibujo |
 | Después de escribir | Nada | Se llama a la extensión después de que `init` o el índice escriban la documentación |

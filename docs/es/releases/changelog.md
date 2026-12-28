@@ -9,6 +9,26 @@ Cambios de la skill gratuita. El formato sigue [Keep a Changelog](https://keepac
 
 ## Sin publicar { #unreleased }
 
+## 1.6.0
+
+### Añadido
+
+- `check` avisa de los elementos que un diagrama dibuja sin nombre, como `state " " as Waiting`.
+- Con `languages`, `check` lista por cada fichero las [etiquetas de dos o más palabras](../guides/languages-and-lines.md#what-check-compares) que un árbol deja como las escribe el principal, sin contar el código.
+- `check` falla ante un front matter que no es YAML válido, con su fichero y su línea. Consulta [Front matter](../reference/front-matter.md#valid-yaml).
+- `check` avisa de los ficheros dibujados cuya fuente de diagrama ya no está.
+
+### Cambiado
+
+- La tabla de información de una ficha puede dar a un actor [un nombre legible](../reference/front-matter.md#actor-names) en cualquier idioma, incluido el inglés, que muestran entonces el índice y los diagramas; ejecuta `index` después de actualizar un proyecto que ya lo haga.
+- Para los módulos de extensión, los hallazgos `accepted` ya no se imprimen entre los avisos: `check` imprime cuántos son, y los lista con `--all`. Cada entrada cuenta como uno.
+
+### Corregido
+
+- `index` dejaba las imágenes de las vistas de casos de uso que eliminaba.
+- `new use-case` escribía un front matter que no es YAML válido para valores como un título con dos puntos y un espacio, una `{` inicial o un espacio antes de `#`; ahora se escriben entre comillas dobles y se leen tal como se teclearon.
+- La referencia de los casos de uso nombraba marcadores de índice que ya no se escriben, y la de idiomas decía que `outDir` elige el árbol principal, cosa que hace `docLanguage`.
+
 ## 1.5.0
 
 ### Añadido

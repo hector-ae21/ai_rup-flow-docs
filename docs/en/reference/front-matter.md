@@ -44,6 +44,36 @@ extends:
 The use-case index and `check` read `id`, `title`, `actor`, `package`, `status`,
 `requirement`, `includes` and `extends`.
 
+### Actor names { #actor-names }
+
+`actor` holds identifiers. Since 1.6.0 the `Actor` row of the information table of a card can give
+each one a readable name, in every language and in the same order, which the use-case index and the
+diagrams then show. Run `index` after upgrading a project that already does.
+
+```markdown
+| Field | Value |
+| --- | --- |
+| Actor | File manager |
+```
+
+Here the front matter keeps `actor: FileManager`.
+
+### Valid YAML { #valid-yaml }
+
+Since 1.6.0 `check` fails on front matter that is not valid YAML, with its file and line:
+
+```text
+errors: 1
+  - docs/rup/01-requirements/use-cases/openFile/README.md:4: front matter is not valid YAML, an unquoted value holds ": ": put the value in double quotes
+```
+
+Put in double quotes a value that holds a colon followed by a space or starts with `{` or `[`, and one
+that holds a space before `#`, which a YAML reader takes as the start of a comment. `new use-case` writes such values quoted.
+
+```yaml
+title: "Order: confirm"
+```
+
 ## Other documents
 
 | Documents | Front matter |

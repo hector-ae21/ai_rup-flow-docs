@@ -12,13 +12,14 @@ skill and states which one:
 
 ```console
 RUP version
-rup-flow Pro 2.1.0 (built on rup-flow free 1.5.0)
+rup-flow Pro 2.2.0 (built on rup-flow free 1.6.0)
 ```
 
 ## Compatibility
 
 | Pro | Contains free | Documentation line |
 | --- | --- | --- |
+| 2.2.0 | 1.6.0 | 1.6 |
 | 2.1.0 | 1.5.0 | 1.5 |
 | 2.0.1 | 1.4.1 | 1.4 |
 | 2.0.0 | 1.4.0 | 1.4 |
@@ -38,6 +39,29 @@ on the line of the free version it contains. Pages and rows marked
 after Pro 1.0.
 
 ## Pro changelog
+
+### 2.2.0
+
+Built on rup-flow free 1.6.0. Read [Update rup-flow](../releases/updating.md) before moving to it.
+
+#### Added
+
+- `check` warns about the elements a diagram draws without a name, about labels of two or more words that a [language tree](../guides/languages-and-lines.md#what-check-compares) keeps as the primary one writes them, and about rendered files without a source, and fails on front matter that is [not valid YAML](../reference/front-matter.md#valid-yaml).
+
+#### Changed
+
+- Findings accepted by [`naming.existing`](naming.md#existing) are no longer warnings: `check` prints `accepted: n` and lists them with `--all`.
+- The information table of a card can give an actor [a readable name](../reference/front-matter.md#actor-names) in English too, shown in the index and the diagrams; run `index` in a project that already does.
+- `migrate` offers `--keep-names` for any name outside the scheme that is not recorded yet, whichever version wrote the documentation.
+
+#### Fixed
+
+- A domain class written as `class "Order (draft)" as Order` was read by the first word of its text; the alias is its name in every check.
+- Names could not be recorded once `init` or `index` had rewritten the version of an older project.
+- `index` and `status` left behind the pictures of the diagrams they removed.
+- The naming checks of collaborations ignored `collaboration-*.puml`, and those of components ignored `components-*.puml`.
+- `new use-case`, `new use-cases` and `migrate` wrote front matter that is not valid YAML for values such as a title with a colon and a space, a leading `{` or a space before `#`; they are now written in double quotes and read back as typed.
+- The reference of the use cases named index markers that are no longer written, and that of languages said `outDir` chooses the primary tree, which `docLanguage` does.
 
 ### 2.1.0
 
