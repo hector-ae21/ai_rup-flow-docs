@@ -258,7 +258,7 @@ Free `1.6` y Pro `2.2`: qué ha cambiado y cómo se corresponden las versiones.
 <div class="site-callout" markdown>
 
 **Documentación actual:** este sitio describe rup-flow `1.6` (gratuita) y rup-flow
-Pro `2.2.0`. Usa el selector de versiones cuando trabajes con otra línea de versiones, para
+Pro `2.2.1`. Usa el selector de versiones cuando trabajes con otra línea de versiones, para
 que los comandos y la configuración coincidan con la skill que has instalado.
 [Cómo se corresponden las versiones](releases/versioning.md)
 

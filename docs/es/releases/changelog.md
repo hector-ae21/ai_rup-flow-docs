@@ -9,6 +9,13 @@ Cambios de la skill gratuita. El formato sigue [Keep a Changelog](https://keepac
 
 ## Sin publicar { #unreleased }
 
+## 1.6.1
+
+### Corregido { #fixed-1-6-1 }
+
+- Con `languages`, `check` pedía traducir una lista de valores separados por `/`, como `code / name / id(uuid)`.
+- Para los módulos de extensión, `check` daba por no dibujado un diagrama escrito dentro de un documento con varios bloques `@start`, cuyas imágenes van numeradas.
+
 ## 1.6.0
 
 ### Añadido

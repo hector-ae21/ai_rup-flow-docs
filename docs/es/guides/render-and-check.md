@@ -83,6 +83,7 @@ node scripts/rup.mjs check --root .
 | `the status panel is out of date` <span class="rup-pro-tag">Pro</span> | La documentación ha cambiado desde que `status` escribió el panel | Ejecuta `status` |
 | `cites ...` <span class="rup-pro-tag">Pro</span> | Una cita `path:line` nombra un fichero o una línea que no existe | Corrige la cita |
 | `is not in the rendered SVG`, `run into each other`, `is crossed by` <span class="rup-pro-tag">Pro</span> | El dibujo [pierde algo](../pro/drawing-review.md#what-a-drawing-loses) de lo que dice su fuente | Cambia la fuente y vuelve a dibujar |
+| `run over each other` <span class="rup-pro-tag">Pro</span> | Dos líneas de relación de un dibujo no se distinguen una de otra. Desde Pro 2.2.1 | Cambia la dirección de una de las relaciones y vuelve a dibujar |
 | `no entry point recognized` <span class="rup-pro-tag">Pro</span> | El proyecto tiene código y [no se ha encontrado ningún punto de entrada](../pro/use-case-discovery.md#entry-point-coverage) | Añade filas a `entry-points.csv` o corrige `codeRoot` |
 
 Desde Pro 2.0, en un proyecto con [perfil](../pro/profiles.md) se comprueban además sus
