@@ -16,6 +16,8 @@ Todo se ejecuta en tu máquina. Hay tres piezas en ejecución y dos almacenes.
 
 </div>
 
+[Abrir el código PlantUML](../../assets/diagrams/sources/containers.puml)
+
 | Elemento | Responsabilidad |
 | --- | --- |
 | Proceso del agente | Lee `SKILL.md` y las referencias, decide qué escribir, ejecuta la CLI y escribe los documentos |
@@ -48,6 +50,8 @@ para omitir los diagramas que no han cambiado.
 ![El analizador de argumentos alimenta al cargador de configuración, que alimenta a los comandos; los comandos usan el cargador de ediciones, los módulos de casos de uso, de idiomas y de árboles, el cliente de PlantUML, las pilas de fuentes y el escritor de instrucciones; el cargador de ediciones carga la extensión Pro cuando existe](../../assets/diagrams/dark/cli-components.svg#only-dark)
 
 </div>
+
+[Abrir el código PlantUML](../../assets/diagrams/sources/cli-components.puml)
 
 | Componente | Responsabilidad | Por qué está separado |
 | --- | --- | --- |

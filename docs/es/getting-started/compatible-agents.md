@@ -14,6 +14,8 @@ rup-flow no depende de un agente concreto. Llega a ellos de tres maneras.
 
 </div>
 
+[Abrir el código PlantUML](../../assets/diagrams/sources/agent-compatibility.puml)
+
 ## 1. El agente lee Agent Skills { #1-the-agent-reads-agent-skills }
 
 La skill sigue el formato abierto [Agent Skills](https://agentskills.io/specification).

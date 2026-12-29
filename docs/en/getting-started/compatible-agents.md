@@ -14,6 +14,8 @@ rup-flow does not depend on one agent. It reaches them in three ways.
 
 </div>
 
+[Open the PlantUML source](../../assets/diagrams/sources/agent-compatibility.puml)
+
 ## 1. The agent reads Agent Skills
 
 The skill follows the open [Agent Skills](https://agentskills.io/specification)

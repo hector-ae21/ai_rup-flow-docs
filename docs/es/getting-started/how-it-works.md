@@ -12,6 +12,8 @@ description: Las partes de rup-flow y de qué se encarga cada una.
 
 </div>
 
+[Abrir el código PlantUML](../../assets/diagrams/sources/system-context.puml)
+
 ## La skill { #the-skill }
 
 `SKILL.md` contiene las reglas de funcionamiento e indica al agente qué referencia leer

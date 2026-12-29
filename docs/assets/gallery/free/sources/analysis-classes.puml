@@ -1,0 +1,21 @@
+@startuml
+!theme plain
+hide empty members
+skinparam linetype polyline
+top to bottom direction
+
+class CreateOrderView <<boundary>>
+class OrderController <<control>>
+class Order <<entity>>
+class OrderLine <<entity>>
+class Product <<entity>>
+class Customer <<entity>>
+
+CreateOrderView --> OrderController
+OrderController --> Order
+OrderController --> Product
+OrderController --> Customer
+Order *-- OrderLine
+OrderLine --> Product
+
+@enduml

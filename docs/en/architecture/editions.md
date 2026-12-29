@@ -16,6 +16,8 @@ There is one CLI. Which edition you run depends on one file.
 
 </div>
 
+[Open the PlantUML source](../../assets/diagrams/sources/editions-overlay.puml)
+
 The free skill lives in the public repository, and the Pro repository mounts it as a submodule.
 The free package is the free skill, zipped. The Pro package is a copy of the free skill with
 the Pro overlay laid over it and the folder renamed `rup-flow-pro`. Files in the overlay

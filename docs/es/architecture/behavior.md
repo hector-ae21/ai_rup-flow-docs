@@ -17,6 +17,8 @@ confiar.
 
 </div>
 
+[Abrir el código PlantUML](../../assets/diagrams/sources/new-use-case.puml)
+
 1. La persona describe el caso de uso en lenguaje corriente.
 2. El agente ejecuta `new use-case` con lo que sabe: actor, paquete, objetivo.
 3. La CLI elige el siguiente identificador libre leyendo las fichas existentes, escribe solo
@@ -39,6 +41,8 @@ fichas, nunca se edita a mano.
 
 </div>
 
+[Abrir el código PlantUML](../../assets/diagrams/sources/render.puml)
+
 - Un diagrama está al día cuando su SVG es más reciente que su fuente; `--force` lo vuelve a
   dibujar todo, y un cambio de paleta lo hace automáticamente.
 - El fallo de un diagrama nunca detiene a los demás. El informe enumera lo que se ha
@@ -55,6 +59,8 @@ fichas, nunca se edita a mano.
 ![Actividad: la CLI arranca y comprueba si existe la entrada de Pro; si existe, carga la extensión Pro; si no, es la edición gratuita y se detiene con un aviso de Pro cuando el comando o la opción necesitan Pro; en ambos casos escribe el informe](../../assets/diagrams/dark/edition-loading.svg#only-dark)
 
 </div>
+
+[Abrir el código PlantUML](../../assets/diagrams/sources/edition-loading.puml)
 
 La edición se decide una sola vez, al arrancar, en función de un fichero. Un comando que
 necesita Pro nunca se ejecuta a medias en la edición gratuita: se detiene antes de hacer

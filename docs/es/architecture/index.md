@@ -23,6 +23,8 @@ acaba de llegar.
 
 </div>
 
+[Abrir el código PlantUML](../../assets/diagrams/sources/system-context.puml)
+
 La persona nunca habla directamente con rup-flow. Habla con un agente. El agente lee las
 reglas de la skill, ejecuta la CLI para los pasos mecánicos y escribe él mismo los
 documentos, porque entender un negocio es la parte que necesita un modelo de lenguaje. Cada

@@ -15,6 +15,8 @@ boundary it touches.
 
 </div>
 
+[Open the PlantUML source](../../assets/diagrams/sources/trust-boundaries.puml)
+
 ## On your machine
 
 | It does | Where |
