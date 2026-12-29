@@ -15,6 +15,8 @@ las fronteras que toca.
 
 </div>
 
+[Abrir el código PlantUML](../../assets/diagrams/sources/trust-boundaries.puml)
+
 ## En tu máquina { #on-your-machine }
 
 | Qué hace | Dónde |

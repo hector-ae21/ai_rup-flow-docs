@@ -18,6 +18,8 @@ construido a partir de él, no el código fuente.
 
 </div>
 
+[Abrir el código PlantUML](../../assets/diagrams/sources/branch-model.puml)
+
 | Repositorio | Contiene | Etiqueta de Git | Paquete |
 | --- | --- | --- | --- |
 | [ai_rup-flow](https://github.com/hector-ae21/ai_rup-flow), público | La edición gratuita | `vMAJOR.MINOR.PATCH` | `rup-flow-free-<version>.zip` |
@@ -36,6 +38,8 @@ Pro siempre contiene una versión gratuita conocida, y el paquete Pro la indica.
 ![Una pull request ejecuta la CI; cuando la CI está completa, se fusiona; una etiqueta de Git con la versión incrementada y el registro de cambios escrito inicia el workflow de publicación, que comprueba, construye y empaqueta; la release de GitHub lleva el ZIP versionado, que se sube a la ficha del marketplace](../../assets/diagrams/dark/release-pipeline.svg#only-dark)
 
 </div>
+
+[Abrir el código PlantUML](../../assets/diagrams/sources/release-pipeline.puml)
 
 | Job | Comprobaciones |
 | --- | --- |

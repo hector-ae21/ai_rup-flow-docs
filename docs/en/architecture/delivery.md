@@ -18,6 +18,8 @@ not the source.
 
 </div>
 
+[Open the PlantUML source](../../assets/diagrams/sources/branch-model.puml)
+
 | Repository | Holds | Tag | Package |
 | --- | --- | --- | --- |
 | [ai_rup-flow](https://github.com/hector-ae21/ai_rup-flow), public | The free edition | `vMAJOR.MINOR.PATCH` | `rup-flow-free-<version>.zip` |
@@ -36,6 +38,8 @@ changes through pull requests with `CI complete`.
 ![A pull request runs CI; once CI is complete it is merged; a tag with the version bumped and the changelog written starts the release workflow, which checks, builds and packages; the GitHub release carries the versioned ZIP, which is uploaded to the marketplace listing](../../assets/diagrams/dark/release-pipeline.svg#only-dark)
 
 </div>
+
+[Open the PlantUML source](../../assets/diagrams/sources/release-pipeline.puml)
 
 | Job | Checks |
 | --- | --- |

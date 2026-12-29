@@ -14,31 +14,7 @@ La primera estructura del software derivada de los casos de uso: lo que toca el 
 
 </div>
 
-## Fuente { #source }
-
-```text
-@startuml
-!theme plain
-hide empty members
-skinparam linetype polyline
-top to bottom direction
-
-class CreateOrderView <<boundary>>
-class OrderController <<control>>
-class Order <<entity>>
-class OrderLine <<entity>>
-class Product <<entity>>
-class Customer <<entity>>
-
-CreateOrderView --> OrderController
-OrderController --> Order
-OrderController --> Product
-OrderController --> Customer
-Order *-- OrderLine
-OrderLine --> Product
-
-@enduml
-```
+[Abrir el código PlantUML](../../assets/gallery/free/sources/analysis-classes.puml)
 
 ## Estereotipos { #stereotypes }
 

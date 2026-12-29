@@ -16,6 +16,8 @@ Everything runs on your machine. There are three runtime pieces and two stores.
 
 </div>
 
+[Open the PlantUML source](../../assets/diagrams/sources/containers.puml)
+
 | Element | Responsibility |
 | --- | --- |
 | Agent process | Reads `SKILL.md` and the references, decides what to write, runs the CLI and writes the documents |
@@ -48,6 +50,8 @@ diagrams are skipped.
 ![The argument parser feeds the configuration loader, which feeds the commands; the commands use the edition loader, the use-case, language and tree modules, the PlantUML client, the font stacks and the instruction writer; the edition loader loads the Pro extension when it exists](../../assets/diagrams/dark/cli-components.svg#only-dark)
 
 </div>
+
+[Open the PlantUML source](../../assets/diagrams/sources/cli-components.puml)
 
 | Component | Responsibility | Reason it is separate |
 | --- | --- | --- |

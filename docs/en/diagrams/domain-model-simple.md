@@ -14,29 +14,7 @@ and importance levels are left out; the entity dictionary carries the detail.
 
 </div>
 
-## Source
-
-```text
-@startuml
-!theme plain
-hide empty members
-hide circle
-skinparam linetype polyline
-top to bottom direction
-
-class Order
-class Customer
-class OrderLine
-class Product
-class Address
-
-Customer "1" -down- "0..*" Order
-Order "1" *-down- "1..*" OrderLine
-OrderLine "0..*" -down-> "1" Product
-Order "0..*" -down-> "1" Address
-
-@enduml
-```
+[Open the PlantUML source](../../assets/gallery/free/sources/domain-model-simple.puml)
 
 ## How to draw it
 

@@ -16,6 +16,8 @@ Three scenarios show how the pieces cooperate. Each one is a rule you can rely o
 
 </div>
 
+[Open the PlantUML source](../../assets/diagrams/sources/new-use-case.puml)
+
 1. The person states the use case in plain language.
 2. The agent runs `new use-case` with what it knows: actor, package, goal.
 3. The CLI chooses the next free identifier by reading the existing cards, writes only the
@@ -37,6 +39,8 @@ files are skipped. And the index is always derived from the cards, never edited 
 
 </div>
 
+[Open the PlantUML source](../../assets/diagrams/sources/render.puml)
+
 - A diagram is up to date when its SVG is newer than its source; `--force` redraws
   everything, and a change of palette does so automatically.
 - A failure of one diagram never stops the others. The report lists what was drawn,
@@ -52,6 +56,8 @@ files are skipped. And the index is always derived from the cards, never edited 
 ![Activity: the CLI starts and checks whether the Pro entry exists; if so it loads the Pro extension; if not it is the free edition and stops with a Pro notice when the command or flag needs Pro; either way it writes the report](../../assets/diagrams/dark/edition-loading.svg#only-dark)
 
 </div>
+
+[Open the PlantUML source](../../assets/diagrams/sources/edition-loading.puml)
 
 The edition is decided once, at start, by one file. A command that needs Pro never
 half-runs in the free edition: it stops before doing any work and says which part is

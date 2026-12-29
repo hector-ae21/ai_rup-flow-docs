@@ -21,6 +21,8 @@ This section explains how the pieces fit, in the order a newcomer needs them.
 
 </div>
 
+[Open the PlantUML source](../../assets/diagrams/sources/system-context.puml)
+
 The person never talks to rup-flow directly. They talk to an agent. The agent reads the
 rules of the skill, runs the CLI for the mechanical steps and writes the documents
 itself, because understanding a business is the part that needs a language model. Each

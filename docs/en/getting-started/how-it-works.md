@@ -12,6 +12,8 @@ description: The parts of rup-flow and what each one is responsible for.
 
 </div>
 
+[Open the PlantUML source](../../assets/diagrams/sources/system-context.puml)
+
 ## The skill
 
 `SKILL.md` holds the operating rules and tells the agent which reference to read

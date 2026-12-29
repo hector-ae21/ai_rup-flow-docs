@@ -14,31 +14,7 @@ The first software structure derived from the use cases: what the user touches
 
 </div>
 
-## Source
-
-```text
-@startuml
-!theme plain
-hide empty members
-skinparam linetype polyline
-top to bottom direction
-
-class CreateOrderView <<boundary>>
-class OrderController <<control>>
-class Order <<entity>>
-class OrderLine <<entity>>
-class Product <<entity>>
-class Customer <<entity>>
-
-CreateOrderView --> OrderController
-OrderController --> Order
-OrderController --> Product
-OrderController --> Customer
-Order *-- OrderLine
-OrderLine --> Product
-
-@enduml
-```
+[Open the PlantUML source](../../assets/gallery/free/sources/analysis-classes.puml)
 
 ## Stereotypes
 

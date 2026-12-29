@@ -14,29 +14,7 @@ atributos y los niveles de importancia; el detalle está en el diccionario de en
 
 </div>
 
-## Fuente { #source }
-
-```text
-@startuml
-!theme plain
-hide empty members
-hide circle
-skinparam linetype polyline
-top to bottom direction
-
-class Order
-class Customer
-class OrderLine
-class Product
-class Address
-
-Customer "1" -down- "0..*" Order
-Order "1" *-down- "1..*" OrderLine
-OrderLine "0..*" -down-> "1" Product
-Order "0..*" -down-> "1" Address
-
-@enduml
-```
+[Abrir el código PlantUML](../../assets/gallery/free/sources/domain-model-simple.puml)
 
 ## Cómo dibujarlo { #how-to-draw-it }
 

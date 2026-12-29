@@ -16,6 +16,8 @@ Hay una sola CLI. La edición que ejecutas depende de un fichero.
 
 </div>
 
+[Abrir el código PlantUML](../../assets/diagrams/sources/editions-overlay.puml)
+
 La skill gratuita está en el repositorio público, y el repositorio Pro la incorpora como submódulo.
 El paquete gratuito es la skill gratuita, comprimida en ZIP. El paquete Pro es una copia de
 la skill gratuita con la capa Pro superpuesta y la carpeta renombrada a `rup-flow-pro`. Los
