@@ -3529,9 +3529,47 @@
 <h1 id="structure">Structure<a class="headerlink" href="#structure" title="Permanent link">&para;</a></h1>
 <h2 id="what-runs-where">What runs where<a class="headerlink" href="#what-runs-where" title="Permanent link">&para;</a></h2>
 <p>Everything runs on your machine. There are three runtime pieces and two stores.</p>
+<div class="site-switch">
+<div aria-label="Diagram view" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagram</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>UML code</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Scrollable UML diagram of the runtime containers" class="site-diagram" role="region" tabindex="0">
 <p><img alt="The agent process reads the skill folder and runs a Node.js process for each command; the Node.js process reads and writes the project folder and sends diagram sources to a Docker container that answers with SVG" src="../../assets/diagrams/light/containers.svg#only-light" />
 <img alt="The agent process reads the skill folder and runs a Node.js process for each command; the Node.js process reads and writes the project folder and sends diagram sources to a Docker container that answers with SVG" src="../../assets/diagrams/dark/containers.svg#only-dark" /></p>
+</div>
+<div class="site-switch__source">
+<div aria-label="UML code" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml containers
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>rectangle &quot;Your machine&quot; as Machine {
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>  rectangle &quot;Agent process\nreads SKILL.md, calls the CLI&quot; as Agent
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>  rectangle &quot;Node.js process\nrup.mjs, one run per command&quot; as Node
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>  database &quot;Skill folder\nSKILL.md, references, templates, editions.json&quot; as SkillDir
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>  database &quot;Project folder\nrup.config.json and docs/rup&quot; as Project
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>  rectangle &quot;Docker container\nPlantUML server on 127.0.0.1:8085&quot; as Docker
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>}
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>Agent --&gt; SkillDir : reads
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>Agent --&gt; Node : shell command
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>Node --&gt; SkillDir : templates, catalogue
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>Node --&gt; Project : reads and writes
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>Node --&gt; Docker : HTTP, diagram source
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>Docker --&gt; Node : SVG
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>Agent --&gt; Project : writes documents
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>note bottom of Docker
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>  Published on the loopback interface only,
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>  with the SANDBOX security profile.
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>end note
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>@enduml
+</span></code></pre></div>
+</div>
+<p><a href="../../assets/diagrams/sources/containers.puml">Open the PlantUML source</a></p>
+</div>
+</div>
 </div>
 <table>
 <thead>
@@ -3606,9 +3644,58 @@ diagrams are skipped.</p>
 </tbody>
 </table>
 <h2 id="inside-the-cli">Inside the CLI<a class="headerlink" href="#inside-the-cli" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Diagram view" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-2" value="drawing" checked><span>Diagram</span></label>
+<label><input type="radio" name="site-switch-2" value="source"><span>UML code</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Scrollable UML diagram of the components of the CLI" class="site-diagram" role="region" tabindex="0">
 <p><img alt="The argument parser feeds the configuration loader, which feeds the commands; the commands use the edition loader, the use-case, language and tree modules, the PlantUML client, the font stacks and the instruction writer; the edition loader loads the Pro extension when it exists" src="../../assets/diagrams/light/cli-components.svg#only-light" />
 <img alt="The argument parser feeds the configuration loader, which feeds the commands; the commands use the edition loader, the use-case, language and tree modules, the PlantUML client, the font stacks and the instruction writer; the edition loader loads the Pro extension when it exists" src="../../assets/diagrams/dark/cli-components.svg#only-dark" /></p>
+</div>
+<div class="site-switch__source">
+<div aria-label="UML code" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>@startuml cli-components
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>!include _theme.iuml
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>package &quot;scripts/rup.mjs&quot; as Main {
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>  rectangle &quot;Argument parser&quot; as Args
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>  rectangle &quot;Configuration loader\ndefaults, file, flags&quot; as Config
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>  rectangle &quot;Commands\ninit, new, index, render, check,\neditions, version, instructions, server&quot; as Commands
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>}
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>package &quot;scripts/lib&quot; as Lib {
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>  rectangle &quot;edition.mjs\nedition loader and Pro notices&quot; as Edition
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>  rectangle &quot;usecases.mjs\ncards, index, navigation&quot; as UseCases
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>  rectangle &quot;language.mjs\nwords of each language&quot; as Language
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>  rectangle &quot;trees.mjs\nlanguage trees and base&quot; as Trees
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>  rectangle &quot;plantuml.mjs\nserver client&quot; as Client
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>  rectangle &quot;svgfonts.mjs\nfont stacks of the SVG&quot; as Fonts
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>  rectangle &quot;instructions.mjs\nagent instruction blocks&quot; as Instructions
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>}
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>package &quot;scripts/pro (Pro only)&quot; as Pro {
+</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>  rectangle &quot;themes, mermaid, explorer,\nuse-case diagrams, scan&quot; as Extension
+</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>}
+</span><span id="__span-1-23"><a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>
+</span><span id="__span-1-24"><a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a>Args --&gt; Config
+</span><span id="__span-1-25"><a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a>Config --&gt; Commands
+</span><span id="__span-1-26"><a id="__codelineno-1-26" name="__codelineno-1-26" href="#__codelineno-1-26"></a>Commands --&gt; Edition
+</span><span id="__span-1-27"><a id="__codelineno-1-27" name="__codelineno-1-27" href="#__codelineno-1-27"></a>Commands --&gt; UseCases
+</span><span id="__span-1-28"><a id="__codelineno-1-28" name="__codelineno-1-28" href="#__codelineno-1-28"></a>Commands --&gt; Language
+</span><span id="__span-1-29"><a id="__codelineno-1-29" name="__codelineno-1-29" href="#__codelineno-1-29"></a>Commands --&gt; Trees
+</span><span id="__span-1-30"><a id="__codelineno-1-30" name="__codelineno-1-30" href="#__codelineno-1-30"></a>Commands --&gt; Client
+</span><span id="__span-1-31"><a id="__codelineno-1-31" name="__codelineno-1-31" href="#__codelineno-1-31"></a>Commands --&gt; Fonts
+</span><span id="__span-1-32"><a id="__codelineno-1-32" name="__codelineno-1-32" href="#__codelineno-1-32"></a>Commands --&gt; Instructions
+</span><span id="__span-1-33"><a id="__codelineno-1-33" name="__codelineno-1-33" href="#__codelineno-1-33"></a>Edition ..&gt; Extension : loads when\nscripts/pro/index.mjs exists
+</span><span id="__span-1-34"><a id="__codelineno-1-34" name="__codelineno-1-34" href="#__codelineno-1-34"></a>Commands ..&gt; Extension : calls its hooks
+</span><span id="__span-1-35"><a id="__codelineno-1-35" name="__codelineno-1-35" href="#__codelineno-1-35"></a>@enduml
+</span></code></pre></div>
+</div>
+<p><a href="../../assets/diagrams/sources/cli-components.puml">Open the PlantUML source</a></p>
+</div>
+</div>
 </div>
 <table>
 <thead>

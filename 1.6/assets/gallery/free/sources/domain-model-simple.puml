@@ -1,0 +1,19 @@
+@startuml
+!theme plain
+hide empty members
+hide circle
+skinparam linetype polyline
+top to bottom direction
+
+class Order
+class Customer
+class OrderLine
+class Product
+class Address
+
+Customer "1" -down- "0..*" Order
+Order "1" *-down- "1..*" OrderLine
+OrderLine "0..*" -down-> "1" Product
+Order "0..*" -down-> "1" Address
+
+@enduml

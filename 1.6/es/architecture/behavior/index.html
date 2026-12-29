@@ -3530,9 +3530,45 @@
 <p>Tres escenarios muestran cómo cooperan las piezas. Cada uno es una regla en la que puedes
 confiar.</p>
 <h2 id="adding-a-use-case">Añadir un caso de uso<a class="headerlink" href="#adding-a-use-case" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Secuencia UML desplazable de cómo se añade un caso de uso" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Secuencia: la persona pide un caso de uso, el agente ejecuta new use-case, la CLI elige el siguiente identificador, escribe los ficheros que faltan y actualiza el índice, el agente rellena la ficha, ejecuta check e informa de lo que ha hecho" src="../../../assets/diagrams/light/new-use-case.svg#only-light" />
 <img alt="Secuencia: la persona pide un caso de uso, el agente ejecuta new use-case, la CLI elige el siguiente identificador, escribe los ficheros que faltan y actualiza el índice, el agente rellena la ficha, ejecuta check e informa de lo que ha hecho" src="../../../assets/diagrams/dark/new-use-case.svg#only-dark" /></p>
+</div>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml new-use-case
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>skinparam sequenceMessageAlign center
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>actor &quot;Person&quot; as Person
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>participant &quot;Agent&quot; as Agent
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>participant &quot;CLI&quot; as CLI
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>database &quot;Templates&quot; as Templates
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>database &quot;Project&quot; as Project
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>Person -&gt; Agent : &quot;Add the use case cancelOrder&quot;
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>Agent -&gt; CLI : new use-case cancelOrder --actor Customer
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>CLI -&gt; Project : next free identifier (UC-xxx)
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>CLI -&gt; Templates : card and specification
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>CLI -&gt; Project : write the files that do not exist yet
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>CLI -&gt; Project : refresh the use-case index
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>CLI --&gt; Agent : report: created, skipped, index
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>Agent -&gt; Project : fill the card from what the person said
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>Agent -&gt; CLI : check
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>CLI --&gt; Agent : errors and warnings
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>Agent --&gt; Person : files, open questions, what was not checked
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>@enduml
+</span></code></pre></div>
+</div>
+<p><a href="../../../assets/diagrams/sources/new-use-case.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
 </div>
 <ol>
 <li>La persona describe el caso de uso en lenguaje corriente.</li>
@@ -3548,9 +3584,45 @@ confiar.</p>
 trabajo, porque los ficheros existentes se omiten. Y el índice siempre se deriva de las
 fichas, nunca se edita a mano.</p>
 <h2 id="rendering-diagrams">Renderizar diagramas<a class="headerlink" href="#rendering-diagrams" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-2" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-2" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Secuencia UML desplazable del renderizado de diagramas" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Secuencia: la CLI busca todos los fuentes, envía al servidor PlantUML cada uno que no esté al día, escribe el SVG junto al fuente si va bien y anota el diagrama como fallido si hay un error; después registra el estado del renderizado y sale con código 1 si algo ha fallado" src="../../../assets/diagrams/light/render.svg#only-light" />
 <img alt="Secuencia: la CLI busca todos los fuentes, envía al servidor PlantUML cada uno que no esté al día, escribe el SVG junto al fuente si va bien y anota el diagrama como fallido si hay un error; después registra el estado del renderizado y sale con código 1 si algo ha fallado" src="../../../assets/diagrams/dark/render.svg#only-dark" /></p>
+</div>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>@startuml render
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>!include _theme.iuml
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>skinparam sequenceMessageAlign center
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>participant &quot;CLI&quot; as CLI
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>participant &quot;Project&quot; as Project
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>participant &quot;PlantUML server&quot; as Server
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>CLI -&gt; Project : find every .puml source
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>loop each diagram not up to date
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>  CLI -&gt; Server : POST /svg with the source
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>  alt syntax error or server down
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>    Server --&gt; CLI : error
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>    CLI -&gt; CLI : add to the failed list
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>  else drawn
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>    Server --&gt; CLI : SVG
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>    CLI -&gt; Project : write name.svg next to the source
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>  end
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>end
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>CLI -&gt; Project : record the render state
+</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>CLI --&gt; CLI : exit 1 if anything failed
+</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>@enduml
+</span></code></pre></div>
+</div>
+<p><a href="../../../assets/diagrams/sources/render.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
 </div>
 <ul>
 <li>Un diagrama está al día cuando su SVG es más reciente que su fuente; <code>--force</code> lo vuelve a
@@ -3562,9 +3634,43 @@ fichas, nunca se edita a mano.</p>
   ejecución interrumpida nunca deja media imagen.</li>
 </ul>
 <h2 id="starting-the-cli">Arrancar la CLI<a class="headerlink" href="#starting-the-cli" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-3" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-3" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Actividad UML desplazable de cómo elige la CLI su edición" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Actividad: la CLI arranca y comprueba si existe la entrada de Pro; si existe, carga la extensión Pro; si no, es la edición gratuita y se detiene con un aviso de Pro cuando el comando o la opción necesitan Pro; en ambos casos escribe el informe" src="../../../assets/diagrams/light/edition-loading.svg#only-light" />
 <img alt="Actividad: la CLI arranca y comprueba si existe la entrada de Pro; si existe, carga la extensión Pro; si no, es la edición gratuita y se detiene con un aviso de Pro cuando el comando o la opción necesitan Pro; en ambos casos escribe el informe" src="../../../assets/diagrams/dark/edition-loading.svg#only-dark" /></p>
+</div>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>@startuml edition-loading
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>!include _theme.iuml
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>start
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>:CLI starts;
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>if (scripts/pro/index.mjs exists?) then (yes)
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>  :Load the Pro extension;
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>  :Pro edition: all templates,\nthemes, Mermaid, explorer, scan;
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>else (no)
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>  :Free edition;
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>  if (command or flag needs Pro?) then (yes)
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>    :Stop with the Pro notice,\nexit code 1;
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>    stop
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>  else (no)
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>    :Run;
+</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>  endif
+</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a>endif
+</span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a>:Write the report;
+</span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a>stop
+</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a>@enduml
+</span></code></pre></div>
+</div>
+<p><a href="../../../assets/diagrams/sources/edition-loading.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
 </div>
 <p>La edición se decide una sola vez, al arrancar, en función de un fichero. Un comando que
 necesita Pro nunca se ejecuta a medias en la edición gratuita: se detiene antes de hacer

@@ -1,0 +1,31 @@
+@startuml
+!theme plain
+skinparam linetype polyline
+hide empty description
+top to bottom direction
+
+state "createOrder" as createOrder {
+  state "CustomerTurn" as CustomerTurn
+  state "OrderSummary" as OrderSummary
+  state check <<choice>>
+  state "OrderPlaced" as OrderPlaced
+
+  [*] -down[bold]-> CustomerTurn
+  CustomerTurn -[bold]-> OrderSummary : check out
+  OrderSummary -[bold]-> check : confirm address
+  check -[bold]-> OrderPlaced : [lines and address valid]
+  check -up[dashed]-> CustomerTurn : error: [stock exceeded]
+  check -up[dashed]-> CustomerTurn : error: [address incomplete]
+  OrderPlaced -[bold]-> [*]
+
+  note right of OrderSummary
+    System: shows lines, totals
+    and the address form
+  end note
+  note right of OrderPlaced
+    System: creates the order,
+    reserves stock, shows its number
+  end note
+}
+
+@enduml

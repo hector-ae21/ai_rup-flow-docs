@@ -3551,9 +3551,51 @@
 <h1 id="editions-and-the-extension-point">Editions and the extension point<a class="headerlink" href="#editions-and-the-extension-point" title="Permanent link">&para;</a></h1>
 <p>There is one CLI. Which edition you run depends on one file.</p>
 <h2 id="assembly">Assembly<a class="headerlink" href="#assembly" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Diagram view" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagram</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>UML code</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Scrollable UML diagram of how the Pro package is assembled from the free skill and the Pro overlay" class="site-diagram" role="region" tabindex="0">
 <p><img alt="The free repository holds the free skill, the CLI and the catalogue and becomes the free package; the Pro repository adds an overlay with the extension, templates, references, packs, libraries and subagents, which is laid over a copy of the free skill to make the Pro package" src="../../assets/diagrams/light/editions-overlay.svg#only-light" />
 <img alt="The free repository holds the free skill, the CLI and the catalogue and becomes the free package; the Pro repository adds an overlay with the extension, templates, references, packs, libraries and subagents, which is laid over a copy of the free skill to make the Pro package" src="../../assets/diagrams/dark/editions-overlay.svg#only-dark" /></p>
+</div>
+<div class="site-switch__source">
+<div aria-label="UML code" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml editions-overlay
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>package &quot;Free repository&quot; as Free {
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>  rectangle &quot;SKILL.md, references, templates\nthe free workflow&quot; as FreeSkill
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>  rectangle &quot;CLI\nloads an extension when present&quot; as FreeCli
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>  rectangle &quot;editions.json\nthe catalogue&quot; as Catalogue
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>}
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>package &quot;Pro repository: pro/overlay&quot; as Pro {
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>  rectangle &quot;scripts/pro\nthemes, Mermaid, explorer,\nuse-case diagrams, scan&quot; as Extension
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>  rectangle &quot;Templates and references\nthe full workflow&quot; as ProTemplates
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>  rectangle &quot;Packs, domain libraries\nand subagents&quot; as Extras
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>}
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>rectangle &quot;rup-flow-pro package\none skill, both sets&quot; as Package
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>rectangle &quot;rup-flow-free package&quot; as FreePackage
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>FreeSkill --&gt; FreePackage : zip
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>FreeCli --&gt; FreePackage : zip
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>Catalogue --&gt; FreePackage : zip
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>FreeSkill --&gt; Package : copied
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>FreeCli --&gt; Package : copied
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>Catalogue --&gt; Package : copied
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>Extension --&gt; Package : laid over
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>ProTemplates --&gt; Package : laid over
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>Extras --&gt; Package : added
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>@enduml
+</span></code></pre></div>
+</div>
+<p><a href="../../assets/diagrams/sources/editions-overlay.puml">Open the PlantUML source</a></p>
+</div>
+</div>
 </div>
 <p>The free skill lives in the public repository, and the Pro repository mounts it as a submodule.
 The free package is the free skill, zipped. The Pro package is a copy of the free skill with

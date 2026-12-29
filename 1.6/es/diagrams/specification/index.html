@@ -1475,17 +1475,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#source" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Fuente
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#conventions" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3426,17 +3415,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#source" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Fuente
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#conventions" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3486,10 +3464,17 @@
 <p>La especificación es la fuente de verdad del comportamiento de un caso de uso: un diagrama
 de estados de la conversación entre el actor y el sistema. La ficha describe los mismos
 caminos con palabras; si divergen, gana la especificación y se corrige la ficha.</p>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Diagrama de estados UML desplazable del caso de uso createOrder()" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Diagrama de estados del caso de uso createOrder(): CustomerTurn, OrderSummary, una decisión y OrderPlaced, con el camino principal y dos caminos de error de vuelta al inicio" src="../../../assets/gallery/free/specification.svg" /></p>
 </div>
-<h2 id="source">Fuente<a class="headerlink" href="#source" title="Permanent link">&para;</a></h2>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
 <div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!theme plain
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>skinparam linetype polyline
@@ -3522,6 +3507,11 @@ caminos con palabras; si divergen, gana la especificación y se corrige la ficha
 </span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>
 </span><span id="__span-0-31"><a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>@enduml
 </span></code></pre></div>
+</div>
+<p><a href="../../../assets/gallery/free/sources/specification.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
+</div>
 <h2 id="conventions">Convenciones<a class="headerlink" href="#conventions" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Un estado compuesto con el nombre del caso de uso; los estados interiores dicen de quién es el turno o qué se muestra.</li>

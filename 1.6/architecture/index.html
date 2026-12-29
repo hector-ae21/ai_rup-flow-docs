@@ -3473,9 +3473,48 @@ structure, keeping an index in sync, drawing diagrams and checking the result. T
 no service, no account and no dependency to install beyond Node.js 18.</p>
 <p>This section explains how the pieces fit, in the order a newcomer needs them.</p>
 <h2 id="the-shape-in-one-picture">The shape in one picture<a class="headerlink" href="#the-shape-in-one-picture" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Diagram view" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagram</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>UML code</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Scrollable UML diagram of the system context of rup-flow" class="site-diagram" role="region" tabindex="0">
 <p><img alt="A person asks an AI coding agent; the agent reads the rup-flow skill, runs its CLI and writes the project files; the CLI draws diagrams through a PlantUML server on the same machine" src="../assets/diagrams/light/system-context.svg#only-light" />
 <img alt="A person asks an AI coding agent; the agent reads the rup-flow skill, runs its CLI and writes the project files; the CLI draws diagrams through a PlantUML server on the same machine" src="../assets/diagrams/dark/system-context.svg#only-dark" /></p>
+</div>
+<div class="site-switch__source">
+<div aria-label="UML code" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml system-context
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>actor &quot;Developer or analyst&quot; as Person
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>rectangle &quot;AI coding agent\nClaude, Codex, Gemini, Cursor, Copilot and others&quot; as Agent
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>package &quot;rup-flow&quot; as Skill {
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>  rectangle &quot;Skill\nSKILL.md and references&quot; as Rules
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>  rectangle &quot;CLI\nrup.mjs&quot; as CLI
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>  rectangle &quot;Templates and catalogue&quot; as Templates
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>}
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>database &quot;Project\nrup.config.json and the documentation folder&quot; as Files
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>rectangle &quot;PlantUML server\nlocal Docker container&quot; as PlantUML
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>Person --&gt; Agent : asks in plain language
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>Agent --&gt; Rules : reads the rules
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>Agent --&gt; CLI : runs commands
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>CLI --&gt; Templates : fills
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>CLI --&gt; Files : reads and writes
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>CLI --&gt; PlantUML : diagram sources
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>PlantUML --&gt; CLI : SVG
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>Agent --&gt; Person : report of what was done,\nopen questions, unchecked items
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>@enduml
+</span></code></pre></div>
+</div>
+<p><a href="../assets/diagrams/sources/system-context.puml">Open the PlantUML source</a></p>
+</div>
+</div>
 </div>
 <p>The person never talks to rup-flow directly. They talk to an agent. The agent reads the
 rules of the skill, runs the CLI for the mechanical steps and writes the documents

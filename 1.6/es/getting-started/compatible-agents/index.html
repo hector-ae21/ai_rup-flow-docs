@@ -3506,9 +3506,40 @@
 
 <h1 id="agentes-compatibles">Agentes compatibles<a class="headerlink" href="#agentes-compatibles" title="Permanent link">&para;</a></h1>
 <p>rup-flow no depende de un agente concreto. Llega a ellos de tres maneras.</p>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Diagrama UML desplazable de cómo cada tipo de agente llega a la CLI" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Los agentes que leen Agent Skills cargan la carpeta de la skill; los que leen un fichero de instrucciones leen un bloque que apunta a ella; cualquier otro agente con terminal usa el fichero portable" src="../../../assets/diagrams/light/agent-compatibility.svg#only-light" />
 <img alt="Los agentes que leen Agent Skills cargan la carpeta de la skill; los que leen un fichero de instrucciones leen un bloque que apunta a ella; cualquier otro agente con terminal usa el fichero portable" src="../../../assets/diagrams/dark/agent-compatibility.svg#only-dark" /></p>
+</div>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml agent-compatibility
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>rectangle &quot;Reads Agent Skills\nClaude Code, Claude web, Codex,\nGemini CLI and others&quot; as Skills
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>rectangle &quot;Reads an instruction file\nCursor, Copilot, Windsurf, Cline,\nRoo, Kilo, Continue, Junie,\nAmazon Q, Zed, Aider&quot; as Files
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>rectangle &quot;Any other agent\nwith a shell&quot; as Other
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>rectangle &quot;Skill folder\n.claude/skills or .agents/skills&quot; as Folder
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>rectangle &quot;Instruction block\nwritten by rup.mjs instructions&quot; as Block
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>rectangle &quot;CLI\nrup.mjs&quot; as CLI
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>Skills --&gt; Folder : loads on demand
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>Files --&gt; Block : reads
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>Other --&gt; Block : portable file RUP-FLOW.md
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>Block --&gt; Folder : points to
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>Folder --&gt; CLI : scripts/rup.mjs
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>@enduml
+</span></code></pre></div>
+</div>
+<p><a href="../../../assets/diagrams/sources/agent-compatibility.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
 </div>
 <h2 id="1-the-agent-reads-agent-skills">1. El agente lee Agent Skills<a class="headerlink" href="#1-the-agent-reads-agent-skills" title="Permanent link">&para;</a></h2>
 <p>La skill sigue el formato abierto <a href="https://agentskills.io/specification">Agent Skills</a>.
@@ -3518,7 +3549,7 @@ la carpeta donde el cliente busca las skills (<a href="../installation/">instala
 <p>Las herramientas que leen un fichero de reglas reciben un pequeño bloque que las dirige a la skill. El
 comando <code>instructions</code> lo escribe, lo reemplaza entre sus marcadores cuando lo vuelves
 a ejecutar y nunca toca el resto del fichero:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="go">node scripts/rup.mjs instructions --target cursor,windsurf --root .</span>
+<div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="go">node scripts/rup.mjs instructions --target cursor,windsurf --root .</span>
 </span></code></pre></div>
 <table>
 <thead>
@@ -3613,9 +3644,9 @@ una herramienta ha cambiado de carpeta, escribe el fichero <code>portable</code>
 <p>Un agente capaz de leer un fichero y ejecutar un comando puede usar rup-flow. Escribe el
 fichero portable, pide al agente que lo lea y seguirá las mismas reglas y ejecutará la
 misma CLI:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="go">node scripts/rup.mjs instructions --target portable --root .</span>
+<div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="go">node scripts/rup.mjs instructions --target portable --root .</span>
 </span></code></pre></div>
-<div class="highlight"><span class="filename">Prompt</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>Read RUP-FLOW.md and use rup-flow to document this system in docs/rup.
+<div class="highlight"><span class="filename">Prompt</span><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Read RUP-FLOW.md and use rup-flow to document this system in docs/rup.
 </span></code></pre></div>
 <h2 id="what-every-agent-must-be-able-to-do">Lo que todo agente debe poder hacer<a class="headerlink" href="#what-every-agent-must-be-able-to-do" title="Permanent link">&para;</a></h2>
 <table>

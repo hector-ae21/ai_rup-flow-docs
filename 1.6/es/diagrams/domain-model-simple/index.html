@@ -1444,17 +1444,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#source" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Fuente
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#how-to-draw-it" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3426,17 +3415,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#source" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Fuente
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#how-to-draw-it" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3485,10 +3463,17 @@
 <h1 id="modelo-de-dominio-simplificado">Modelo de dominio simplificado<a class="headerlink" href="#modelo-de-dominio-simplificado" title="Permanent link">&para;</a></h1>
 <p>Los conceptos de negocio del proyecto y las relaciones entre ellos. Se omiten los
 atributos y los niveles de importancia; el detalle está en el diccionario de entidades.</p>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Diagrama de clases UML desplazable del modelo de dominio simplificado" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Modelo de dominio simplificado de una tienda online con Order, OrderLine, Customer, Product y Address" src="../../../assets/gallery/free/domain-model-simple.svg" /></p>
 </div>
-<h2 id="source">Fuente<a class="headerlink" href="#source" title="Permanent link">&para;</a></h2>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
 <div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!theme plain
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>hide empty members
@@ -3509,6 +3494,11 @@ atributos y los niveles de importancia; el detalle está en el diccionario de en
 </span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>
 </span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>@enduml
 </span></code></pre></div>
+</div>
+<p><a href="../../../assets/gallery/free/sources/domain-model-simple.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
+</div>
 <h2 id="how-to-draw-it">Cómo dibujarlo<a class="headerlink" href="#how-to-draw-it" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Fichero <code>00-domain-model/domain-model-simple.puml</code>.</li>
